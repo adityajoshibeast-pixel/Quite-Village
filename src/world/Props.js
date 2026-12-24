@@ -471,9 +471,9 @@ function facadeProps(ctx) {
       batch.pushAt(a.x, a.y, a.z, f.rot + 0.2);
       for (const s of [-1, 1]) {
         batch.box('darkWood', 0, 0.5, s * 0.17, 0.56, 1.0, 0.03, 0, { rotX: s * -0.3 });
-        batch.pushAt(0, 0, s * 0.17, s > 0 ? 0 : Math.PI);
-        batch.push(batch.tilt(0, -0.3));
-        ctx.decalWall('aboard', -0.25, 0.1, 0.5, 0.82, 0.02, 'decal');
+        batch.pushAt(0, 0.5, s * 0.17, s > 0 ? 0 : Math.PI);
+        batch.push(batch.tilt(-0.3));
+        ctx.decalWall('aboard', -0.25, -0.4, 0.5, 0.82, 0.02, 'decal');
         batch.pop();
         batch.pop();
       }

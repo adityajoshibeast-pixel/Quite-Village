@@ -127,11 +127,10 @@ when axis-aligned, `addOBB` otherwise), `decalWall(name, u, v, w, h, out, materi
 **GeoBatch** has `push(matrix)`, `pushAt(x, y, z, rotY)`, `pop()`,
 `box(material, cx, cy, cz, w, h, d, rotY, opts)`,
 `cyl(material, cx, cy, cz, rBottom, rTop, h, segments, opts)` (`opts.open` = no caps),
-`gable`, `limb(material, a, b, r0, r1, segments, opts)`, `decal`, `quad`, `add`. It still
-lacks three things the new files use: `opts.uvScale: [su, sv]` in `uv: 'keep'` mode
-(`uv' = uv x uvScale x def.uv + uvOffset`), copying a per-vertex `color` attribute when the
-bucket is vertex-coloured (terrain splat), and `tilt(rotX, rotZ)` returning a matrix for
-`push()` (used by `Props.js` for leaning bicycles and the A-board).
+`gable`, `limb(material, a, b, r0, r1, segments, opts)`, `decal`, `quad`, `add`,
+`tilt(rotX, rotZ)` (a matrix for `push()`), and in `add()` the options `uvScale` (kept UVs x
+`uvScale` x `def.uv` + `uvOffset`) and per-vertex `color` copying for vertex-coloured buckets
+(terrain splat). Those last three were added and tested in Node at the handoff.
 
 **Checked at the handoff:** all six files in `src/world` pass `node --check`, and `Streets`,
 `Buildings`, `Props` and `Colliders` import cleanly in Node (so every cross-file import

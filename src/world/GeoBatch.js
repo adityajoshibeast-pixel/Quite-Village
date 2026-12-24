@@ -121,6 +121,16 @@ export class GeoBatch {
     this.push(_m2);
   }
 
+  /**
+   * A tilt for push(): rotation about the local X axis, then about the local Z axis.
+   * @param {number} rotX @param {number} [rotZ]
+   * @returns {Matrix4} a shared matrix — hand it to push() straight away, do not keep it
+   */
+  tilt(rotX, rotZ = 0) {
+    _q.setFromEuler(_e.set(rotX, 0, rotZ, 'YXZ'));
+    return _m2.compose(_p.set(0, 0, 0), _q, _s.set(1, 1, 1));
+  }
+
   /** Restore the previous parent transform. */
   pop() {
     this.parent.copy(this.stack.pop());
@@ -159,9 +169,11 @@ export class GeoBatch {
    * @param {string} material material name (MaterialDefs)
    * @param {BufferGeometry} geometry source (not modified)
    * @param {Matrix4|null} [matrix] local transform (combined with the pushed parent)
-   * @param {{color?: number, uv?: string, cast?: boolean, region?: string, uvOffset?: number[]}} [opts]
-   *        color: sRGB hex for vertex-coloured materials; uv: 'world' (box projection in metres,
-   *        default) or 'keep' (use the geometry's own UVs, expected in metres)
+   * @param {{color?: number, uv?: string, cast?: boolean, region?: string, uvOffset?: number[], uvScale?: number[]}} [opts]
+   *        color: sRGB hex for vertex-coloured materials (without it, a `color` attribute of the
+   *        geometry is copied); uv: 'world' (box projection in metres, default) or 'keep' (use the
+   *        geometry's own UVs, expected in metres); uvScale multiplies kept UVs (e.g. the size
+   *        in metres of a unit box face); uvOffset is added last
    */
   add(material, geometry, matrix = null, opts = {}) {
     const b = this._bucket(material, opts.cast, opts.region);
@@ -184,8 +196,11 @@ export class GeoBatch {
       cg = _c.g;
       cb = _c.b;
     }
+    const vcol = b.colors && opts.color === undefined ? geometry.attributes.color : null;
     const uo = opts.uvOffset ? opts.uvOffset[0] : 0;
     const vo = opts.uvOffset ? opts.uvOffset[1] : 0;
+    const mu = opts.uvScale ? opts.uvScale[0] : 1;
+    const mv = opts.uvScale ? opts.uvScale[1] : 1;
     for (let i = 0; i < pos.count; i++) {
       _v.fromBufferAttribute(pos, i).applyMatrix4(_m);
       const x = _v.x;
@@ -195,7 +210,7 @@ export class GeoBatch {
       _v.fromBufferAttribute(nor, i).applyMatrix3(_n).normalize();
       b.nor.push(_v.x, _v.y, _v.z);
       if (keepUv) {
-        b.uvs.push(uv.getX(i) * su + uo, uv.getY(i) * sv + vo);
+        b.uvs.push(uv.getX(i) * mu * su + uo, uv.getY(i) * mv * sv + vo);
       } else {
         const ax = Math.abs(_v.x);
         const ay = Math.abs(_v.y);
@@ -204,7 +219,8 @@ export class GeoBatch {
         else if (ax >= az) b.uvs.push(z * su + uo, y * sv + vo);
         else b.uvs.push(x * su + uo, y * sv + vo);
       }
-      if (b.colors) b.col.push(cr, cg, cb);
+      if (vcol) b.col.push(vcol.getX(i), vcol.getY(i), vcol.getZ(i));
+      else if (b.colors) b.col.push(cr, cg, cb);
     }
     const index = geometry.index;
     // a mirrored transform flips the winding: swap two indices to keep faces outward
