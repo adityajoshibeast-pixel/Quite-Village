@@ -66,5 +66,7 @@ in Node (box + gable + limb with occluder recording). Nothing else.
 materials, bake tools, tests T03 / T04 / T18 / T24. See `HANDOFF.md` for the full list, the
 conventions and the missing pieces the new files rely on.
 
-**Audio:** a helper started the procedural audio system (`src/audio`, `tools/audio`); it was
-stopped at the handoff and its files are unreviewed drafts.
+**Audio (ahead of Stage 5):** a helper wrote `src/audio/{Sfx,AudioManager,AmbientMixer}.js` and
+`tools/audio/smoke.mjs` (all sounds synthesised). Measured: eslint clean; the Node smoke test
+passes (37 sounds, 62 variations, 21.1 MB, 518 ms). Not reviewed, not integrated, and
+`AudioManager` / `AmbientMixer` have never run in a browser.

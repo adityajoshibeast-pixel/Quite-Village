@@ -51,7 +51,8 @@ Stage 2 files and their state:
   `tools/benchmark.mjs`, tests 03, 04 and 08-25, everything in `src/player`, `src/gameplay`,
   `src/ui`, `QualityManager`, `SaveManager`, `PetalSystem`, `REPORT.md`, `README.md`,
   `public/assets/CREDITS.md`.
-- `src/audio/` — drafts by a helper that was stopped mid-way (see section 6). Unreviewed.
+- `src/audio/` + `tools/audio/smoke.mjs` — written by a helper, lint-clean, sound synthesis
+  smoke-tested in Node, not reviewed and not integrated (see section 6).
 
 `Game.js` still shows the Stage 1 probe stage (`ProbeScene`, at the origin) as the scene. Tests
 T05-T07 depend on that stage: keep it, but move it far from the village (or toggle it) when the
@@ -170,9 +171,13 @@ what is wrong -> tests T03, T04, T18 (draw-call part), T24, rerun T01, T02, T05-
 
 ## 6. Audio
 
-A helper was writing the procedural audio system (no downloaded sounds) and was stopped at the
-handoff. Whatever is in `src/audio/` is an unreviewed draft; finish it to this contract in
-Stage 5 (T21):
+A helper wrote the procedural audio system (every sound is synthesised, nothing downloaded)
+and was stopped at the handoff, before its final report. State on the laptop: all four files
+exist, `npx eslint src/audio tools/audio` is clean, and `node tools/audio/smoke.mjs` passes
+(37 sounds, 62 variations, 21.1 MB of Float32 data, generated in 518 ms). `Sfx.js` is thereby
+exercised; `AudioManager.js` and `AmbientMixer.js` have **never run** (they need Web Audio)
+and nobody has reviewed any of the three. Review them against this contract and integrate
+them in Stage 5 (T21):
 
 - `Sfx.js`: `SOUND_DEFS` (id -> `{bus, loop, variations, sampleRate, channels, gain,
   refDistance?, generate(sampleRate, rng, variationIndex) -> Float32Array[]}`),
