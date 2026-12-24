@@ -82,7 +82,7 @@ export function gridSurface(ctx, material, rect, heightFn, opts = {}) {
 }
 
 /** Remove from [a, b] every sub-interval for which `blocked(t)` holds (sampled). */
-function openIntervals(a, b, blocked) {
+export function openIntervals(a, b, blocked) {
   const out = [];
   const n = Math.max(2, Math.ceil((b - a) / 0.5));
   // exact position of a free/blocked change between two samples, by bisection
@@ -453,8 +453,9 @@ export function wallRun(ctx, material, x0, z0, x1, z1, thick, height, o = {}) {
     else batch.box(material, fixed, (lo + top) / 2, mid, thick, top - lo, len);
     if (o.cap) {
       const ch = o.capHeight || 0.1;
-      if (alongX) batch.box(o.cap, mid, top + ch / 2, fixed, len + 0.04, ch, thick + 0.1);
-      else batch.box(o.cap, fixed, top + ch / 2, mid, thick + 0.1, ch, len + 0.04);
+      const over = o.capOver !== undefined ? o.capOver : 0.1; // how much wider than the wall
+      if (alongX) batch.box(o.cap, mid, top + ch / 2, fixed, len + 0.04, ch, thick + over);
+      else batch.box(o.cap, fixed, top + ch / 2, mid, thick + over, ch, len + 0.04);
     }
     if (!o.noCollide) {
       if (alongX) colliders.addBox(p.s, lo, fixed - thick / 2, p.e, top + 0.1, fixed + thick / 2, { tag: 'wall', walkable: false });

@@ -129,7 +129,9 @@ attribute when the bucket is vertex-coloured (terrain splat), `tilt(...)` (used 
 for leaning bicycles and the A-board), `opts.open` on `cyl`. Check every `box` / `cyl` /
 `limb` call in `Buildings.js` and `Props.js` against the real signatures.
 
-**Streets.js:** `openIntervals` must be exported; `wallRun` does not implement `capOver`.
+**Checked at the handoff:** all six files in `src/world` pass `node --check`, and `Streets`,
+`Buildings`, `Props` and `Colliders` import cleanly in Node (so every cross-file import
+resolves); `npx eslint src/world` is clean. No function in them has been called yet.
 
 **Materials** (add to `MaterialDefs.js`, with `MaterialLibrary` support where they need
 shader work): `terrain` (splat: grass map + soil / gravel blended by vertex colour r/g with
