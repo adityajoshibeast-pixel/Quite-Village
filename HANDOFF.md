@@ -124,10 +124,14 @@ when axis-aligned, `addOBB` otherwise), `decalWall(name, u, v, w, h, out, materi
 `card(texName, pos, size, center, colour, lodNear, lodFar, euler, phase)` (a foliage card),
 `cable(a, b, sag, radius)` (ThinLines), `atlasScale(name)` / `atlasOffset(name)`.
 
-**GeoBatch:** `opts.uvScale: [su, sv]` in `uv: 'keep'` mode, copying a per-vertex `color`
-attribute when the bucket is vertex-coloured (terrain splat), `tilt(...)` (used by `Props.js`
-for leaning bicycles and the A-board), `opts.open` on `cyl`. Check every `box` / `cyl` /
-`limb` call in `Buildings.js` and `Props.js` against the real signatures.
+**GeoBatch** has `push(matrix)`, `pushAt(x, y, z, rotY)`, `pop()`,
+`box(material, cx, cy, cz, w, h, d, rotY, opts)`,
+`cyl(material, cx, cy, cz, rBottom, rTop, h, segments, opts)` (`opts.open` = no caps),
+`gable`, `limb(material, a, b, r0, r1, segments, opts)`, `decal`, `quad`, `add`. It still
+lacks three things the new files use: `opts.uvScale: [su, sv]` in `uv: 'keep'` mode
+(`uv' = uv x uvScale x def.uv + uvOffset`), copying a per-vertex `color` attribute when the
+bucket is vertex-coloured (terrain splat), and `tilt(rotX, rotZ)` returning a matrix for
+`push()` (used by `Props.js` for leaning bicycles and the A-board).
 
 **Checked at the handoff:** all six files in `src/world` pass `node --check`, and `Streets`,
 `Buildings`, `Props` and `Colliders` import cleanly in Node (so every cross-file import
