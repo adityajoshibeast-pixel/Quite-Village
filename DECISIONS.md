@@ -45,3 +45,9 @@ One line per decision the spec does not cover (decision — reason).
 - T05 holds the cable to absolute limits (no gaps, >= 2 px soft profile, position variance < 0.02 px^2) instead of "60 % better than Off" — the ribbon's analytic feathering is not switched off by the AA setting, so the baseline is already smooth.
 - T07 measures the shadow on the ratio image (shadows on / shadows off) — dividing cancels the ground texture, which otherwise dominates the profile.
 - T06/T07 luminance ratios use relative luminance (sRGB decoded to linear light).
+- `SPEC.md` (the brief, verbatim) and `HANDOFF.md` (state notes) sit at the project root — the build moved from the laptop to a cloud session at the owner's request and the new session needs both; `HANDOFF.md` is removed at the end.
+- Checkpoint commit in the middle of Stage 2 (`a211c3c`, marked WIP, not verified) — the only way to carry unfinished work to the cloud session; the proper Stage 2 commit follows its verification.
+- Real FPS is measured on the laptop after the cloud work, with `npm run benchmark` — a cloud machine has no comparable GPU, so `REPORT.md` may not contain FPS numbers from anywhere else.
+- Playable area is about 204 x 116 m instead of "~220 x 160 m" — the town is laid out on five terraces along one main street; more width would only add empty ground, triangles and draw calls on a weak GPU.
+- `Layout.js` holds the terrain maths (levels, `terrainHeight`, roads, plots) besides the landmark coordinates — one pure-data module that Node can load for the bake tool and the tests.
+- Landmark `cafe` teleports inside the café — the spec describes that landmark by its interior (counter, pour-over station, tables), and T03 allows intentionally dark interiors.

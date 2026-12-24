@@ -46,3 +46,25 @@ soft house shadow, no acne).
 
 **Noted for later stages:** blossom cards look blocky when magnified close to the camera
 (fix in Stage 2 with the real trees); cables need a slightly larger radius to read at distance.
+
+---
+
+## Stage 2 — World (in progress; checkpoint 2026-12-24)
+
+**Status: not verified.** The work was interrupted to move the build from the laptop to a
+cloud session; nothing below has been executed in a browser, linted or rendered yet.
+
+**Written:** `src/world/Layout.js` (town design: levels, terrain, roads, 10 landmarks, 52
+plots, café, garden, shrine, river, railway), `Colliders.js`, `Streets.js`, `Buildings.js`,
+`Props.js`; `GeoBatch.js` extended (occluder recording, `gable`, `limb`, `decal`).
+
+**Checked so far:** `Layout.terrainHeight` in Node at 22 points (levels 2 / 6.5 / 11 / 17 / 21
+as designed, sea below 0, river bed 0.3, hills rising outside the bounds); the GeoBatch patch
+in Node (box + gable + limb with occluder recording). Nothing else.
+
+**Not written:** `WorldBuilder`, `Vegetation`, `TrainCrossing`, decal atlas, grass, new
+materials, bake tools, tests T03 / T04 / T18 / T24. See `HANDOFF.md` for the full list, the
+conventions and the missing pieces the new files rely on.
+
+**Audio:** a helper started the procedural audio system (`src/audio`, `tools/audio`); it was
+stopped at the handoff and its files are unreviewed drafts.
