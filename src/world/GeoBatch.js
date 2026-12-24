@@ -19,8 +19,42 @@ const _c = new Color();
 const _yAxis = new Vector3(0, 1, 0);
 const _e = new Euler();
 
+const _a = new Vector3();
+const _b = new Vector3();
+
 /** Shared prototype geometries (never mutated). */
-const PROTO = { box: null, cyl: new Map() };
+const PROTO = { box: null, cyl: new Map(), prism: null };
+
+/** Unit triangular prism: triangle (-0.5,0) (0.5,0) (0,1) in XY, extruded along Z from -0.5 to 0.5. */
+function protoPrism() {
+  if (PROTO.prism) return PROTO.prism;
+  const g = new BufferGeometry();
+  const P = [];
+  const N = [];
+  const tri = (a, b, c) => {
+    _a.set(b[0] - a[0], b[1] - a[1], b[2] - a[2]);
+    _b.set(c[0] - a[0], c[1] - a[1], c[2] - a[2]);
+    _a.cross(_b).normalize();
+    P.push(...a, ...b, ...c);
+    N.push(_a.x, _a.y, _a.z, _a.x, _a.y, _a.z, _a.x, _a.y, _a.z);
+  };
+  const quad = (a, b, c, d) => {
+    tri(a, b, c);
+    tri(a, c, d);
+  };
+  const L = [-0.5, 0];
+  const R = [0.5, 0];
+  const T = [0, 1];
+  tri([...L, 0.5], [...R, 0.5], [...T, 0.5]);
+  tri([...R, -0.5], [...L, -0.5], [...T, -0.5]);
+  quad([...R, 0.5], [...R, -0.5], [...T, -0.5], [...T, 0.5]);
+  quad([...L, -0.5], [...L, 0.5], [...T, 0.5], [...T, -0.5]);
+  quad([...L, -0.5], [...R, -0.5], [...R, 0.5], [...L, 0.5]);
+  g.setAttribute('position', new BufferAttribute(new Float32Array(P), 3));
+  g.setAttribute('normal', new BufferAttribute(new Float32Array(N), 3));
+  PROTO.prism = g;
+  return g;
+}
 
 function protoBox() {
   if (!PROTO.box) PROTO.box = new BoxGeometry(1, 1, 1);
@@ -62,6 +96,10 @@ export class GeoBatch {
     this.stack = [];
     this.parent = new Matrix4();
     this.triangles = 0;
+    /** When true, every sizeable box is also recorded as a light occluder (bake tool). */
+    this.recordOccluders = false;
+    /** @type {Matrix4[]} world matrices of unit boxes that block light */
+    this.occluders = [];
   }
 
   /**
@@ -88,12 +126,14 @@ export class GeoBatch {
     this.parent.copy(this.stack.pop());
   }
 
-  _bucket(material, cast, region) {
+  _bucket(material, castOpt, region) {
+    const def = MATERIAL_DEFS[material];
+    if (!def) throw new Error(`GeoBatch: unknown material "${material}"`);
+    // materials that only ever lie flat on the ground (paint, decals, water) never cast
+    const cast = def.cast === false ? false : castOpt !== false;
     const key = `${material}|${cast ? 1 : 0}|${region || ''}`;
     let b = this.buckets.get(key);
     if (!b) {
-      const def = MATERIAL_DEFS[material];
-      if (!def) throw new Error(`GeoBatch: unknown material "${material}"`);
       b = {
         key,
         material,
@@ -124,7 +164,7 @@ export class GeoBatch {
    *        default) or 'keep' (use the geometry's own UVs, expected in metres)
    */
   add(material, geometry, matrix = null, opts = {}) {
-    const b = this._bucket(material, opts.cast !== false, opts.region);
+    const b = this._bucket(material, opts.cast, opts.region);
     _m.copy(this.parent);
     if (matrix) _m.multiply(matrix);
     _n.getNormalMatrix(_m);
@@ -204,6 +244,69 @@ export class GeoBatch {
     }
     _m2.compose(_p.set(cx, cy, cz), _q, _s.set(w, h, d));
     this.add(material, protoBox(), _m2, opts);
+    if (this.recordOccluders && !(opts && opts.occlude === false)) {
+      // only slabs and volumes matter for light: at least two dimensions of 0.5 m or more
+      const big = (w >= 0.5 ? 1 : 0) + (h >= 0.5 ? 1 : 0) + (d >= 0.5 ? 1 : 0);
+      if (big >= 2) this.occluders.push(new Matrix4().multiplyMatrices(this.parent, _m2));
+    }
+  }
+
+  /**
+   * Append a triangular gable prism: base centred at (cx, y, cz), apex h above it.
+   * @param {string} material
+   * @param {number} cx @param {number} y @param {number} cz base centre
+   * @param {number} w base width @param {number} h apex height @param {number} t thickness
+   * @param {number} [rotY] rotation about Y (the triangle spans local X)
+   * @param {object} [opts] see add()
+   */
+  gable(material, cx, y, cz, w, h, t, rotY = 0, opts) {
+    _q.setFromAxisAngle(_yAxis, rotY);
+    _m2.compose(_p.set(cx, y, cz), _q, _s.set(w, h, t));
+    this.add(material, protoPrism(), _m2, opts);
+    if (this.recordOccluders && w >= 1 && h >= 0.5) {
+      // light occluder: a box of half the height stands in for the triangle
+      _m2.compose(_p.set(cx, y + h * 0.25, cz), _q, _s.set(w * 0.75, h * 0.5, t));
+      this.occluders.push(new Matrix4().multiplyMatrices(this.parent, _m2));
+    }
+  }
+
+  /**
+   * Append a tapered limb (cylinder) between two points.
+   * @param {string} material
+   * @param {number[]} a start [x,y,z] @param {number[]} b end [x,y,z]
+   * @param {number} r0 radius at a @param {number} r1 radius at b
+   * @param {number} [segments]
+   * @param {object} [opts] see add()
+   */
+  limb(material, a, b, r0, r1, segments = 6, opts) {
+    _a.set(b[0] - a[0], b[1] - a[1], b[2] - a[2]);
+    const len = _a.length();
+    if (len < 1e-5) return;
+    _q.setFromUnitVectors(_yAxis, _a.multiplyScalar(1 / len));
+    const g = protoCyl(segments, r0 > 0 ? r1 / r0 : 1, !!(opts && opts.open));
+    _m2.compose(_p.set((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2), _q, _s.set(r0, len, r0));
+    this.add(material, g, _m2, opts);
+  }
+
+  /**
+   * Append a quad that shows one cell of the decal atlas.
+   * @param {string} material an atlas material ('decal', 'decalLit', 'decalAlpha')
+   * @param {number[]} rect atlas cell [u0, v0, u1, v1] (v up)
+   * @param {number[]} a @param {number[]} b @param {number[]} c @param {number[]} d corners,
+   *        counter-clockwise seen from the front: bottom-left, bottom-right, top-right, top-left
+   * @param {object} [opts] see add()
+   */
+  decal(material, rect, a, b, c, d, opts = {}) {
+    const g = new BufferGeometry();
+    g.setAttribute('position', new BufferAttribute(new Float32Array([...a, ...b, ...c, ...d]), 3));
+    _a.set(b[0] - a[0], b[1] - a[1], b[2] - a[2]);
+    _b.set(d[0] - a[0], d[1] - a[1], d[2] - a[2]);
+    _a.cross(_b).normalize();
+    g.setAttribute('normal', new BufferAttribute(new Float32Array([_a.x, _a.y, _a.z, _a.x, _a.y, _a.z, _a.x, _a.y, _a.z, _a.x, _a.y, _a.z]), 3));
+    g.setAttribute('uv', new BufferAttribute(new Float32Array([rect[0], rect[1], rect[2], rect[1], rect[2], rect[3], rect[0], rect[3]]), 2));
+    g.setIndex([0, 1, 2, 0, 2, 3]);
+    this.add(material, g, null, { uv: 'keep', ...opts });
+    g.dispose();
   }
 
   /**
@@ -223,6 +326,10 @@ export class GeoBatch {
     }
     _m2.compose(_p.set(cx, cy, cz), _q, _s.set(rBottom, h, rBottom));
     this.add(material, g, _m2, opts);
+    if (this.recordOccluders && rBottom >= 0.25 && h >= 0.5 && !(opts && opts.occlude === false)) {
+      _m2.compose(_p.set(cx, cy, cz), _q, _s.set(rBottom * 1.6, h, rBottom * 1.6));
+      this.occluders.push(new Matrix4().multiplyMatrices(this.parent, _m2));
+    }
   }
 
   /**
