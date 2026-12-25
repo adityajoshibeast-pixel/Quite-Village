@@ -1,0 +1,265 @@
+{
+ "id": "T02",
+ "name": "Assets",
+ "status": "pass",
+ "seconds": 205.7,
+ "checks": [
+  {
+   "name": "places crawled",
+   "ok": true,
+   "measured": 37,
+   "limit": ">=30"
+  },
+  {
+   "name": "car cameras and train",
+   "ok": true,
+   "measured": {
+    "eye": 0,
+    "dash": 0,
+    "chase": 0,
+    "bumper": 0,
+    "train": {
+     "m": 0,
+     "on": true
+    }
+   }
+  },
+  {
+   "name": "asset loader failures",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "sounds decoded",
+   "ok": true,
+   "measured": {
+    "ids": 94,
+    "buffers": 94,
+    "missing": []
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "crawl": {
+   "region-hillside": {
+    "magenta": 0,
+    "dominant": 0.027,
+    "mean": 0.396
+   },
+   "region-riverside": {
+    "magenta": 0,
+    "dominant": 0.032,
+    "mean": 0.413
+   },
+   "region-terraces": {
+    "magenta": 0,
+    "dominant": 0.063,
+    "mean": 0.427
+   },
+   "region-cedar": {
+    "magenta": 0,
+    "dominant": 0.096,
+    "mean": 0.188
+   },
+   "region-reservoir": {
+    "magenta": 0,
+    "dominant": 0.088,
+    "mean": 0.194
+   },
+   "region-coast": {
+    "magenta": 0,
+    "dominant": 0.054,
+    "mean": 0.286
+   },
+   "region-tea": {
+    "magenta": 0,
+    "dominant": 0.029,
+    "mean": 0.336
+   },
+   "region-ridge": {
+    "magenta": 0,
+    "dominant": 0.035,
+    "mean": 0.337
+   },
+   "home": {
+    "magenta": 0,
+    "dominant": 0.095,
+    "mean": 0.584
+   },
+   "cafe": {
+    "magenta": 0,
+    "dominant": 0.101,
+    "mean": 0.165
+   },
+   "station": {
+    "magenta": 0,
+    "dominant": 0.041,
+    "mean": 0.406
+   },
+   "shop": {
+    "magenta": 0,
+    "dominant": 0.113,
+    "mean": 0.157
+   },
+   "postOffice": {
+    "magenta": 0,
+    "dominant": 0.026,
+    "mean": 0.52
+   },
+   "shrineHall": {
+    "magenta": 0,
+    "dominant": 0.028,
+    "mean": 0.218
+   },
+   "teaHouse": {
+    "magenta": 0,
+    "dominant": 0.109,
+    "mean": 0.254
+   },
+   "bathhouse": {
+    "magenta": 0,
+    "dominant": 0.103,
+    "mean": 0.401
+   },
+   "workshop": {
+    "magenta": 0,
+    "dominant": 0.115,
+    "mean": 0.12
+   },
+   "lookout": {
+    "magenta": 0,
+    "dominant": 0.074,
+    "mean": 0.265
+   },
+   "stone-marker": {
+    "magenta": 0,
+    "dominant": 0.038,
+    "mean": 0.305
+   },
+   "old-well": {
+    "magenta": 0,
+    "dominant": 0.019,
+    "mean": 0.405
+   },
+   "arched-footbridge": {
+    "magenta": 0,
+    "dominant": 0.024,
+    "mean": 0.493
+   },
+   "ferry-landing": {
+    "magenta": 0,
+    "dominant": 0.021,
+    "mean": 0.455
+   },
+   "barber-corner": {
+    "magenta": 0,
+    "dominant": 0.103,
+    "mean": 0.172
+   },
+   "waterwheel": {
+    "magenta": 0,
+    "dominant": 0.071,
+    "mean": 0.273
+   },
+   "lone-cherry": {
+    "magenta": 0,
+    "dominant": 0.048,
+    "mean": 0.375
+   },
+   "giant-cedar": {
+    "magenta": 0,
+    "dominant": 0.119,
+    "mean": 0.215
+   },
+   "charcoal-kiln": {
+    "magenta": 0,
+    "dominant": 0.045,
+    "mean": 0.227
+   },
+   "waterfall": {
+    "magenta": 0,
+    "dominant": 0.149,
+    "mean": 0.239
+   },
+   "dam-gatehouse": {
+    "magenta": 0,
+    "dominant": 0.457,
+    "mean": 0.15
+   },
+   "lake-torii": {
+    "magenta": 0,
+    "dominant": 0.185,
+    "mean": 0.292
+   },
+   "lighthouse": {
+    "magenta": 0,
+    "dominant": 0.016,
+    "mean": 0.562
+   },
+   "net-sheds": {
+    "magenta": 0,
+    "dominant": 0.101,
+    "mean": 0.243
+   },
+   "wedded-rocks": {
+    "magenta": 0,
+    "dominant": 0.065,
+    "mean": 0.627
+   },
+   "tea-factory": {
+    "magenta": 0,
+    "dominant": 0.1,
+    "mean": 0.256
+   },
+   "azumaya": {
+    "magenta": 0,
+    "dominant": 0.042,
+    "mean": 0.392
+   },
+   "torii-tunnel": {
+    "magenta": 0,
+    "dominant": 0.087,
+    "mean": 0.212
+   },
+   "windbells": {
+    "magenta": 0,
+    "dominant": 0.069,
+    "mean": 0.194
+   }
+  },
+  "cameras": {
+   "eye": 0,
+   "dash": 0,
+   "chase": 0,
+   "bumper": 0,
+   "train": {
+    "m": 0,
+    "on": true
+   }
+  },
+  "requests": 188,
+  "assets": {
+   "loaded": 184,
+   "failed": []
+  }
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:33:27.981Z"
+}

@@ -1,0 +1,10 @@
+import * as THREE from 'three';
+import { PACK } from '../render/shaders.js';
+const N = 9;
+/** A few soft rising wisps for cups, kettles, taps and baths. One instance per emitter. */
+export class Steam {
+  constructor(lib, { size = 0.05, height = 0.16, amount = 1, spread = 0.012 } = {}) { const g = new THREE.InstancedBufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute([-0.5, 0, 0, 0.5, 0, 0, 0.5, 1, 0, -0.5, 1, 0], 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 1], 2)); g.setIndex([0, 1, 2, 0, 2, 3]); const s = new Float32Array(N); for (let i = 0; i < N; i++) s[i] = i / N; g.setAttribute('aS', new THREE.InstancedBufferAttribute(s, 1)); g.instanceCount = N; this.U = { uT: lib.U.uWind, uSize: { value: size }, uH: { value: height }, uA: { value: amount }, uSp: { value: spread }, uCol: lib.U.uFogCol };
+    this.mesh = new THREE.Mesh(g, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: this.U, vertexShader: 'attribute float aS; uniform vec4 uT; uniform float uSize; uniform float uH; uniform float uSp; varying vec2 vUv; varying float vL; void main(){ float t = fract(uT.w * 0.22 + aS); vL = t; vec3 c = vec3(sin(aS * 40.0 + t * 4.0) * uSp * (0.5 + t * 1.6), t * uH, cos(aS * 31.0 + t * 3.0) * uSp * (0.5 + t)); vec4 mv = modelViewMatrix * vec4(c, 1.0); float w = uSize * (0.35 + t * 0.9); mv.xy += vec2(position.x * w, (position.y - 0.5) * w * 1.7); vUv = uv; gl_Position = projectionMatrix * mv; }', fragmentShader: PACK + 'uniform float uA; uniform vec3 uCol; varying vec2 vUv; varying float vL; void main(){ vec2 q = vUv * 2.0 - 1.0; float a = exp(-dot(q, q) * 3.2) * sin(3.14159 * vL) * 0.20 * uA; if (a < 0.003) discard; gl_FragColor = vec4(packHdr(mix(uCol, vec3(1.0), 0.35)), a); }' })); this.mesh.frustumCulled = false; this.mesh.renderOrder = 30; this.mesh.name = 'steam'; }
+  set amount(v) { this.U.uA.value = v; this.mesh.visible = v > 0.01; } get amount() { return this.U.uA.value; }
+  dispose() { this.mesh.geometry.dispose(); this.mesh.material.dispose(); this.mesh.removeFromParent(); }
+}

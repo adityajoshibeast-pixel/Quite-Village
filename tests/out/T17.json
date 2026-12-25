@@ -1,0 +1,469 @@
+{
+ "id": "T17",
+ "name": "Save and reload",
+ "status": "pass",
+ "seconds": 73.5,
+ "checks": [
+  {
+   "name": "ten settings survive",
+   "ok": true,
+   "measured": {
+    "quality": "low",
+    "fov": 82,
+    "sensitivity": 1.4,
+    "invertY": true,
+    "language": "jp",
+    "timescale": 2,
+    "music": 0.2,
+    "showFps": true,
+    "reducedMotion": true,
+    "mirrorQuality": "low"
+   }
+  },
+  {
+   "name": "resumes seated in the same car",
+   "ok": true,
+   "measured": {
+    "d": 0,
+    "cars": 1
+   }
+  },
+  {
+   "name": "stopped with the handbrake on",
+   "ok": true,
+   "measured": {
+    "v": 0,
+    "hb": true
+   }
+  },
+  {
+   "name": "one stamped parcel in the car",
+   "ok": true,
+   "measured": {
+    "where": "car",
+    "stamped": true,
+    "car": "mini",
+    "receipt": false,
+    "meshes": 1
+   }
+  },
+  {
+   "name": "tasks half done stay half done",
+   "ok": true,
+   "measured": {
+    "l": {
+     "count": 2,
+     "lit": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "level": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    "v": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     0.4,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "name": "garage and clock",
+   "ok": true,
+   "measured": {
+    "g": 1,
+    "h": [
+     13.256388888888864,
+     13.256521990740715
+    ]
+   }
+  },
+  {
+   "name": "corrupt save",
+   "ok": true,
+   "measured": {
+    "mode": "walk",
+    "kept": true,
+    "errors": []
+   }
+  },
+  {
+   "name": "save from another program",
+   "ok": true,
+   "measured": {
+    "mode": "walk",
+    "kept": true,
+    "errors": []
+   }
+  },
+  {
+   "name": "corrupt settings",
+   "ok": true,
+   "measured": {
+    "mode": "walk",
+    "kept": false,
+    "errors": []
+   }
+  },
+  {
+   "name": "version 1 save migrates",
+   "ok": true,
+   "measured": {
+    "p": {
+     "x": 47,
+     "y": 58.900001525878906,
+     "z": -60,
+     "yaw": 1,
+     "pitch": 0,
+     "speed": 0,
+     "grounded": true,
+     "surface": "stone",
+     "odometer": 0,
+     "contacts": 0,
+     "height": 1.65,
+     "mode": "walk",
+     "eye": {
+      "x": 47,
+      "y": 60.550001525878905,
+      "z": -60
+     },
+     "region": 0
+    },
+    "hours": 15.500066550925926,
+    "tasks": {
+     "cafePourOver": {
+      "state": "idle",
+      "progress": 0
+     },
+     "lightLanterns": {
+      "state": "idle",
+      "progress": 0
+     },
+     "ringBell": {
+      "state": "done",
+      "progress": 1
+     },
+     "sweepLeaves": {
+      "state": "idle",
+      "progress": 0
+     },
+     "deliverParcel": {
+      "state": "idle",
+      "progress": 0
+     }
+    },
+    "parcel": {
+     "where": "hand",
+     "stamped": false,
+     "car": "mini",
+     "receipt": false,
+     "meshes": 1
+    },
+    "garage": 1,
+    "photos": 3
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "settings": {
+   "quality": "low",
+   "fov": 82,
+   "sensitivity": 1.4,
+   "invertY": true,
+   "language": "jp",
+   "timescale": 2,
+   "music": 0.2,
+   "showFps": true,
+   "reducedMotion": true,
+   "mirrorQuality": "low"
+  },
+  "midRoute": {
+   "before": {
+    "hours": 13.256388888888864,
+    "car": {
+     "x": -2851.644865891785,
+     "y": 367.4951444937274,
+     "z": -1485.3225650185987,
+     "heading": 2.75860796680544,
+     "v": 6.400233332008846,
+     "kmh": 23.040839995231845,
+     "groundSpeed": 6.4002333320038955,
+     "car": "mini",
+     "mph": 14.316914217986861,
+     "cog": 1,
+     "lane": false,
+     "steer": 0,
+     "column": 0,
+     "gear": "D",
+     "engine": "on",
+     "handbrake": false,
+     "throttle": 1,
+     "brake": 0,
+     "lights": false,
+     "indicator": 0,
+     "hazard": false,
+     "indicatorLit": false,
+     "odometer": 48213.41269966849,
+     "trip": 0.012699668428759702,
+     "rpm": 2876.0206890711725,
+     "pitch": 0.06560001121290099,
+     "roll": 0.0006283240879327118,
+     "occupied": true,
+     "offRoad": false,
+     "surface": "asphalt",
+     "contact": null,
+     "spin": 46.681293400556235,
+     "distance": 12.699668428759704,
+     "maxSpeed": 6.4002333320038955,
+     "doors": {
+      "R": 0,
+      "L": 0
+     },
+     "lamps": {
+      "head": false,
+      "tail": false,
+      "stop": false,
+      "reverse": false,
+      "indL": false,
+      "indR": false,
+      "t_left": false,
+      "t_right": false,
+      "t_brake": false,
+      "t_lights": false,
+      "t_door": false
+     }
+    },
+    "parcel": {
+     "where": "car",
+     "stamped": true,
+     "car": "mini",
+     "receipt": false,
+     "meshes": 1
+    },
+    "lanterns": {
+     "count": 2,
+     "lit": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "level": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    "leaves": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     0.4,
+     1,
+     1
+    ],
+    "moving": 6.400233332008846
+   },
+   "after": {
+    "mode": "drive",
+    "hours": 13.256521990740715,
+    "car": {
+     "x": -2851.644865891785,
+     "y": 367.5177217093612,
+     "z": -1485.3225650185987,
+     "heading": 2.75860796680544,
+     "v": 0,
+     "kmh": 0,
+     "groundSpeed": 0,
+     "car": "mini",
+     "mph": 0,
+     "cog": 1,
+     "lane": false,
+     "steer": 0,
+     "column": 0,
+     "gear": "P",
+     "engine": "off",
+     "handbrake": true,
+     "throttle": 0,
+     "brake": 0,
+     "lights": false,
+     "indicator": 0,
+     "hazard": false,
+     "indicatorLit": false,
+     "odometer": 48213.41269966849,
+     "trip": 0,
+     "rpm": 0,
+     "pitch": 0.06587639518227725,
+     "roll": 0.000628973956186355,
+     "occupied": true,
+     "offRoad": false,
+     "surface": "asphalt",
+     "contact": null,
+     "spin": 0,
+     "distance": 0,
+     "maxSpeed": 6.4002333320038955,
+     "doors": {
+      "R": 0,
+      "L": 0
+     },
+     "lamps": {
+      "head": false,
+      "tail": false,
+      "stop": false,
+      "reverse": false,
+      "indL": false,
+      "indR": false,
+      "t_left": false,
+      "t_right": false,
+      "t_brake": true,
+      "t_lights": false,
+      "t_door": false
+     }
+    },
+    "parcel": {
+     "where": "car",
+     "stamped": true,
+     "car": "mini",
+     "receipt": false,
+     "meshes": 1
+    },
+    "lanterns": {
+     "count": 2,
+     "lit": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "level": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    "leaves": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     0.4,
+     1,
+     1
+    ],
+    "garage": {
+     "t": 1,
+     "target": 1,
+     "open": true,
+     "blocking": false,
+     "bottom": 2.282
+    },
+    "cars": 1,
+    "ground": 0.0005249419450592541
+   }
+  },
+  "migrated": {
+   "p": {
+    "x": 47,
+    "y": 58.900001525878906,
+    "z": -60,
+    "yaw": 1,
+    "pitch": 0,
+    "speed": 0,
+    "grounded": true,
+    "surface": "stone",
+    "odometer": 0,
+    "contacts": 0,
+    "height": 1.65,
+    "mode": "walk",
+    "eye": {
+     "x": 47,
+     "y": 60.550001525878905,
+     "z": -60
+    },
+    "region": 0
+   },
+   "hours": 15.500066550925926,
+   "tasks": {
+    "cafePourOver": {
+     "state": "idle",
+     "progress": 0
+    },
+    "lightLanterns": {
+     "state": "idle",
+     "progress": 0
+    },
+    "ringBell": {
+     "state": "done",
+     "progress": 1
+    },
+    "sweepLeaves": {
+     "state": "idle",
+     "progress": 0
+    },
+    "deliverParcel": {
+     "state": "idle",
+     "progress": 0
+    }
+   },
+   "parcel": {
+    "where": "hand",
+    "stamped": false,
+    "car": "mini",
+    "receipt": false,
+    "meshes": 1
+   },
+   "garage": 1,
+   "photos": 3
+  }
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:34:42.994Z"
+}

@@ -1,0 +1,303 @@
+{
+ "at": "2026-12-25T09:35:26.806Z",
+ "flags": [
+  "--use-angle=swiftshader",
+  "--use-gl=angle",
+  "--enable-unsafe-swiftshader",
+  "--ignore-gpu-blocklist",
+  "--autoplay-policy=no-user-gesture-required",
+  "--js-flags=--expose-gc",
+  "--enable-precise-memory-info"
+ ],
+ "node": "v22.24.0",
+ "results": [
+  {
+   "id": "T01",
+   "name": "Boot",
+   "status": "pass",
+   "checks": 10,
+   "failed": 0,
+   "seconds": 49.9,
+   "at": "2026-12-25T09:00:27.555Z"
+  },
+  {
+   "id": "T02",
+   "name": "Assets",
+   "status": "pass",
+   "checks": 7,
+   "failed": 0,
+   "seconds": 205.7,
+   "at": "2026-12-25T09:33:27.981Z"
+  },
+  {
+   "id": "T03",
+   "name": "Tour pictures",
+   "status": "pass",
+   "checks": 5,
+   "failed": 0,
+   "seconds": 489.3,
+   "at": "2026-12-25T09:10:19.284Z"
+  },
+  {
+   "id": "T04",
+   "name": "Daylight",
+   "status": "pass",
+   "checks": 10,
+   "failed": 0,
+   "seconds": 219.8,
+   "at": "2026-12-25T08:54:22.548Z"
+  },
+  {
+   "id": "T05",
+   "name": "Soft edges, stage gate",
+   "status": "pass",
+   "checks": 27,
+   "failed": 0,
+   "seconds": 47.9,
+   "at": "2026-12-25T09:01:34.524Z"
+  },
+  {
+   "id": "T06",
+   "name": "Sun and shade on one wall",
+   "status": "pass",
+   "checks": 6,
+   "failed": 0,
+   "seconds": 34.4,
+   "at": "2026-12-25T09:02:09.456Z"
+  },
+  {
+   "id": "T07",
+   "name": "Shadows",
+   "status": "pass",
+   "checks": 15,
+   "failed": 0,
+   "seconds": 161.6,
+   "at": "2026-12-25T08:53:25.494Z"
+  },
+  {
+   "id": "T08",
+   "name": "Movement and collision",
+   "status": "pass",
+   "checks": 16,
+   "failed": 0,
+   "seconds": 34.1,
+   "at": "2026-12-25T09:16:48.167Z"
+  },
+  {
+   "id": "T09",
+   "name": "Bounds, slopes, stairs, seams",
+   "status": "pass",
+   "checks": 16,
+   "failed": 0,
+   "seconds": 19.3,
+   "at": "2026-12-25T09:17:07.955Z"
+  },
+  {
+   "id": "T10",
+   "name": "Interaction",
+   "status": "pass",
+   "checks": 13,
+   "failed": 0,
+   "seconds": 19.3,
+   "at": "2026-12-25T09:16:13.516Z"
+  },
+  {
+   "id": "T11",
+   "name": "Five quiet tasks",
+   "status": "pass",
+   "checks": 12,
+   "failed": 0,
+   "seconds": 38.1,
+   "at": "2026-12-25T09:20:32.811Z"
+  },
+  {
+   "id": "T12",
+   "name": "Coffee",
+   "status": "pass",
+   "checks": 9,
+   "failed": 0,
+   "seconds": 11.5,
+   "at": "2026-12-25T09:19:54.262Z"
+  },
+  {
+   "id": "T13",
+   "name": "Level crossing",
+   "status": "pass",
+   "checks": 15,
+   "failed": 0,
+   "seconds": 19.1,
+   "at": "2026-12-25T09:17:27.554Z"
+  },
+  {
+   "id": "T14",
+   "name": "Solitude",
+   "status": "pass",
+   "checks": 8,
+   "failed": 0,
+   "seconds": 33.5,
+   "at": "2026-12-25T09:18:01.541Z"
+  },
+  {
+   "id": "T15",
+   "name": "Photo mode",
+   "status": "pass",
+   "checks": 16,
+   "failed": 0,
+   "seconds": 91,
+   "at": "2026-12-25T09:19:33.095Z"
+  },
+  {
+   "id": "T16",
+   "name": "Map",
+   "status": "pass",
+   "checks": 13,
+   "failed": 0,
+   "seconds": 11.9,
+   "at": "2026-12-25T09:19:45.443Z"
+  },
+  {
+   "id": "T17",
+   "name": "Save and reload",
+   "status": "pass",
+   "checks": 16,
+   "failed": 0,
+   "seconds": 73.5,
+   "at": "2026-12-25T09:34:42.994Z"
+  },
+  {
+   "id": "T18",
+   "name": "Quality presets and budgets",
+   "status": "pass",
+   "checks": 23,
+   "failed": 0,
+   "seconds": 908.2,
+   "at": "2026-12-25T09:13:12.763Z"
+  },
+  {
+   "id": "T19",
+   "name": "Adaptive quality",
+   "status": "pass",
+   "checks": 11,
+   "failed": 0,
+   "seconds": 11,
+   "at": "2026-12-25T09:20:59.045Z"
+  },
+  {
+   "id": "T20",
+   "name": "Memory",
+   "status": "pass",
+   "checks": 11,
+   "failed": 0,
+   "seconds": 333.9,
+   "at": "2026-12-25T09:15:53.768Z"
+  },
+  {
+   "id": "T21",
+   "name": "Audio",
+   "status": "pass",
+   "checks": 22,
+   "failed": 0,
+   "seconds": 307.3,
+   "at": "2026-12-25T09:27:17.113Z"
+  },
+  {
+   "id": "T22",
+   "name": "Ending",
+   "status": "pass",
+   "checks": 18,
+   "failed": 0,
+   "seconds": 61.6,
+   "at": "2026-12-25T09:20:47.515Z"
+  },
+  {
+   "id": "T23",
+   "name": "Resize and context loss",
+   "status": "pass",
+   "checks": 10,
+   "failed": 0,
+   "seconds": 63.6,
+   "at": "2026-12-25T09:19:42.343Z"
+  },
+  {
+   "id": "T24",
+   "name": "Lint, build, sizes",
+   "status": "pass",
+   "checks": 9,
+   "failed": 0,
+   "seconds": 17.9,
+   "at": "2026-12-25T09:00:46.052Z"
+  },
+  {
+   "id": "T25",
+   "name": "Soak",
+   "status": "pass",
+   "checks": 7,
+   "failed": 0,
+   "seconds": 69.5,
+   "at": "2026-12-25T09:22:09.165Z"
+  },
+  {
+   "id": "T26",
+   "name": "Garage and control handoff",
+   "status": "pass",
+   "checks": 28,
+   "failed": 0,
+   "seconds": 80,
+   "at": "2026-12-25T09:16:39.504Z"
+  },
+  {
+   "id": "T27",
+   "name": "Cockpit sync",
+   "status": "pass",
+   "checks": 26,
+   "failed": 0,
+   "seconds": 118.2,
+   "at": "2026-12-25T09:18:38.204Z"
+  },
+  {
+   "id": "T28",
+   "name": "Two-hour drive",
+   "status": "pass",
+   "checks": 17,
+   "failed": 0,
+   "seconds": 178.4,
+   "at": "2026-12-25T09:23:31.668Z"
+  },
+  {
+   "id": "T29",
+   "name": "Ten places on foot",
+   "status": "pass",
+   "checks": 21,
+   "failed": 0,
+   "seconds": 164.2,
+   "at": "2026-12-25T09:30:01.797Z"
+  },
+  {
+   "id": "T30",
+   "name": "Streaming",
+   "status": "pass",
+   "checks": 18,
+   "failed": 0,
+   "seconds": 403.4,
+   "at": "2026-12-25T09:30:15.625Z"
+  },
+  {
+   "id": "T31",
+   "name": "Touch screen (extra)",
+   "status": "pass",
+   "checks": 38,
+   "failed": 0,
+   "seconds": 125.6,
+   "at": "2026-12-25T09:15:18.907Z"
+  },
+  {
+   "id": "T32",
+   "name": "Second car at 200 mph",
+   "status": "pass",
+   "checks": 33,
+   "failed": 0,
+   "seconds": 43.4,
+   "at": "2026-12-25T09:35:26.801Z"
+  }
+ ]
+}

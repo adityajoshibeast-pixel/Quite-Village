@@ -1,0 +1,180 @@
+{
+ "id": "T20",
+ "name": "Memory",
+ "status": "pass",
+ "seconds": 333.9,
+ "checks": [
+  {
+   "name": "at least five simulated minutes",
+   "ok": true,
+   "measured": 555,
+   "limit": ">=300 s"
+  },
+  {
+   "name": "heap growth after warm-up",
+   "ok": true,
+   "measured": 0.022,
+   "limit": "<0.15"
+  },
+  {
+   "name": "geometries stable",
+   "ok": true,
+   "measured": [
+    99,
+    101,
+    101,
+    102,
+    101,
+    101,
+    98
+   ]
+  },
+  {
+   "name": "textures stable",
+   "ok": true,
+   "measured": [
+    41,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ]
+  },
+  {
+   "name": "listeners stable",
+   "ok": true,
+   "measured": [
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23
+   ]
+  },
+  {
+   "name": "colliders stable",
+   "ok": true,
+   "measured": [
+    1642,
+    1642,
+    1642,
+    1642,
+    1642,
+    1642,
+    1512
+   ]
+  },
+  {
+   "name": "heap limit",
+   "ok": true,
+   "measured": 65,
+   "limit": "<1200 MB"
+  },
+  {
+   "name": "texture limit",
+   "ok": true,
+   "measured": 199,
+   "limit": "<1024 MB"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "samples": [
+   {
+    "heap": 62.99893283843994,
+    "geometries": 99,
+    "textures": 41,
+    "programs": 91,
+    "listeners": 23,
+    "textureMB": 198.54166015625,
+    "objects": 492,
+    "colliders": 1642
+   },
+   {
+    "heap": 63.67112731933594,
+    "geometries": 101,
+    "textures": 50,
+    "programs": 92,
+    "listeners": 23,
+    "textureMB": 198.54166015625,
+    "objects": 492,
+    "colliders": 1642
+   },
+   {
+    "heap": 64.19193649291992,
+    "geometries": 101,
+    "textures": 50,
+    "programs": 92,
+    "listeners": 23,
+    "textureMB": 198.54166015625,
+    "objects": 492,
+    "colliders": 1642
+   },
+   {
+    "heap": 64.2793378829956,
+    "geometries": 102,
+    "textures": 50,
+    "programs": 93,
+    "listeners": 23,
+    "textureMB": 198.54166015625,
+    "objects": 492,
+    "colliders": 1642
+   },
+   {
+    "heap": 64.65602397918701,
+    "geometries": 101,
+    "textures": 50,
+    "programs": 93,
+    "listeners": 23,
+    "textureMB": 198.54166015625,
+    "objects": 492,
+    "colliders": 1642
+   },
+   {
+    "heap": 64.28082847595215,
+    "geometries": 101,
+    "textures": 50,
+    "programs": 93,
+    "listeners": 23,
+    "textureMB": 198.54166015625,
+    "objects": 492,
+    "colliders": 1642
+   },
+   {
+    "heap": 64.36036109924316,
+    "geometries": 98,
+    "textures": 50,
+    "programs": 93,
+    "listeners": 23,
+    "textureMB": 198.54166015625,
+    "objects": 488,
+    "colliders": 1512
+   }
+  ],
+  "simulatedSeconds": 555,
+  "peakHeapMB": 64.65602397918701,
+  "textureMB": 198.54166015625
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:15:53.768Z"
+}

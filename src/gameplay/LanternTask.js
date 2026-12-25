@@ -1,0 +1,11 @@
+import { LANTERNS } from '../world/sites/meta.js';
+/** Four stone lanterns on the shrine approach. Each fades in over two seconds and stays lit for good. */
+export class LanternTask {
+  constructor({ tasks, bus, interiors, lib }) { this.tasks = tasks; this.bus = bus; this.interiors = interiors; this.lib = lib; this.lit = [false, false, false, false]; this.level = [0, 0, 0, 0]; this.t = 0; tasks.register('lightLanterns', { label: 'Light four lanterns', jp: '石灯籠を灯す', reset: () => { this.lit.fill(false); this.level.fill(0); this.show(); }, restore: (t) => { const l = t.data.lit; for (let i = 0; i < 4; i++) { this.lit[i] = Array.isArray(l) ? !!l[i] : t.state === 'done'; this.level[i] = this.lit[i] ? 1 : 0; } this.show(); } }); }
+  light(i, instant) { if (this.lit[i]) return false; this.lit[i] = true; if (instant) this.level[i] = 1; const n = this.state().count; const it = this.interiors.item('shrine.lantern' + i); if (it) { const s = this.interiors.site('shrineHall'); this.bus.emit('sfx', { id: 'match', at: s.world(it.x, it.y + 1.2, it.z) }); } this.tasks.progress('lightLanterns', n / 4, { lit: [...this.lit] }); if (n === 4) this.tasks.complete('lightLanterns', { lit: [...this.lit] }); return true; }
+  state() { return { count: this.lit.filter(Boolean).length, lit: [...this.lit], level: this.level.map(v => +v.toFixed(3)) }; }
+  show() { for (let i = 0; i < 4; i++) { const g = this.interiors.item('shrine.lantern' + i)?.parts.glow; if (g) { const f = this.level[i]; g.visible = f > 0.01; g.material.opacity = f * (0.86 + 0.10 * Math.sin(this.t * 7.3 + i * 2) + 0.05 * Math.sin(this.t * 17.1 + i)); } } }
+  update(dt) { this.t += dt; for (let i = 0; i < 4; i++) if (this.lit[i] && this.level[i] < 1) this.level[i] = Math.min(1, this.level[i] + dt / 2); this.show(); }
+  /** Lamp candidates in local render space. */
+  lamps(out, origin) { const s = this.interiors.site('shrineHall'); if (!s || s.camDist > 60) return; for (let i = 0; i < 4; i++) if (this.level[i] > 0) { const [x, z] = LANTERNS[i], w = s.world(x, 1.36, z, {}); out.push({ id: 'lantern' + i, x: w.x - origin.x, y: w.y, z: w.z - origin.z, color: 0xffa14a, intensity: this.level[i] * (2.6 + 0.25 * Math.sin(this.t * 7.3 + i * 2)), distance: 6.5 }); } }
+}

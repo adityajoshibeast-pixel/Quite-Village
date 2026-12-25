@@ -1,0 +1,421 @@
+{
+ "id": "T22",
+ "name": "Ending",
+ "status": "pass",
+ "seconds": 61.6,
+ "checks": [
+  {
+   "name": "triggered at speed: nothing is taken over",
+   "ok": true,
+   "measured": {
+    "v0": 9.271301847420448,
+    "atSpeed": {
+     "e": {
+      "state": "none",
+      "reason": "tasks",
+      "pending": true,
+      "t": 0,
+      "fade": 0,
+      "path": 0
+     },
+     "mode": "drive",
+     "v": 9.312188772208453
+    },
+    "still": {
+     "mode": "drive",
+     "v": 10.817303642025545,
+     "steer": 0.0038436324749581653,
+     "e": "none"
+    },
+    "stopped": {
+     "e": {
+      "state": "invited",
+      "reason": "tasks",
+      "pending": false,
+      "t": 0,
+      "fade": 0,
+      "path": 0.4188335858818902
+     },
+     "mode": "drive",
+     "car": {
+      "x": 599.5911375335014,
+      "y": 23.854790846505562,
+      "z": 25.06604151596189
+     },
+     "pin": {
+      "x": 2085.3,
+      "z": 243.63,
+      "id": "lookout",
+      "auto": true
+     }
+    }
+   }
+  },
+  {
+   "name": "invitation once safely stopped",
+   "ok": true,
+   "measured": {
+    "e": {
+     "state": "invited",
+     "reason": "tasks",
+     "pending": false,
+     "t": 0,
+     "fade": 0,
+     "path": 0.4188335858818902
+    },
+    "mode": "drive",
+    "car": {
+     "x": 599.5911375335014,
+     "y": 23.854790846505562,
+     "z": 25.06604151596189
+    },
+    "pin": {
+     "x": 2085.3,
+     "z": 243.63,
+     "id": "lookout",
+     "auto": true
+    }
+   }
+  },
+  {
+   "name": "invitation can be put off",
+   "ok": true,
+   "measured": "deferred"
+  },
+  {
+   "name": "last walk from the bay on foot",
+   "ok": true,
+   "measured": {
+    "n": 19,
+    "ok": 19,
+    "metres": 54,
+    "stairs": true
+   }
+  },
+  {
+   "name": "path lanterns lit",
+   "ok": true,
+   "measured": 0.9999999999776198
+  },
+  {
+   "name": "sitting on the bench starts the sunset",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "e": {
+     "state": "seated",
+     "reason": "tasks",
+     "pending": false,
+     "t": 1.5833333333333326,
+     "fade": 0,
+     "path": 0.9999999999999944
+    },
+    "mode": "ending"
+   }
+  },
+  {
+   "name": "valley turns gold",
+   "ok": true,
+   "measured": [
+    {
+     "t": 4.083333333333324,
+     "hours": 11.430368711613315,
+     "mean": 0.5703036798776453,
+     "rb": 0.9427220705700169,
+     "train": true
+    },
+    {
+     "t": 11.083333333333464,
+     "hours": 17.46753999364138,
+     "mean": 0.4769759466352291,
+     "rb": 1.2700519932765602,
+     "train": true
+    },
+    {
+     "t": 17.083333333333645,
+     "hours": 17.828777618812076,
+     "mean": 0.41864817087431794,
+     "rb": 1.462160967869654,
+     "train": true
+    },
+    {
+     "t": 23.083333333333304,
+     "hours": 18.08262562177064,
+     "mean": 0.3791666063377309,
+     "rb": 1.7043535003407828,
+     "train": true
+    }
+   ],
+   "limit": "after an early arrival the clock has reached 17 h by the eleventh second"
+  },
+  {
+   "name": "a distant train passes",
+   "ok": true,
+   "measured": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "title card",
+   "ok": true,
+   "measured": {
+    "state": "title",
+    "reason": "tasks",
+    "pending": false,
+    "t": 29.0166666666663,
+    "fade": 1,
+    "path": 0.9999999999999944,
+    "opacity": 1,
+    "box": true
+   }
+  },
+  {
+   "name": "Continue: dusk, clock stopped, free to walk",
+   "ok": true,
+   "measured": {
+    "mode": "walk",
+    "hours": 18.25,
+    "later": 18.25,
+    "state": "done",
+    "car": {
+     "x": 2135.16,
+     "y": 245.08018081775646,
+     "z": 232.51
+    },
+    "can": 0
+   }
+  },
+  {
+   "name": "car still in its bay",
+   "ok": true,
+   "measured": [
+    {
+     "x": 2135.16,
+     "y": 245.08018081775646,
+     "z": 232.51
+    },
+    {
+     "x": 2135.16,
+     "y": 245.08018081775646,
+     "z": 232.51
+    }
+   ]
+  },
+  {
+   "name": "day running out also invites",
+   "ok": true,
+   "measured": {
+    "state": "invited",
+    "reason": "time",
+    "pending": false,
+    "t": 0,
+    "fade": 0,
+    "path": 0.01
+   }
+  },
+  {
+   "name": "skip leads to the title",
+   "ok": true,
+   "measured": [
+    "seated",
+    "title"
+   ]
+  },
+  {
+   "name": "Restart puts everything back",
+   "ok": true,
+   "measured": {
+    "mode": "walk",
+    "hours": 7.000399305555554,
+    "tasks": true,
+    "leaves": 8,
+    "home": 0,
+    "car": 0,
+    "garage": 0,
+    "end": "none"
+   }
+  },
+  {
+   "name": "No timing holds back the automatic ending",
+   "ok": true,
+   "measured": {
+    "e": "none",
+    "h": 18.49
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "byTasks": {
+   "v0": 9.271301847420448,
+   "atSpeed": {
+    "e": {
+     "state": "none",
+     "reason": "tasks",
+     "pending": true,
+     "t": 0,
+     "fade": 0,
+     "path": 0
+    },
+    "mode": "drive",
+    "v": 9.312188772208453
+   },
+   "still": {
+    "mode": "drive",
+    "v": 10.817303642025545,
+    "steer": 0.0038436324749581653,
+    "e": "none"
+   },
+   "stopped": {
+    "e": {
+     "state": "invited",
+     "reason": "tasks",
+     "pending": false,
+     "t": 0,
+     "fade": 0,
+     "path": 0.4188335858818902
+    },
+    "mode": "drive",
+    "car": {
+     "x": 599.5911375335014,
+     "y": 23.854790846505562,
+     "z": 25.06604151596189
+    },
+    "pin": {
+     "x": 2085.3,
+     "z": 243.63,
+     "id": "lookout",
+     "auto": true
+    }
+   }
+  },
+  "approach": {
+   "defer": "あとで Later",
+   "deferred": "deferred",
+   "out": {
+    "mode": "walk",
+    "car": {
+     "x": 2135.16,
+     "y": 245.08018081775646,
+     "z": 232.51
+    }
+   },
+   "walk": {
+    "n": 19,
+    "ok": 19,
+    "metres": 54,
+    "stairs": true
+   },
+   "lampsOnPath": 0.9999999999776198
+  },
+  "seat": {
+   "used": true,
+   "problems": [],
+   "e": {
+    "state": "seated",
+    "reason": "tasks",
+    "pending": false,
+    "t": 1.5833333333333326,
+    "fade": 0,
+    "path": 0.9999999999999944
+   },
+   "mode": "ending"
+  },
+  "sunset": [
+   {
+    "t": 4.083333333333324,
+    "hours": 11.430368711613315,
+    "mean": 0.5703036798776453,
+    "rb": 0.9427220705700169,
+    "train": true
+   },
+   {
+    "t": 11.083333333333464,
+    "hours": 17.46753999364138,
+    "mean": 0.4769759466352291,
+    "rb": 1.2700519932765602,
+    "train": true
+   },
+   {
+    "t": 17.083333333333645,
+    "hours": 17.828777618812076,
+    "mean": 0.41864817087431794,
+    "rb": 1.462160967869654,
+    "train": true
+   },
+   {
+    "t": 23.083333333333304,
+    "hours": 18.08262562177064,
+    "mean": 0.3791666063377309,
+    "rb": 1.7043535003407828,
+    "train": true
+   }
+  ],
+  "continued": {
+   "mode": "walk",
+   "hours": 18.25,
+   "later": 18.25,
+   "state": "done",
+   "car": {
+    "x": 2135.16,
+    "y": 245.08018081775646,
+    "z": 232.51
+   },
+   "can": 0
+  },
+  "byTime": {
+   "state": {
+    "state": "invited",
+    "reason": "time",
+    "pending": false,
+    "t": 0,
+    "fade": 0,
+    "path": 0.01
+   },
+   "hours": 18.5,
+   "mode": "walk",
+   "seated": "seated",
+   "title": "title",
+   "restart": {
+    "mode": "walk",
+    "hours": 7.000399305555554,
+    "tasks": true,
+    "leaves": 8,
+    "home": 0,
+    "car": 0,
+    "garage": 0,
+    "end": "none"
+   }
+  }
+ },
+ "files": [
+  "T22-last-path.jpg",
+  "T22-sunset-4s.jpg",
+  "T22-sunset-11s.jpg",
+  "T22-sunset-17s.jpg",
+  "T22-sunset-23s.jpg",
+  "T22-title-card.jpg",
+  "T22-after-continue.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:20:47.515Z"
+}

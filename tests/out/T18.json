@@ -1,0 +1,1887 @@
+{
+ "id": "T18",
+ "name": "Quality presets and budgets",
+ "status": "pass",
+ "seconds": 908.2,
+ "checks": [
+  {
+   "name": "high: draw calls",
+   "ok": true,
+   "measured": 233,
+   "limit": "<300"
+  },
+  {
+   "name": "high: triangles",
+   "ok": true,
+   "measured": 927520,
+   "limit": "<1500000"
+  },
+  {
+   "name": "high: a mirror frame is included",
+   "ok": true,
+   "measured": [
+    [
+     "mainStreet-eye",
+     202
+    ],
+    [
+     "mainStreet-dash",
+     165
+    ],
+    [
+     "shop-eye",
+     168
+    ],
+    [
+     "shop-dash",
+     146
+    ],
+    [
+     "postOffice-eye",
+     193
+    ],
+    [
+     "postOffice-dash",
+     178
+    ],
+    [
+     "plaza-eye",
+     233
+    ],
+    [
+     "plaza-dash",
+     212
+    ],
+    [
+     "red mainStreet-eye",
+     200
+    ],
+    [
+     "red mainStreet-dash",
+     159
+    ],
+    [
+     "red plaza-eye",
+     229
+    ],
+    [
+     "red plaza-dash",
+     206
+    ],
+    [
+     "red straight-eye",
+     200
+    ],
+    [
+     "red straight-dash",
+     162
+    ]
+   ]
+  },
+  {
+   "name": "high: resident textures",
+   "ok": true,
+   "measured": 470,
+   "limit": "<1024 MB"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "medium: draw calls",
+   "ok": true,
+   "measured": 221,
+   "limit": "<300"
+  },
+  {
+   "name": "medium: triangles",
+   "ok": true,
+   "measured": 863584,
+   "limit": "<1500000"
+  },
+  {
+   "name": "medium: a mirror frame is included",
+   "ok": true,
+   "measured": [
+    [
+     "mainStreet-eye",
+     200
+    ],
+    [
+     "mainStreet-dash",
+     165
+    ],
+    [
+     "shop-eye",
+     165
+    ],
+    [
+     "shop-dash",
+     146
+    ],
+    [
+     "postOffice-eye",
+     189
+    ],
+    [
+     "postOffice-dash",
+     178
+    ],
+    [
+     "plaza-eye",
+     221
+    ],
+    [
+     "plaza-dash",
+     210
+    ],
+    [
+     "red mainStreet-eye",
+     194
+    ],
+    [
+     "red mainStreet-dash",
+     159
+    ],
+    [
+     "red plaza-eye",
+     219
+    ],
+    [
+     "red plaza-dash",
+     204
+    ],
+    [
+     "red straight-eye",
+     191
+    ],
+    [
+     "red straight-dash",
+     159
+    ]
+   ]
+  },
+  {
+   "name": "medium: resident textures",
+   "ok": true,
+   "measured": 178,
+   "limit": "<1024 MB"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "low: draw calls",
+   "ok": true,
+   "measured": 140,
+   "limit": "<150"
+  },
+  {
+   "name": "low: triangles",
+   "ok": true,
+   "measured": 538559,
+   "limit": "<600000"
+  },
+  {
+   "name": "low: a mirror frame is included",
+   "ok": true,
+   "measured": [
+    [
+     "mainStreet-eye",
+     127
+    ],
+    [
+     "mainStreet-dash",
+     102
+    ],
+    [
+     "shop-eye",
+     102
+    ],
+    [
+     "shop-dash",
+     97
+    ],
+    [
+     "postOffice-eye",
+     115
+    ],
+    [
+     "postOffice-dash",
+     113
+    ],
+    [
+     "plaza-eye",
+     121
+    ],
+    [
+     "plaza-dash",
+     115
+    ],
+    [
+     "red mainStreet-eye",
+     125
+    ],
+    [
+     "red mainStreet-dash",
+     97
+    ],
+    [
+     "red plaza-eye",
+     122
+    ],
+    [
+     "red plaza-dash",
+     114
+    ],
+    [
+     "red straight-eye",
+     107
+    ],
+    [
+     "red straight-dash",
+     91
+    ]
+   ]
+  },
+  {
+   "name": "low: resident textures",
+   "ok": true,
+   "measured": 164,
+   "limit": "<1024 MB"
+  },
+  {
+   "name": "low: edges stay soft",
+   "ok": true,
+   "measured": 0.899,
+   "limit": ">=0.6 less offset variance than Off"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "presets differ visibly",
+   "ok": true,
+   "measured": {
+    "high-mainStreet": {
+     "mean": 0.32363001392293217,
+     "colours": 1405
+    },
+    "high-region-hillside": {
+     "mean": 0.5368901816891591,
+     "colours": 1663
+    },
+    "medium-mainStreet": {
+     "mean": 0.3231982194955041,
+     "colours": 1377
+    },
+    "medium-region-hillside": {
+     "mean": 0.5374313861587747,
+     "colours": 1692
+    },
+    "low-mainStreet": {
+     "mean": 0.356378930918645,
+     "colours": 1254
+    },
+    "low-region-hillside": {
+     "mean": 0.5637724465020811,
+     "colours": 1403
+    }
+   }
+  }
+ ],
+ "fails": [],
+ "data": {
+  "presets": {
+   "high": {
+    "places": {
+     "home-out": [
+      134,
+      587355
+     ],
+     "home-in": [
+      176,
+      693475
+     ],
+     "cafe-out": [
+      132,
+      462613
+     ],
+     "cafe-in": [
+      118,
+      400507
+     ],
+     "station-out": [
+      121,
+      355979
+     ],
+     "shop-out": [
+      107,
+      293573
+     ],
+     "postOffice-out": [
+      107,
+      300273
+     ],
+     "shrineHall-out": [
+      122,
+      651462
+     ],
+     "teaHouse-out": [
+      120,
+      541649
+     ],
+     "bathhouse-out": [
+      124,
+      453675
+     ],
+     "workshop-out": [
+      107,
+      377627
+     ],
+     "lookout-out": [
+      125,
+      554625
+     ],
+     "lookout-in": [
+      119,
+      480871
+     ],
+     "plaza": [
+      99,
+      432337
+     ],
+     "garden": [
+      108,
+      421975
+     ],
+     "stairs": [
+      150,
+      584367
+     ],
+     "homelane": [
+      157,
+      667069
+     ],
+     "mainStreet": [
+      124,
+      577251
+     ],
+     "crossing": [
+      148,
+      563965
+     ],
+     "footbridge": [
+      93,
+      303727
+     ],
+     "river": [
+      124,
+      549811
+     ],
+     "torii": [
+      117,
+      651596
+     ],
+     "overlook": [
+      117,
+      484395
+     ],
+     "region-hillside": [
+      131,
+      496604
+     ],
+     "region-riverside": [
+      99,
+      293281
+     ],
+     "region-terraces": [
+      92,
+      253749
+     ],
+     "region-cedar": [
+      77,
+      363145
+     ],
+     "region-reservoir": [
+      78,
+      589335
+     ],
+     "region-coast": [
+      107,
+      431803
+     ],
+     "region-tea": [
+      108,
+      489662
+     ],
+     "region-ridge": [
+      95,
+      651157
+     ]
+    },
+    "cameras": {
+     "mainStreet-eye": [
+      202,
+      810591,
+      true
+     ],
+     "mainStreet-dash": [
+      165,
+      719813,
+      true
+     ],
+     "mainStreet-chase": [
+      154,
+      593353,
+      false
+     ],
+     "mainStreet-bumper": [
+      126,
+      551640,
+      false
+     ],
+     "shop-eye": [
+      168,
+      445581,
+      true
+     ],
+     "shop-dash": [
+      146,
+      428609,
+      true
+     ],
+     "shop-chase": [
+      132,
+      319795,
+      false
+     ],
+     "shop-bumper": [
+      100,
+      256258,
+      false
+     ],
+     "postOffice-eye": [
+      193,
+      789171,
+      true
+     ],
+     "postOffice-dash": [
+      178,
+      767789,
+      true
+     ],
+     "postOffice-chase": [
+      139,
+      392481,
+      false
+     ],
+     "postOffice-bumper": [
+      114,
+      381058,
+      false
+     ],
+     "plaza-eye": [
+      233,
+      927520,
+      true
+     ],
+     "plaza-dash": [
+      212,
+      894182,
+      true
+     ],
+     "plaza-chase": [
+      163,
+      551013,
+      false
+     ],
+     "plaza-bumper": [
+      139,
+      508176,
+      false
+     ],
+     "red mainStreet-eye": [
+      200,
+      836610,
+      true
+     ],
+     "red mainStreet-dash": [
+      159,
+      742684,
+      true
+     ],
+     "red mainStreet-chase": [
+      154,
+      624352,
+      false
+     ],
+     "red mainStreet-bumper": [
+      129,
+      578664,
+      false
+     ],
+     "red plaza-eye": [
+      229,
+      924351,
+      true
+     ],
+     "red plaza-dash": [
+      206,
+      890293,
+      true
+     ],
+     "red plaza-chase": [
+      161,
+      568390,
+      false
+     ],
+     "red plaza-bumper": [
+      140,
+      512172,
+      false
+     ],
+     "red straight-eye": [
+      200,
+      832141,
+      true
+     ],
+     "red straight-dash": [
+      162,
+      798715,
+      true
+     ],
+     "red straight-chase": [
+      141,
+      453438,
+      false
+     ],
+     "red straight-bumper": [
+      119,
+      389836,
+      false
+     ]
+    },
+    "streets": null,
+    "maxDrawCalls": 233,
+    "maxTriangles": 927520,
+    "textureMB": 469.8119375,
+    "heapMB": 140.50226593017578,
+    "internal": "640x360"
+   },
+   "medium": {
+    "places": {
+     "home-out": [
+      130,
+      565710
+     ],
+     "home-in": [
+      165,
+      649884
+     ],
+     "cafe-out": [
+      123,
+      437748
+     ],
+     "cafe-in": [
+      111,
+      383004
+     ],
+     "station-out": [
+      113,
+      317576
+     ],
+     "shop-out": [
+      102,
+      268712
+     ],
+     "postOffice-out": [
+      99,
+      270666
+     ],
+     "shrineHall-out": [
+      118,
+      586201
+     ],
+     "teaHouse-out": [
+      118,
+      521002
+     ],
+     "bathhouse-out": [
+      122,
+      441524
+     ],
+     "workshop-out": [
+      103,
+      349158
+     ],
+     "lookout-out": [
+      110,
+      485542
+     ],
+     "lookout-in": [
+      110,
+      431276
+     ],
+     "plaza": [
+      92,
+      392690
+     ],
+     "garden": [
+      99,
+      381080
+     ],
+     "stairs": [
+      145,
+      562946
+     ],
+     "homelane": [
+      149,
+      633378
+     ],
+     "mainStreet": [
+      117,
+      555876
+     ],
+     "crossing": [
+      136,
+      516106
+     ],
+     "footbridge": [
+      86,
+      270114
+     ],
+     "river": [
+      114,
+      508552
+     ],
+     "torii": [
+      107,
+      567311
+     ],
+     "overlook": [
+      110,
+      442734
+     ],
+     "region-hillside": [
+      127,
+      462079
+     ],
+     "region-riverside": [
+      96,
+      261474
+     ],
+     "region-terraces": [
+      86,
+      211482
+     ],
+     "region-cedar": [
+      76,
+      324770
+     ],
+     "region-reservoir": [
+      74,
+      512866
+     ],
+     "region-coast": [
+      104,
+      396600
+     ],
+     "region-tea": [
+      103,
+      464933
+     ],
+     "region-ridge": [
+      91,
+      560232
+     ]
+    },
+    "cameras": {
+     "mainStreet-eye": [
+      200,
+      791611,
+      true
+     ],
+     "mainStreet-dash": [
+      165,
+      703329,
+      true
+     ],
+     "mainStreet-chase": [
+      152,
+      574313,
+      false
+     ],
+     "mainStreet-bumper": [
+      124,
+      533634,
+      false
+     ],
+     "shop-eye": [
+      165,
+      422671,
+      true
+     ],
+     "shop-dash": [
+      146,
+      410405,
+      true
+     ],
+     "shop-chase": [
+      129,
+      296771,
+      false
+     ],
+     "shop-bumper": [
+      97,
+      233434,
+      false
+     ],
+     "postOffice-eye": [
+      189,
+      696387,
+      true
+     ],
+     "postOffice-dash": [
+      178,
+      681917,
+      true
+     ],
+     "postOffice-chase": [
+      137,
+      358017,
+      false
+     ],
+     "postOffice-bumper": [
+      110,
+      320196,
+      false
+     ],
+     "plaza-eye": [
+      221,
+      863584,
+      true
+     ],
+     "plaza-dash": [
+      210,
+      841074,
+      true
+     ],
+     "plaza-chase": [
+      151,
+      512651,
+      false
+     ],
+     "plaza-bumper": [
+      127,
+      465464,
+      false
+     ],
+     "red mainStreet-eye": [
+      194,
+      812744,
+      true
+     ],
+     "red mainStreet-dash": [
+      159,
+      726188,
+      true
+     ],
+     "red mainStreet-chase": [
+      148,
+      600426,
+      false
+     ],
+     "red mainStreet-bumper": [
+      123,
+      555880,
+      false
+     ],
+     "red plaza-eye": [
+      219,
+      863031,
+      true
+     ],
+     "red plaza-dash": [
+      204,
+      837207,
+      true
+     ],
+     "red plaza-chase": [
+      149,
+      532704,
+      false
+     ],
+     "red plaza-bumper": [
+      128,
+      476540,
+      false
+     ],
+     "red straight-eye": [
+      191,
+      732625,
+      true
+     ],
+     "red straight-dash": [
+      159,
+      704331,
+      true
+     ],
+     "red straight-chase": [
+      131,
+      399576,
+      false
+     ],
+     "red straight-bumper": [
+      109,
+      336976,
+      false
+     ]
+    },
+    "streets": null,
+    "maxDrawCalls": 221,
+    "maxTriangles": 863584,
+    "textureMB": 177.7775,
+    "heapMB": 189.97034740447998,
+    "internal": "640x360"
+   },
+   "low": {
+    "places": {
+     "home-out": [
+      102,
+      451175
+     ],
+     "home-in": [
+      127,
+      538559
+     ],
+     "cafe-out": [
+      98,
+      343023
+     ],
+     "cafe-in": [
+      87,
+      293027
+     ],
+     "station-out": [
+      79,
+      188803
+     ],
+     "shop-out": [
+      75,
+      147535
+     ],
+     "postOffice-out": [
+      75,
+      160951
+     ],
+     "shrineHall-out": [
+      90,
+      313790
+     ],
+     "teaHouse-out": [
+      84,
+      307109
+     ],
+     "bathhouse-out": [
+      95,
+      345621
+     ],
+     "workshop-out": [
+      74,
+      206141
+     ],
+     "lookout-out": [
+      84,
+      266697
+     ],
+     "lookout-in": [
+      78,
+      222105
+     ],
+     "plaza": [
+      72,
+      213323
+     ],
+     "garden": [
+      79,
+      281123
+     ],
+     "stairs": [
+      105,
+      390773
+     ],
+     "homelane": [
+      116,
+      491981
+     ],
+     "mainStreet": [
+      91,
+      458051
+     ],
+     "crossing": [
+      108,
+      409553
+     ],
+     "footbridge": [
+      61,
+      170521
+     ],
+     "river": [
+      80,
+      285403
+     ],
+     "torii": [
+      83,
+      308894
+     ],
+     "overlook": [
+      76,
+      210353
+     ],
+     "region-hillside": [
+      100,
+      345898
+     ],
+     "region-riverside": [
+      71,
+      143735
+     ],
+     "region-terraces": [
+      60,
+      127387
+     ],
+     "region-cedar": [
+      53,
+      166431
+     ],
+     "region-reservoir": [
+      57,
+      250563
+     ],
+     "region-coast": [
+      70,
+      185139
+     ],
+     "region-tea": [
+      75,
+      288869
+     ],
+     "region-ridge": [
+      71,
+      290466
+     ]
+    },
+    "cameras": {
+     "mainStreet-eye": [
+      127,
+      452764,
+      true
+     ],
+     "mainStreet-dash": [
+      102,
+      376810,
+      true
+     ],
+     "mainStreet-chase": [
+      124,
+      487114,
+      false
+     ],
+     "mainStreet-bumper": [
+      95,
+      445771,
+      false
+     ],
+     "shop-eye": [
+      102,
+      226366,
+      true
+     ],
+     "shop-dash": [
+      97,
+      229542,
+      true
+     ],
+     "shop-chase": [
+      103,
+      192674,
+      false
+     ],
+     "shop-bumper": [
+      70,
+      127265,
+      false
+     ],
+     "postOffice-eye": [
+      115,
+      277260,
+      true
+     ],
+     "postOffice-dash": [
+      113,
+      274504,
+      true
+     ],
+     "postOffice-chase": [
+      109,
+      215374,
+      false
+     ],
+     "postOffice-bumper": [
+      81,
+      173201,
+      false
+     ],
+     "plaza-eye": [
+      121,
+      346275,
+      true
+     ],
+     "plaza-dash": [
+      115,
+      336875,
+      true
+     ],
+     "plaza-chase": [
+      126,
+      402986,
+      false
+     ],
+     "plaza-bumper": [
+      95,
+      340297,
+      false
+     ],
+     "red mainStreet-eye": [
+      125,
+      464109,
+      true
+     ],
+     "red mainStreet-dash": [
+      97,
+      387379,
+      true
+     ],
+     "red mainStreet-chase": [
+      123,
+      515747,
+      false
+     ],
+     "red mainStreet-bumper": [
+      98,
+      472929,
+      false
+     ],
+     "red plaza-eye": [
+      122,
+      395108,
+      true
+     ],
+     "red plaza-dash": [
+      114,
+      384988,
+      true
+     ],
+     "red plaza-chase": [
+      122,
+      421061,
+      false
+     ],
+     "red plaza-bumper": [
+      96,
+      350427,
+      false
+     ],
+     "red straight-eye": [
+      107,
+      294410,
+      true
+     ],
+     "red straight-dash": [
+      91,
+      286082,
+      true
+     ],
+     "red straight-chase": [
+      101,
+      288393,
+      false
+     ],
+     "red straight-bumper": [
+      76,
+      221941,
+      false
+     ]
+    },
+    "streets": {
+     "points": 76,
+     "bothKinds": 76,
+     "rows": [
+      [
+       140,
+       468312,
+       true,
+       "mini",
+       "alley-00",
+       57.6,
+       -4
+      ],
+      [
+       139,
+       514177,
+       true,
+       "mini",
+       "tour-04",
+       194.2,
+       146
+      ],
+      [
+       139,
+       520691,
+       true,
+       "super",
+       "tour-04",
+       286.6,
+       155.8
+      ],
+      [
+       137,
+       424940,
+       true,
+       "mini",
+       "tour-00",
+       13,
+       -30
+      ],
+      [
+       137,
+       436725,
+       true,
+       "super",
+       "home-hill-00",
+       7.3,
+       184.2
+      ],
+      [
+       136,
+       487793,
+       true,
+       "super",
+       "garden-plaza-00",
+       57,
+       -49
+      ],
+      [
+       136,
+       407862,
+       true,
+       "mini",
+       "switchback-00",
+       384.4,
+       69.5
+      ],
+      [
+       135,
+       425233,
+       true,
+       "mini",
+       "switchback-00",
+       216.9,
+       71.8
+      ],
+      [
+       134,
+       447531,
+       true,
+       "super",
+       "tour-39",
+       12.9,
+       29.9
+      ],
+      [
+       132,
+       429122,
+       true,
+       "mini",
+       "tour-04",
+       376.6,
+       157.1
+      ],
+      [
+       132,
+       408738,
+       true,
+       "mini",
+       "tour-04",
+       376.6,
+       157.1
+      ],
+      [
+       131,
+       433620,
+       true,
+       "mini",
+       "stairs-00",
+       44.3,
+       26
+      ],
+      [
+       131,
+       483035,
+       true,
+       "super",
+       "stairs-01",
+       87.8,
+       26
+      ],
+      [
+       131,
+       449234,
+       true,
+       "mini",
+       "plaza-w-00",
+       45.6,
+       -66.2
+      ],
+      [
+       131,
+       337622,
+       true,
+       "mini",
+       "switchback-00",
+       384.4,
+       69.5
+      ],
+      [
+       130,
+       374907,
+       true,
+       "mini",
+       "tour-38",
+       13.1,
+       80.9
+      ],
+      [
+       130,
+       401680,
+       true,
+       "mini",
+       "stairs-00",
+       44.3,
+       26
+      ],
+      [
+       130,
+       376595,
+       true,
+       "mini",
+       "home-hill-00",
+       19.1,
+       93.2
+      ],
+      [
+       130,
+       313354,
+       true,
+       "mini",
+       "straight",
+       167.5,
+       -383.4
+      ],
+      [
+       129,
+       459173,
+       true,
+       "super",
+       "tour-04",
+       286.6,
+       155.8
+      ],
+      [
+       127,
+       429115,
+       true,
+       "mini",
+       "tour-04",
+       194.2,
+       146
+      ],
+      [
+       127,
+       396963,
+       true,
+       "super",
+       "tour-38",
+       27.5,
+       172
+      ],
+      [
+       127,
+       370377,
+       true,
+       "mini",
+       "switchback-00",
+       216.9,
+       71.8
+      ],
+      [
+       127,
+       401028,
+       true,
+       "mini",
+       "home-hill-00",
+       -45,
+       260.6
+      ],
+      [
+       126,
+       432528,
+       true,
+       "mini",
+       "tour-03",
+       101.4,
+       59.5
+      ],
+      [
+       126,
+       423998,
+       true,
+       "super",
+       "tour-04",
+       115.7,
+       101.9
+      ],
+      [
+       126,
+       390849,
+       true,
+       "mini",
+       "switchback-00",
+       106.6,
+       103.9
+      ],
+      [
+       125,
+       372549,
+       true,
+       "super",
+       "home-hill-00",
+       -121,
+       314
+      ],
+      [
+       125,
+       325909,
+       true,
+       "mini",
+       "straight",
+       235.1,
+       -216.5
+      ],
+      [
+       124,
+       383848,
+       true,
+       "super",
+       "tour-39",
+       12.9,
+       29.9
+      ],
+      [
+       122,
+       373976,
+       true,
+       "mini",
+       "alley-00",
+       57.6,
+       -4
+      ],
+      [
+       122,
+       439525,
+       true,
+       "super",
+       "switchback-00",
+       303.8,
+       74
+      ],
+      [
+       121,
+       361740,
+       true,
+       "mini",
+       "tour-01",
+       98.9,
+       -84.2
+      ],
+      [
+       121,
+       437906,
+       true,
+       "mini",
+       "tour-38",
+       38.9,
+       249
+      ],
+      [
+       121,
+       323125,
+       true,
+       "super",
+       "straight",
+       266.6,
+       -132.3
+      ],
+      [
+       120,
+       398306,
+       true,
+       "super",
+       "tour-01",
+       30.6,
+       -107.4
+      ],
+      [
+       120,
+       416243,
+       true,
+       "super",
+       "straight",
+       131.8,
+       -62.3
+      ],
+      [
+       119,
+       412881,
+       true,
+       "super",
+       "stairs-01",
+       87.8,
+       26
+      ],
+      [
+       119,
+       417047,
+       true,
+       "super",
+       "plaza-e-00",
+       87.2,
+       -72.8
+      ],
+      [
+       119,
+       411454,
+       true,
+       "super",
+       "switchback-00",
+       170.4,
+       141.9
+      ],
+      [
+       119,
+       366171,
+       true,
+       "mini",
+       "home-hill-00",
+       19.1,
+       93.2
+      ],
+      [
+       118,
+       410741,
+       true,
+       "super",
+       "tour-02b",
+       101.9,
+       -33.4
+      ],
+      [
+       118,
+       351005,
+       true,
+       "mini",
+       "straight",
+       221.5,
+       -62.7
+      ],
+      [
+       118,
+       283189,
+       true,
+       "super",
+       "straight",
+       201.3,
+       -299.9
+      ],
+      [
+       117,
+       350971,
+       true,
+       "mini",
+       "tour-03",
+       101.4,
+       59.5
+      ],
+      [
+       117,
+       320643,
+       true,
+       "super",
+       "tour-38",
+       -202.7,
+       262.3
+      ],
+      [
+       117,
+       382465,
+       true,
+       "super",
+       "tour-38",
+       -40.1,
+       298
+      ],
+      [
+       117,
+       402187,
+       true,
+       "super",
+       "home-hill-00",
+       7.3,
+       184.2
+      ],
+      [
+       114,
+       319896,
+       true,
+       "mini",
+       "tour-00",
+       13,
+       -30
+      ],
+      [
+       114,
+       359085,
+       true,
+       "super",
+       "tour-38",
+       27.5,
+       172
+      ],
+      [
+       114,
+       335503,
+       true,
+       "mini",
+       "switchback-00",
+       106.6,
+       103.9
+      ],
+      [
+       112,
+       347148,
+       true,
+       "super",
+       "tour-04",
+       115.7,
+       101.9
+      ],
+      [
+       112,
+       344621,
+       true,
+       "mini",
+       "tour-38",
+       13.1,
+       80.9
+      ],
+      [
+       112,
+       406358,
+       true,
+       "mini",
+       "home-hill-00",
+       -45,
+       260.6
+      ],
+      [
+       111,
+       418369,
+       true,
+       "super",
+       "tour-38",
+       -40.1,
+       298
+      ],
+      [
+       111,
+       306553,
+       true,
+       "mini",
+       "straight",
+       221.5,
+       -62.7
+      ],
+      [
+       109,
+       348941,
+       true,
+       "super",
+       "tour-38",
+       -202.7,
+       262.3
+      ],
+      [
+       109,
+       360838,
+       true,
+       "mini",
+       "tour-38",
+       -124,
+       290.1
+      ],
+      [
+       109,
+       289721,
+       true,
+       "super",
+       "straight",
+       133.8,
+       -466.9
+      ],
+      [
+       108,
+       397786,
+       true,
+       "mini",
+       "tour-38",
+       38.9,
+       249
+      ],
+      [
+       108,
+       387947,
+       true,
+       "super",
+       "switchback-00",
+       170.4,
+       141.9
+      ],
+      [
+       108,
+       441691,
+       true,
+       "super",
+       "switchback-00",
+       303.8,
+       74
+      ],
+      [
+       107,
+       375429,
+       true,
+       "super",
+       "tour-01",
+       30.6,
+       -107.4
+      ],
+      [
+       107,
+       359185,
+       true,
+       "super",
+       "tour-02b",
+       101.9,
+       -33.4
+      ],
+      [
+       107,
+       372649,
+       true,
+       "super",
+       "garden-plaza-00",
+       57,
+       -49
+      ],
+      [
+       107,
+       309699,
+       true,
+       "super",
+       "plaza-e-00",
+       87.2,
+       -72.8
+      ],
+      [
+       107,
+       259600,
+       true,
+       "mini",
+       "straight",
+       167.5,
+       -383.4
+      ],
+      [
+       106,
+       355566,
+       true,
+       "mini",
+       "tour-38",
+       -124,
+       290.1
+      ],
+      [
+       106,
+       344604,
+       true,
+       "mini",
+       "plaza-w-00",
+       45.6,
+       -66.2
+      ],
+      [
+       105,
+       290059,
+       true,
+       "super",
+       "straight",
+       131.8,
+       -62.3
+      ],
+      [
+       105,
+       239992,
+       true,
+       "mini",
+       "straight",
+       235.1,
+       -216.5
+      ],
+      [
+       104,
+       292465,
+       true,
+       "super",
+       "straight",
+       266.6,
+       -132.3
+      ],
+      [
+       104,
+       292059,
+       true,
+       "super",
+       "straight",
+       133.8,
+       -466.9
+      ],
+      [
+       102,
+       308184,
+       true,
+       "mini",
+       "tour-01",
+       98.9,
+       -84.2
+      ],
+      [
+       102,
+       270499,
+       true,
+       "super",
+       "straight",
+       201.3,
+       -299.9
+      ],
+      [
+       99,
+       360399,
+       true,
+       "super",
+       "home-hill-00",
+       -121,
+       314
+      ]
+     ]
+    },
+    "maxDrawCalls": 140,
+    "maxTriangles": 538559,
+    "textureMB": 164.19693359375,
+    "heapMB": 99.67871189117432,
+    "internal": "480x270"
+   }
+  },
+  "looks": {
+   "high-mainStreet": {
+    "mean": 0.32363001392293217,
+    "colours": 1405
+   },
+   "high-region-hillside": {
+    "mean": 0.5368901816891591,
+    "colours": 1663
+   },
+   "medium-mainStreet": {
+    "mean": 0.3231982194955041,
+    "colours": 1377
+   },
+   "medium-region-hillside": {
+    "mean": 0.5374313861587747,
+    "colours": 1692
+   },
+   "low-mainStreet": {
+    "mean": 0.356378930918645,
+    "colours": 1254
+   },
+   "low-region-hillside": {
+    "mean": 0.5637724465020811,
+    "colours": 1403
+   }
+  }
+ },
+ "files": [
+  "T18-high-mainStreet.jpg",
+  "T18-high-region-hillside.jpg",
+  "T18-medium-mainStreet.jpg",
+  "T18-medium-region-hillside.jpg",
+  "T18-low-mainStreet.jpg",
+  "T18-low-region-hillside.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:13:12.763Z"
+}

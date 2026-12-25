@@ -1,0 +1,11 @@
+// T03 Tour. Every landmark, eight regions, ten interiors, garage and cockpit at noon, and the outdoor ones again at golden hour.
+// Camera set-ups only: these pictures judge the view and prove nothing about traversal.
+export const id = 'T03', name = 'Tour pictures';
+export async function run(t) {
+  const p = await t.open({ settings: { quality: 'high', headMovement: 0 } }); const S = await p.evaluate(() => __game.Layout.screenshots.map(s => ({ id: s.id, kind: s.kind }))); t.data.shots = {}; let bad = [];
+  const take = async (key, inside) => { const s = await p.evaluate(async () => { await __game.settle(); const im = __game.pixels(), url = document.querySelector('canvas').toDataURL('image/jpeg', 0.9); /* same frame for numbers and picture */ return { ...IMG.stats(im), url }; }); t.dataUrl(`T03-${key}.jpg`, s.url); t.data.shots[key] = { dominant: +s.dominant.toFixed(3), black: +s.black.toFixed(4), clipped: +s.clipped.toFixed(4), mean: +s.mean.toFixed(3) }; if (s.dominant > 0.97 || (!inside && s.black > 0.02)) bad.push([key, t.data.shots[key]]); };
+  for (const [label, hour] of [['noon', 12], ['golden', 17]]) { await p.evaluate((h) => { __game.setTime(h); }, hour); for (const s of S) { if (label === 'golden' && s.kind === 'interior') continue; await p.evaluate((id) => __game.viewpoint(id), s.id); await take(`${label}-${s.id}`, s.kind === 'interior'); } }
+  await p.evaluate(() => { __game.viewpoint(null); __game.setTime(12); __game.teleport('home'); const w = T.world('home', -4.7, 0.05, 3.9); __game.player.set(w.x, w.z, w.yaw + 0.55, w.y); __game.player.look(w.yaw + 0.55, -0.12); __game.step(5); }); await take('noon-garage', true);
+  for (const cam of ['eye', 'dash', 'chase', 'bumper']) { await p.evaluate((c) => { const l = __game.Layout.landmarks.find(q => q.id === 'mainStreet'); if (!__game.vehicle().occupied) __game.placeCar(l.x, l.z, l.heading, { seat: true }); __game.game.vcam.set(c); __game.step(40); }, cam); await take(`noon-cockpit-${cam}`, cam === 'dash'); }
+  t.check('pictures taken', Object.keys(t.data.shots).length >= 70, Object.keys(t.data.shots).length, '>=70'); t.check('no flat or black frames', !bad.length, bad.slice(0, 6), 'dominant <=97 %, black <=2 % outdoors'); t.clean();
+}

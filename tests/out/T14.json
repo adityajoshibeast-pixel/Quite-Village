@@ -1,0 +1,259 @@
+{
+ "id": "T14",
+ "name": "Solitude",
+ "status": "pass",
+ "seconds": 33.5,
+ "checks": [
+  {
+   "name": "no file named after a being",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no class for a being",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no being in any scene",
+   "ok": true,
+   "measured": [],
+   "limit": "zero"
+  },
+  {
+   "name": "no character system",
+   "ok": true,
+   "measured": [
+    "time",
+    "clockT",
+    "wind",
+    "sky",
+    "light",
+    "interiors",
+    "petals",
+    "player",
+    "interactor",
+    "garage",
+    "vcam",
+    "vehicle",
+    "cockpit",
+    "hands",
+    "held",
+    "pour",
+    "lanterns",
+    "bell",
+    "leaves",
+    "delivery",
+    "sites",
+    "help",
+    "photo",
+    "ending",
+    "ambient",
+    "sfxSys"
+   ]
+  },
+  {
+   "name": "bird calls exist as sound only",
+   "ok": true,
+   "measured": {
+    "n0": 0,
+    "calls": [
+     [
+      "bird_sparrow",
+      8
+     ],
+     [
+      "bird_warbler",
+      8
+     ],
+     [
+      "bird_tit",
+      4
+     ]
+    ],
+    "meshes": 0,
+    "ids": [
+     "bird_warbler",
+     "bird_tit",
+     "bird_sparrow",
+     "bird_cuckoo",
+     "bird_lark",
+     "bird_kite",
+     "birds"
+    ]
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "objectNames": 263,
+  "sample": [
+   "held",
+   "handL",
+   "hand",
+   "wrist",
+   "index1",
+   "index2",
+   "index3",
+   "middle1",
+   "middle2",
+   "middle3",
+   "ring1",
+   "ring2",
+   "ring3",
+   "pinky1",
+   "pinky2",
+   "pinky3",
+   "thumb1",
+   "thumb2",
+   "thumb3",
+   "handL:skin",
+   "palm",
+   "sleeve",
+   "handR",
+   "handR:skin",
+   "sky",
+   "world",
+   "horizon",
+   "open sea",
+   "crossing",
+   "barrier",
+   "crossing:lamps",
+   "tunnel",
+   "train car",
+   "garage",
+   "garage:door",
+   "garage:rails",
+   "garden leaves",
+   "leaf piles",
+   "leaf mounds",
+   "item:broom",
+   "broom:main",
+   "map board face",
+   "ground",
+   "road",
+   "scenery",
+   "cloth",
+   "cables",
+   "fine",
+   "home:shell",
+   "home:interior",
+   "home:glass",
+   "home:paper",
+   "home:cloth",
+   "door:home.front",
+   "door:home.side",
+   "farGround",
+   "farScenery",
+   "tree:sakuraA:0",
+   "tree:sakuraA:1",
+   "tree:sakuraB:0",
+   "tree:sakuraB:1",
+   "tree:broadA:0",
+   "tree:broadA:1",
+   "tree:broadB:0",
+   "tree:broadB:1",
+   "tree:cedarA:0",
+   "tree:cedarA:1",
+   "tree:cedarB:0",
+   "tree:cedarB:1",
+   "tree:pine:0",
+   "tree:pine:1",
+   "tree:bamboo:0",
+   "tree:bamboo:1",
+   "tree:shrub:0",
+   "tree:shrub:1",
+   "tree:azalea:0",
+   "tree:azalea:1",
+   "tree:impostors",
+   "grass",
+   "petals"
+  ],
+  "systems": [
+   "time",
+   "clockT",
+   "wind",
+   "sky",
+   "light",
+   "interiors",
+   "petals",
+   "player",
+   "interactor",
+   "garage",
+   "vcam",
+   "vehicle",
+   "cockpit",
+   "hands",
+   "held",
+   "pour",
+   "lanterns",
+   "bell",
+   "leaves",
+   "delivery",
+   "sites",
+   "help",
+   "photo",
+   "ending",
+   "ambient",
+   "sfxSys"
+  ],
+  "playerHands": [
+   "handL",
+   "hand",
+   "handL:skin",
+   "handR",
+   "handR:skin",
+   "car:handbrake",
+   "driverHands",
+   "super:handbrake",
+   "bath.tap:handle"
+  ],
+  "birds": {
+   "n0": 0,
+   "calls": [
+    [
+     "bird_sparrow",
+     8
+    ],
+    [
+     "bird_warbler",
+     8
+    ],
+    [
+     "bird_tit",
+     4
+    ]
+   ],
+   "meshes": 0,
+   "ids": [
+    "bird_warbler",
+    "bird_tit",
+    "bird_sparrow",
+    "bird_cuckoo",
+    "bird_lark",
+    "bird_kite",
+    "birds"
+   ]
+  }
+ },
+ "files": [
+  "T14-train.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:18:01.541Z"
+}

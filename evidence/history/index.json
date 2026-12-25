@@ -1,0 +1,1721 @@
+[
+ {
+  "view": "world-map",
+  "n": 1,
+  "file": "world-map/01_draft.jpg",
+  "verdict": "draft",
+  "problem": "First terrain: jagged 20 m erosion noise and an artificial fan-shaped bowl below the dam.",
+  "fix": "Blurred the erosion noise twice, rebuilt the valley profile so the river no longer raises the land around it.",
+  "time": "2026-12-24 22:42:00"
+ },
+ {
+  "view": "world-map",
+  "n": 2,
+  "file": "world-map/02_better.jpg",
+  "verdict": "better",
+  "problem": "Second circuit draft (87.9 km): spurs removed, but the town, sites and footpaths were not placed yet.",
+  "fix": "Added the ten destinations, side roads, hiking trails, bridges, bays and the railway.",
+  "time": "2026-12-24 22:42:00"
+ },
+ {
+  "view": "world-map",
+  "n": 3,
+  "file": "world-map/03_good.jpg",
+  "verdict": "good",
+  "problem": "Full region map: signed circuit in eight colours, shortcuts in orange, footpaths in brown, stairs in magenta.",
+  "fix": "",
+  "time": "2026-12-24 22:42:00"
+ },
+ {
+  "view": "textures",
+  "n": 1,
+  "file": "textures/01_good.jpg",
+  "verdict": "good",
+  "problem": "All 32 generated surface layers (albedo above, normal/roughness below) checked for seams and colour.",
+  "fix": "",
+  "time": "2026-12-24 22:46:01"
+ },
+ {
+  "view": "textures",
+  "n": 2,
+  "file": "textures/02_good.jpg",
+  "verdict": "good",
+  "problem": "Foliage cut-outs: blossom, leaves, cedar, pine, bamboo, grass, reeds, fern, rice, rapeseed, tea.",
+  "fix": "",
+  "time": "2026-12-24 22:47:54"
+ },
+ {
+  "view": "textures",
+  "n": 3,
+  "file": "textures/03_good.jpg",
+  "verdict": "good",
+  "problem": "Original signs, labels, posters, bath mural (invented names).",
+  "fix": "",
+  "time": "2026-12-24 22:48:24"
+ },
+ {
+  "view": "textures",
+  "n": 4,
+  "file": "textures/04_draft.jpg",
+  "verdict": "draft",
+  "problem": "Instrument face: the full-tank letter F was red instead of the empty letter E.",
+  "fix": "Red now marks E (empty) and H (hot) only.",
+  "time": "2026-12-24 22:48:24"
+ },
+ {
+  "view": "home-lane",
+  "n": 1,
+  "file": "home-lane/01_draft.jpg",
+  "verdict": "draft",
+  "problem": "First render of the home lane: works, but the street is bare and nothing marks the edges of the plots.",
+  "fix": "Fences, hedges, poles, planters and a kerb line added along the lane.",
+  "time": "2026-12-24 23:26:11"
+ },
+ {
+  "view": "home-genkan",
+  "n": 1,
+  "file": "home-genkan/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Timber far too dark and red, plaster looked like leopard spots, and the house across the lane blocked the morning sun.",
+  "fix": "Wood tints now give the real colour, plaster occlusion was softened, and the facing houses moved to open the valley view and let the 7 am light in.",
+  "time": "2026-12-24 23:26:11"
+ },
+ {
+  "view": "home-genkan",
+  "n": 2,
+  "file": "home-genkan/02_better.jpg",
+  "verdict": "better",
+  "problem": "Morning light reaches the tiles and the wood reads as wood; walls still slightly too white.",
+  "fix": "Plaster toned down; rooms later baked.",
+  "time": "2026-12-24 23:28:49"
+ },
+ {
+  "view": "home-front",
+  "n": 1,
+  "file": "home-front/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "White plaster was blown out and bloomed; the plot had no garden trees.",
+  "fix": "Plaster albedo lowered and highlights capped; cherry and hedge planted.",
+  "time": "2026-12-24 23:28:49"
+ },
+ {
+  "view": "plaza",
+  "n": 1,
+  "file": "plaza/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The blossom plaza had no cherry trees at all because every tree was cleared from it.",
+  "fix": "Trees are planted after the plaza is cleared.",
+  "time": "2026-12-24 23:28:49"
+ },
+ {
+  "view": "stair-street",
+  "n": 1,
+  "file": "stair-street/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The lane's embankment buried part of the stone path, leaving a hole in the paving.",
+  "fix": "Stone path now wins over the road embankment.",
+  "time": "2026-12-24 23:28:49"
+ },
+ {
+  "view": "main-street",
+  "n": 1,
+  "file": "main-street/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The clock shop's sign showed a clock face stretched across it (two atlas cells shared one name).",
+  "fix": "The two signs got separate atlas cells.",
+  "time": "2026-12-24 23:28:49"
+ },
+ {
+  "view": "crossing",
+  "n": 1,
+  "file": "crossing/01_draft.jpg",
+  "verdict": "draft",
+  "problem": "Crossing works, but the hills behind look like a golf course instead of Japanese woodland.",
+  "fix": "Hills replanted with cedar and mixed woodland.",
+  "time": "2026-12-24 23:28:49"
+ },
+ {
+  "view": "home-front",
+  "n": 2,
+  "file": "home-front/02_better.jpg",
+  "verdict": "better",
+  "problem": "Walls hold detail now, cherry and hedge planted, power-line shadow falls across the forecourt.",
+  "fix": "Paths and garden dressed; shadows later made solid under the eaves.",
+  "time": "2026-12-24 23:29:59"
+ },
+ {
+  "view": "plaza",
+  "n": 2,
+  "file": "plaza/02_good.jpg",
+  "verdict": "good",
+  "problem": "Thirteen cherries ring the plaza and drop petals and shade.",
+  "fix": "",
+  "time": "2026-12-24 23:29:59"
+ },
+ {
+  "view": "stair-street",
+  "n": 2,
+  "file": "stair-street/02_better.jpg",
+  "verdict": "better",
+  "problem": "Paving is continuous; path wins over the road embankment.",
+  "fix": "Rail and planting added in later passes.",
+  "time": "2026-12-24 23:29:59"
+ },
+ {
+  "view": "river-boardwalk",
+  "n": 1,
+  "file": "river-boardwalk/01_good.jpg",
+  "verdict": "good",
+  "problem": "First look at the boardwalk with cherries, reeds and railing.",
+  "fix": "",
+  "time": "2026-12-24 23:29:59"
+ },
+ {
+  "view": "overlook",
+  "n": 1,
+  "file": "overlook/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The sunset works, but a grassy hump hides the valley the lodge is supposed to overlook.",
+  "fix": "Hill crest below the lodge cut back so the valley opens under the railing.",
+  "time": "2026-12-24 23:29:59"
+ },
+ {
+  "view": "shrine-approach",
+  "n": 1,
+  "file": "shrine-approach/01_good.jpg",
+  "verdict": "good",
+  "problem": "Cedar avenue and stone ascent to the shrine.",
+  "fix": "",
+  "time": "2026-12-24 23:29:59"
+ },
+ {
+  "view": "interior-cafe",
+  "n": 1,
+  "file": "interior-cafe/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Room is far too dark: no bounced light yet.",
+  "fix": "Daylight baked with Cycles, pendant lamps switched on.",
+  "time": "2026-12-24 23:31:27"
+ },
+ {
+  "view": "interior-station",
+  "n": 1,
+  "file": "interior-station/01_better.jpg",
+  "verdict": "better",
+  "problem": "Waiting room, stove, ticket window and platform doors read well; still flat without baked light.",
+  "fix": "Baked daylight.",
+  "time": "2026-12-24 23:31:28"
+ },
+ {
+  "view": "interior-shop",
+  "n": 1,
+  "file": "interior-shop/01_better.jpg",
+  "verdict": "better",
+  "problem": "Shelves, honesty box and price cards in place.",
+  "fix": "Baked daylight; coin box works.",
+  "time": "2026-12-24 23:31:28"
+ },
+ {
+  "view": "interior-post",
+  "n": 1,
+  "file": "interior-post/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Meadow grass came up through the floor because two ground pads fought over the height.",
+  "fix": "Building pads now carry a priority, so the floor stays clear.",
+  "time": "2026-12-24 23:31:28"
+ },
+ {
+  "view": "interior-shrine",
+  "n": 1,
+  "file": "interior-shrine/01_better.jpg",
+  "verdict": "better",
+  "problem": "Bell, rope, inner rail and altar in place.",
+  "fix": "Baked daylight; steps lowered so the hall can be climbed.",
+  "time": "2026-12-24 23:31:28"
+ },
+ {
+  "view": "interior-tea",
+  "n": 1,
+  "file": "interior-tea/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Tatami room is gloomy; shoji should glow.",
+  "fix": "Shoji let light through; baked daylight and wider eye adaptation.",
+  "time": "2026-12-24 23:31:28"
+ },
+ {
+  "view": "interior-bath",
+  "n": 1,
+  "file": "interior-bath/01_good.jpg",
+  "verdict": "good",
+  "problem": "Mural, tiled baths and washing places.",
+  "fix": "",
+  "time": "2026-12-24 23:31:28"
+ },
+ {
+  "view": "interior-workshop",
+  "n": 1,
+  "file": "interior-workshop/01_better.jpg",
+  "verdict": "better",
+  "problem": "Wheel, clay table and cherry view through the windows; dark floor.",
+  "fix": "Baked daylight.",
+  "time": "2026-12-24 23:31:28"
+ },
+ {
+  "view": "interior-lookout",
+  "n": 1,
+  "file": "interior-lookout/01_better.jpg",
+  "verdict": "better",
+  "problem": "Upper room with closed shutters and telescope.",
+  "fix": "Baked daylight; shutters open onto the balcony.",
+  "time": "2026-12-24 23:31:28"
+ },
+ {
+  "view": "home-genkan",
+  "n": 3,
+  "file": "home-genkan/03_better.jpg",
+  "verdict": "better",
+  "problem": "Hall with side door open to the garage at 11:00.",
+  "fix": "Start point moved so the car can be seen at once.",
+  "time": "2026-12-24 23:31:28"
+ },
+ {
+  "view": "exterior-cafe",
+  "n": 1,
+  "file": "exterior-cafe/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Name board is buried in the roof; roof throws a hollow shadow, only its frame is dark.",
+  "fix": "Board moved onto brackets in front of the eave; roof sheets now cast from both faces.",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-cafe",
+  "n": 2,
+  "file": "exterior-cafe/02_good.jpg",
+  "verdict": "good",
+  "problem": "喫茶 ひだまり is readable and the shadow is solid.",
+  "fix": "",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-station",
+  "n": 1,
+  "file": "exterior-station/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Station name hidden under the eave; hollow roof shadow.",
+  "fix": "Same fix as the cafe.",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-station",
+  "n": 2,
+  "file": "exterior-station/02_good.jpg",
+  "verdict": "good",
+  "problem": "Name readable, shadow solid.",
+  "fix": "",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-post",
+  "n": 1,
+  "file": "exterior-post/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Post office name cut in half by the blue roof.",
+  "fix": "Board moved in front of the eave.",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-post",
+  "n": 2,
+  "file": "exterior-post/02_good.jpg",
+  "verdict": "good",
+  "problem": "Name readable.",
+  "fix": "",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-workshop",
+  "n": 1,
+  "file": "exterior-workshop/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Pottery sign disappears into the roof.",
+  "fix": "Board moved in front of the eave.",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-workshop",
+  "n": 2,
+  "file": "exterior-workshop/02_good.jpg",
+  "verdict": "good",
+  "problem": "川辺の窯 is readable.",
+  "fix": "",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-lookout",
+  "n": 1,
+  "file": "exterior-lookout/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "A cherry trunk stands in front of the camera and hides the lodge.",
+  "fix": "Viewpoint moved to the path.",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-lookout",
+  "n": 2,
+  "file": "exterior-lookout/02_good.jpg",
+  "verdict": "good",
+  "problem": "Lodge, sign and door are visible with blossom framing.",
+  "fix": "",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-bath",
+  "n": 1,
+  "file": "exterior-bath/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Roof shadow is hollow.",
+  "fix": "Roof sheets cast from both faces.",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-bath",
+  "n": 2,
+  "file": "exterior-bath/02_good.jpg",
+  "verdict": "good",
+  "problem": "Solid shadow, noren and chimney read well.",
+  "fix": "",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-shop",
+  "n": 1,
+  "file": "exterior-shop/01_better.jpg",
+  "verdict": "better",
+  "problem": "Farm shop with awnings and produce outside.",
+  "fix": "Name board moved in front of the eaves.",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-shrine",
+  "n": 1,
+  "file": "exterior-shrine/01_better.jpg",
+  "verdict": "better",
+  "problem": "Hall in the cedars with four stone lanterns.",
+  "fix": "Solid roof shadow; steps lowered.",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "exterior-tea",
+  "n": 1,
+  "file": "exterior-tea/01_better.jpg",
+  "verdict": "better",
+  "problem": "Tea house on the rise with pine and bamboo.",
+  "fix": "Stepping stone joined to the sill.",
+  "time": "2026-12-24 23:35:28"
+ },
+ {
+  "view": "overlook",
+  "n": 2,
+  "file": "overlook/02_good.jpg",
+  "verdict": "good",
+  "problem": "Valley, river road and ridgelines visible under the low sun.",
+  "fix": "",
+  "time": "2026-12-24 23:35:29"
+ },
+ {
+  "view": "car-front",
+  "n": 1,
+  "file": "car-front/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "First car: sun glare on the rear glass washes out everything, paint looks chipped, bonnet gapes at the nose.",
+  "fix": "The glare was not sunlight: pinched seat corners had zero-length normals, which became NaN and flooded the bloom. Normals repaired in the mesh builder; clean paint; bonnet joined to the nose.",
+  "time": "2026-12-24 23:44:48"
+ },
+ {
+  "view": "car-side",
+  "n": 1,
+  "file": "car-side/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Glare spots in the windows; chipped paint.",
+  "fix": "Same fixes.",
+  "time": "2026-12-24 23:44:48"
+ },
+ {
+  "view": "car-driver-view",
+  "n": 1,
+  "file": "car-driver-view/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Cabin almost black, no dials visible, mirror housing pokes through its glass.",
+  "fix": "Lighter materials, dial binnacle brought forward, housing reshaped.",
+  "time": "2026-12-24 23:44:48"
+ },
+ {
+  "view": "car-dials",
+  "n": 1,
+  "file": "car-dials/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The dash pad covers the instrument cluster completely.",
+  "fix": "Cluster and hood moved in front of the pad, wheel moved 25 mm.",
+  "time": "2026-12-24 23:44:48"
+ },
+ {
+  "view": "car-front",
+  "n": 2,
+  "file": "car-front/02_better.jpg",
+  "verdict": "better",
+  "problem": "Clean body, readable plate and cabin. Head lamps still have a stray ring through the lens.",
+  "fix": "Stray ring removed.",
+  "time": "2026-12-24 23:51:17"
+ },
+ {
+  "view": "car-rear",
+  "n": 1,
+  "file": "car-rear/01_better.jpg",
+  "verdict": "better",
+  "problem": "Tail lamps half sunk into the body and the rear pillar flares out.",
+  "fix": "Lamps moved out 17 mm, pillar foot moved in.",
+  "time": "2026-12-24 23:51:17"
+ },
+ {
+  "view": "car-side",
+  "n": 2,
+  "file": "car-side/02_good.jpg",
+  "verdict": "good",
+  "problem": "Clean silhouette, no glare.",
+  "fix": "",
+  "time": "2026-12-24 23:51:17"
+ },
+ {
+  "view": "car-driver-view",
+  "n": 2,
+  "file": "car-driver-view/02_better.jpg",
+  "verdict": "better",
+  "problem": "Road, bonnet, dials and mirrors are readable. Hands still missing, mirrors still blank.",
+  "fix": "Hands, mirrors and brighter cabin added.",
+  "time": "2026-12-24 23:51:17"
+ },
+ {
+  "view": "car-dials",
+  "n": 2,
+  "file": "car-dials/02_good.jpg",
+  "verdict": "good",
+  "problem": "Both dials legible through the rim.",
+  "fix": "",
+  "time": "2026-12-24 23:51:17"
+ },
+ {
+  "view": "car-passenger-side",
+  "n": 1,
+  "file": "car-passenger-side/01_better.jpg",
+  "verdict": "better",
+  "problem": "Door card, vents and glovebox in place.",
+  "fix": "Cabin trim lightened.",
+  "time": "2026-12-24 23:51:17"
+ },
+ {
+  "view": "opening-view",
+  "n": 1,
+  "file": "opening-view/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "First opening frame looks at the front door; the parked car cannot be seen through the side door, no shoes in view.",
+  "fix": "Start point moved beside the front door, side door shifted 22 cm, shoes placed by the step.",
+  "time": "2026-12-25 00:28:12"
+ },
+ {
+  "view": "opening-view",
+  "n": 2,
+  "file": "opening-view/02_better.jpg",
+  "verdict": "better",
+  "problem": "Car visible through the side door, shoes by the step. Light still flat before the bake.",
+  "fix": "Indoor light baked.",
+  "time": "2026-12-25 00:28:12"
+ },
+ {
+  "view": "car-driver-view",
+  "n": 3,
+  "file": "car-driver-view/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "Dash nearly black in shade; both hands pile up over the dials after a turn; wrist ends in torn spikes.",
+  "fix": "Cabin light raised, hands walk back to nine and three when the wheel rests, wrist mesh closed.",
+  "time": "2026-12-25 00:28:12"
+ },
+ {
+  "view": "car-driver-view",
+  "n": 4,
+  "file": "car-driver-view/04_good.jpg",
+  "verdict": "good",
+  "problem": "Warm readable cabin, dials clear between the hands, live mirrors.",
+  "fix": "",
+  "time": "2026-12-25 00:28:12"
+ },
+ {
+  "view": "car-dashboard-camera",
+  "n": 1,
+  "file": "car-dashboard-camera/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Hands cover the speedometer, sleeves clip into torn wrists, dash black.",
+  "fix": "Hand re-grip logic and wrist mesh rebuilt.",
+  "time": "2026-12-25 00:28:12"
+ },
+ {
+  "view": "car-door",
+  "n": 1,
+  "file": "car-door/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Driver door swings inwards through the cabin.",
+  "fix": "Hinge direction reversed.",
+  "time": "2026-12-25 00:28:12"
+ },
+ {
+  "view": "car-look-back",
+  "n": 1,
+  "file": "car-look-back/01_better.jpg",
+  "verdict": "better",
+  "problem": "Rear view for reversing works; seat fabric shows moire rings.",
+  "fix": "Coarser weave on the seats.",
+  "time": "2026-12-25 00:28:12"
+ },
+ {
+  "view": "car-turning",
+  "n": 1,
+  "file": "car-turning/01_good.jpg",
+  "verdict": "good",
+  "problem": "Hands shuffle along the rim while the wheel turns.",
+  "fix": "",
+  "time": "2026-12-25 00:28:12"
+ },
+ {
+  "view": "garage-door",
+  "n": 1,
+  "file": "garage-door/01_better.jpg",
+  "verdict": "better",
+  "problem": "Door opens in sections and the morning comes in.",
+  "fix": "Shutter colliders checked with the car against it.",
+  "time": "2026-12-25 00:28:12"
+ },
+ {
+  "view": "pour-over",
+  "n": 1,
+  "file": "pour-over/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Second kettle left on the counter while pouring; room too dark.",
+  "fix": "Counter kettle hides while it is in the hand; baked light pending.",
+  "time": "2026-12-25 00:28:12"
+ },
+ {
+  "view": "lanterns-at-dusk",
+  "n": 1,
+  "file": "lanterns-at-dusk/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "All four lanterns are lit, but nothing glows: the flame shape sat 2 mm inside the paper and the lamps had not faded in.",
+  "fix": "Flame moved outside the paper, lamps catch up when a still is taken.",
+  "time": "2026-12-25 01:51:56"
+ },
+ {
+  "view": "lanterns-at-dusk",
+  "n": 2,
+  "file": "lanterns-at-dusk/02_good.jpg",
+  "verdict": "good",
+  "problem": "Four warm lanterns with light on the grass and path.",
+  "fix": "",
+  "time": "2026-12-25 01:51:56"
+ },
+ {
+  "view": "pour-over",
+  "n": 2,
+  "file": "pour-over/02_good.jpg",
+  "verdict": "good",
+  "problem": "Warm lamp light, stream, wet grounds, rising coffee, one kettle only.",
+  "fix": "",
+  "time": "2026-12-25 01:51:56"
+ },
+ {
+  "view": "cafe-counter",
+  "n": 1,
+  "file": "cafe-counter/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Room dim: the four lamp slots were still held by the shrine lanterns.",
+  "fix": "Old lamps are released and new ones lit in the same step after a jump.",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "cafe-counter",
+  "n": 2,
+  "file": "cafe-counter/02_good.jpg",
+  "verdict": "good",
+  "problem": "Pendant lamps light the counter.",
+  "fix": "",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "cup-to-window",
+  "n": 1,
+  "file": "cup-to-window/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The cup is missing from the hand although the game says it is being carried.",
+  "fix": "Raising the cup now runs in the fixed step instead of only while drawing.",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "cup-to-window",
+  "n": 2,
+  "file": "cup-to-window/02_better.jpg",
+  "verdict": "better",
+  "problem": "Cup in hand; the thumb dips into the coffee.",
+  "fix": "Hand moved out to the handle.",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "cup-to-window",
+  "n": 3,
+  "file": "cup-to-window/03_good.jpg",
+  "verdict": "good",
+  "problem": "Cup set down by the window, steaming.",
+  "fix": "",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "shrine-bell",
+  "n": 1,
+  "file": "shrine-bell/01_better.jpg",
+  "verdict": "better",
+  "problem": "Rope and hall seen after a jump; on foot the first step was too high to climb.",
+  "fix": "Steps lowered from 29 to 19 cm each; the rope stays gripped when the bell view opens.",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "shrine-bell",
+  "n": 2,
+  "file": "shrine-bell/02_good.jpg",
+  "verdict": "good",
+  "problem": "Reached on foot from the path.",
+  "fix": "",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "garden-leaves",
+  "n": 1,
+  "file": "garden-leaves/01_better.jpg",
+  "verdict": "better",
+  "problem": "A pile vanished in under a second of sweeping.",
+  "fix": "Sweeping slowed to at least two seconds a pile.",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "garden-leaves",
+  "n": 2,
+  "file": "garden-leaves/02_good.jpg",
+  "verdict": "good",
+  "problem": "Eight piles along the garden path.",
+  "fix": "",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "parcel",
+  "n": 1,
+  "file": "parcel/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Hands empty: the test looked past the shelf, so nothing was picked up. Window frames are yellow with noisy dashes.",
+  "fix": "Aimed at the parcel; pale frames are painted white instead of tinted wood.",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "parcel",
+  "n": 2,
+  "file": "parcel/02_better.jpg",
+  "verdict": "better",
+  "problem": "Stamped parcel in both hands. Frames still yellow.",
+  "fix": "Paint material for pale frames.",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "post-office-window",
+  "n": 1,
+  "file": "post-office-window/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Window frames yellow and speckled.",
+  "fix": "Pale paint no longer multiplies the brown wood texture.",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "post-office-window",
+  "n": 2,
+  "file": "post-office-window/02_good.jpg",
+  "verdict": "good",
+  "problem": "White painted frames, sea beyond the road.",
+  "fix": "",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "station-platform",
+  "n": 1,
+  "file": "station-platform/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The meadow shows a grid of stripes: the 2.5 m grass tile repeats in the distance.",
+  "fix": "Far grass is read turned and five times larger, so tiles never line up.",
+  "time": "2026-12-25 01:51:57"
+ },
+ {
+  "view": "station-platform",
+  "n": 2,
+  "file": "station-platform/02_good.jpg",
+  "verdict": "good",
+  "problem": "Stripes gone.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "lookout-balcony",
+  "n": 1,
+  "file": "lookout-balcony/01_better.jpg",
+  "verdict": "better",
+  "problem": "Mown-lawn stripes below the rail.",
+  "fix": "Same change to the ground shader.",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "lookout-balcony",
+  "n": 2,
+  "file": "lookout-balcony/02_good.jpg",
+  "verdict": "good",
+  "problem": "Valley, dam and hills from the bench.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-home",
+  "n": 1,
+  "file": "interior-home/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Living room far too dark at 11:30.",
+  "fix": "Eye adaptation set for each building from the daylight its windows let in.",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-home",
+  "n": 2,
+  "file": "interior-home/02_good.jpg",
+  "verdict": "good",
+  "problem": "Room reads clearly, lamp warm.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-cafe",
+  "n": 2,
+  "file": "interior-cafe/02_good.jpg",
+  "verdict": "good",
+  "problem": "Baked daylight, lamps on, reached on foot.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-station",
+  "n": 2,
+  "file": "interior-station/02_good.jpg",
+  "verdict": "good",
+  "problem": "Baked daylight, lamps on, reached on foot.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-shop",
+  "n": 2,
+  "file": "interior-shop/02_good.jpg",
+  "verdict": "good",
+  "problem": "Baked daylight, lamps on, reached on foot.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-post",
+  "n": 2,
+  "file": "interior-post/02_good.jpg",
+  "verdict": "good",
+  "problem": "Baked daylight, lamps on, reached on foot.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-shrine",
+  "n": 2,
+  "file": "interior-shrine/02_good.jpg",
+  "verdict": "good",
+  "problem": "Baked daylight, lamps on, reached on foot.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-tea",
+  "n": 2,
+  "file": "interior-tea/02_good.jpg",
+  "verdict": "good",
+  "problem": "Baked daylight, lamps on, reached on foot.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-bath",
+  "n": 2,
+  "file": "interior-bath/02_good.jpg",
+  "verdict": "good",
+  "problem": "Baked daylight, lamps on, reached on foot.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-workshop",
+  "n": 2,
+  "file": "interior-workshop/02_good.jpg",
+  "verdict": "good",
+  "problem": "Baked daylight, lamps on, reached on foot.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "interior-lookout",
+  "n": 2,
+  "file": "interior-lookout/02_good.jpg",
+  "verdict": "good",
+  "problem": "Baked daylight, lamps on, reached on foot.",
+  "fix": "",
+  "time": "2026-12-25 01:51:58"
+ },
+ {
+  "view": "car-dashboard-shadow",
+  "n": 1,
+  "file": "car-dashboard-shadow/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Sunlit dashboard shows a dotted weave: three.js turns its five shadow samples by a per-pixel noise.",
+  "fix": "Own shadow filter: a tent over 3, 5 or 7 texels, just as soft and without any pattern.",
+  "time": "2026-12-25 02:50:28"
+ },
+ {
+  "view": "car-dashboard-shadow",
+  "n": 2,
+  "file": "car-dashboard-shadow/02_good.jpg",
+  "verdict": "good",
+  "problem": "Smooth dashboard, soft shadow edges kept.",
+  "fix": "",
+  "time": "2026-12-25 02:50:28"
+ },
+ {
+  "view": "graphics-reset",
+  "n": 1,
+  "file": "graphics-reset/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "After the browser lost and restored the graphics context all sun shadows were missing (right side of the street and the shutter fully lit).",
+  "fix": "My own alpha check had switched off the reversed depth range with a state reset; the check now leaves the state alone and old handles are dropped cleanly.",
+  "time": "2026-12-25 02:50:28"
+ },
+ {
+  "view": "graphics-reset",
+  "n": 2,
+  "file": "graphics-reset/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same picture as before the loss; mean difference 0.7 %, from drifting clouds.",
+  "fix": "",
+  "time": "2026-12-25 02:50:29"
+ },
+ {
+  "view": "sunset-bench",
+  "n": 1,
+  "file": "sunset-bench/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Sitting down in the morning, the clock still showed 13:16 after 14 of 26 seconds, so the gold lasted three seconds only.",
+  "fix": "The day now runs through in the first nine seconds and the gold gets the remaining seventeen.",
+  "time": "2026-12-25 02:50:29"
+ },
+ {
+  "view": "sunset-bench",
+  "n": 2,
+  "file": "sunset-bench/02_good.jpg",
+  "verdict": "good",
+  "problem": "Eleventh second: low sun already.",
+  "fix": "",
+  "time": "2026-12-25 02:50:29"
+ },
+ {
+  "view": "sunset-bench",
+  "n": 3,
+  "file": "sunset-bench/03_good.jpg",
+  "verdict": "good",
+  "problem": "Twenty-third second: sun touches the ridge.",
+  "fix": "",
+  "time": "2026-12-25 02:50:29"
+ },
+ {
+  "view": "title-card",
+  "n": 1,
+  "file": "title-card/01_good.jpg",
+  "verdict": "good",
+  "problem": "Closing card with its two choices.",
+  "fix": "",
+  "time": "2026-12-25 02:50:29"
+ },
+ {
+  "view": "corner-shading",
+  "n": 1,
+  "file": "corner-shading/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Medium quality: dark horizontal smears on flat ground along the lower edge. The half-resolution shading read depth between two pixels.",
+  "fix": "First try: round the position to a pixel before reading.",
+  "time": "2026-12-25 03:35:30"
+ },
+ {
+  "view": "corner-shading",
+  "n": 2,
+  "file": "corner-shading/02_bad.jpg",
+  "verdict": "bad",
+  "problem": "That try was wrong: rounding fell on either side by chance and drew a lattice of dark bars.",
+  "fix": "Pixels are now addressed by whole numbers, never by rounded fractions.",
+  "time": "2026-12-25 03:35:30"
+ },
+ {
+  "view": "corner-shading",
+  "n": 3,
+  "file": "corner-shading/03_good.jpg",
+  "verdict": "good",
+  "problem": "Clean ground, contact shading under the machine and the steps kept.",
+  "fix": "",
+  "time": "2026-12-25 03:35:30"
+ },
+ {
+  "view": "room-brightness",
+  "n": 1,
+  "file": "room-brightness/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "At noon the farm shop, station, bath and pottery were as dim as in the evening (average brightness 0.10 to 0.16).",
+  "fix": "Eye adaptation for every room raised by a fifth to a half.",
+  "time": "2026-12-25 03:35:30"
+ },
+ {
+  "view": "room-brightness",
+  "n": 2,
+  "file": "room-brightness/02_good.jpg",
+  "verdict": "good",
+  "problem": "Shelves, floor and price tags readable, window not burnt out.",
+  "fix": "",
+  "time": "2026-12-25 03:35:30"
+ },
+ {
+  "view": "shrine-gate",
+  "n": 1,
+  "file": "shrine-gate/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The place is called Shrine Torii, but there was no gate at all, only a dark staircase in the forest.",
+  "fix": "Vermilion gate with name board, straw rope, two lit stone lanterns and a name stone at the foot; a stone gate where the steps end.",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "shrine-gate",
+  "n": 2,
+  "file": "shrine-gate/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera with the gate.",
+  "fix": "",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "shrine-gate",
+  "n": 3,
+  "file": "shrine-gate/03_good.jpg",
+  "verdict": "good",
+  "problem": "New stone gate at the top, framing the hall.",
+  "fix": "",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "garden-view",
+  "n": 1,
+  "file": "garden-view/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The garden was a bare lawn with eight heaps on it.",
+  "fix": "Raked gravel bed with stone groups, lantern, water basin, bench, clipped shrubs under a pine and a bamboo fence, all clear of the leaf piles.",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "garden-view",
+  "n": 2,
+  "file": "garden-view/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera, now a garden.",
+  "fix": "",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "overlook",
+  "n": 3,
+  "file": "overlook/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "A bare, curved embankment like a stadium wall stood in the middle of the last view of the day.",
+  "fix": "Trees on both sides of that hairpin. The first try planted only the lower side and missed the visible one.",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "overlook",
+  "n": 4,
+  "file": "overlook/04_good.jpg",
+  "verdict": "good",
+  "problem": "Forest hides the bank, the valley reads in layers.",
+  "fix": "",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "overlook",
+  "n": 5,
+  "file": "overlook/05_good.jpg",
+  "verdict": "good",
+  "problem": "Same place shortly before sunset.",
+  "fix": "",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "flower-field",
+  "n": 1,
+  "file": "flower-field/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Rape blossom glowed like a lamp at noon; no single plant was visible.",
+  "fix": "Flower brightness cut, first too far (orange), then set in between.",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "flower-field",
+  "n": 2,
+  "file": "flower-field/02_good.jpg",
+  "verdict": "good",
+  "problem": "Yellow with visible stalks.",
+  "fix": "",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "dam-knoll",
+  "n": 1,
+  "file": "dam-knoll/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The hill beside the dam was a perfect cone.",
+  "fix": "Top flattened into a rounded wooded knoll.",
+  "time": "2026-12-25 03:57:52"
+ },
+ {
+  "view": "dam-knoll",
+  "n": 2,
+  "file": "dam-knoll/02_good.jpg",
+  "verdict": "good",
+  "problem": "A low wooded headland with the small lake gate at its foot.",
+  "fix": "",
+  "time": "2026-12-25 03:58:33"
+ },
+ {
+  "view": "car-look-back",
+  "n": 2,
+  "file": "car-look-back/02_bad.jpg",
+  "verdict": "bad",
+  "problem": "Rings on every seat: the cover was gathered into one point in the middle of the backrest, and its threads fell between the pixels of the texture.",
+  "fix": "Covers cut in three straight pieces with piping, thread count set to a power of two.",
+  "time": "2026-12-25 04:22:06"
+ },
+ {
+  "view": "car-look-back",
+  "n": 3,
+  "file": "car-look-back/03_good.jpg",
+  "verdict": "good",
+  "problem": "Straight weave with piping, no rings.",
+  "fix": "",
+  "time": "2026-12-25 04:22:06"
+ },
+ {
+  "view": "cabin-sun",
+  "n": 1,
+  "file": "cabin-sun/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Shadow of the car's own roof lay on the dashboard in 6 cm steps, because the shadow map is far too coarse for a car cabin.",
+  "fix": "Sunlight inside the cabin now asks whether the ray leaves through a pane.",
+  "time": "2026-12-25 04:22:06"
+ },
+ {
+  "view": "cabin-sun",
+  "n": 2,
+  "file": "cabin-sun/02_good.jpg",
+  "verdict": "good",
+  "problem": "Five in the afternoon: the pillar draws a soft shadow across the dashboard.",
+  "fix": "",
+  "time": "2026-12-25 04:22:06"
+ },
+ {
+  "view": "cabin-sun",
+  "n": 3,
+  "file": "cabin-sun/03_good.jpg",
+  "verdict": "good",
+  "problem": "Noon: sun through the side window on the seat.",
+  "fix": "",
+  "time": "2026-12-25 04:22:06"
+ },
+ {
+  "view": "bath-water",
+  "n": 1,
+  "file": "bath-water/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The bath water looked like a white board: it mirrored the open sky although it is indoors.",
+  "fix": "Reflection taken from the room, not from the sky.",
+  "time": "2026-12-25 04:22:06"
+ },
+ {
+  "view": "bath-water",
+  "n": 2,
+  "file": "bath-water/02_better.jpg",
+  "verdict": "better",
+  "problem": "Darker, still too bright.",
+  "fix": "Reflection lowered further.",
+  "time": "2026-12-25 04:22:06"
+ },
+ {
+  "view": "lake-trees",
+  "n": 1,
+  "file": "lake-trees/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Trees stood in the water of the reservoir.",
+  "fix": "No planting on ground below the lake level.",
+  "time": "2026-12-25 04:22:06"
+ },
+ {
+  "view": "lake-trees",
+  "n": 2,
+  "file": "lake-trees/02_good.jpg",
+  "verdict": "good",
+  "problem": "Clear water to the shore.",
+  "fix": "",
+  "time": "2026-12-25 04:22:06"
+ },
+ {
+  "view": "lens-blur",
+  "n": 1,
+  "file": "lens-blur/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "On High everything nearer than about eighty metres was out of focus when looking into the distance: the near side of the lens formula ignored how far the focus was.",
+  "fix": "Thin-lens formula on both sides; only what is right in front of the eye stays soft.",
+  "time": "2026-12-25 04:52:35"
+ },
+ {
+  "view": "lens-blur",
+  "n": 2,
+  "file": "lens-blur/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera, sharp trees, road and grass.",
+  "fix": "",
+  "time": "2026-12-25 04:52:35"
+ },
+ {
+  "view": "hedges",
+  "n": 1,
+  "file": "hedges/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Every garden hedge was built inside out: the near faces were missing and one looked into a black trough.",
+  "fix": "Winding of the hedge sheet corrected; then every mesh of the village scanned for parts that face inwards.",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "hedges",
+  "n": 2,
+  "file": "hedges/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera, clipped green hedges.",
+  "fix": "",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "hedges",
+  "n": 3,
+  "file": "hedges/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "Seen from the road: a black trough instead of a hedge.",
+  "fix": "Same correction.",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "hedges",
+  "n": 4,
+  "file": "hedges/04_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera.",
+  "fix": "",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "tea-rows",
+  "n": 1,
+  "file": "tea-rows/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The same mistake in all tea fields: rows drawn from the inside, black strips in between.",
+  "fix": "Winding of the rows and their ends corrected. The scan also found the roof of the train the wrong way round.",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "tea-rows",
+  "n": 2,
+  "file": "tea-rows/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera: round, dense tea rows with bare soil between them.",
+  "fix": "",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "tea-rows",
+  "n": 3,
+  "file": "tea-rows/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "The field from the slope: only dark ribs.",
+  "fix": "Same correction.",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "tea-rows",
+  "n": 4,
+  "file": "tea-rows/04_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera.",
+  "fix": "",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "interior-cafe",
+  "n": 3,
+  "file": "interior-cafe/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "At noon the room was still too dim, and light from the windows stayed blue all the way into the corners.",
+  "fix": "Eye adaptation raised again; light deep in a room now takes the warm tone of wood and plaster.",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "interior-station",
+  "n": 3,
+  "file": "interior-station/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "At noon the room was still too dim, and light from the windows stayed blue all the way into the corners.",
+  "fix": "Eye adaptation raised again; light deep in a room now takes the warm tone of wood and plaster.",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "interior-shop",
+  "n": 3,
+  "file": "interior-shop/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "At noon the room was still too dim, and light from the windows stayed blue all the way into the corners.",
+  "fix": "Eye adaptation raised again; light deep in a room now takes the warm tone of wood and plaster.",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "interior-post",
+  "n": 3,
+  "file": "interior-post/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "At noon the room was still too dim, and light from the windows stayed blue all the way into the corners.",
+  "fix": "Eye adaptation raised again; light deep in a room now takes the warm tone of wood and plaster.",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "interior-shrine",
+  "n": 3,
+  "file": "interior-shrine/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "At noon the room was still too dim, and light from the windows stayed blue all the way into the corners.",
+  "fix": "Eye adaptation raised again; light deep in a room now takes the warm tone of wood and plaster.",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "interior-tea",
+  "n": 3,
+  "file": "interior-tea/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "At noon the room was still too dim, and light from the windows stayed blue all the way into the corners.",
+  "fix": "Eye adaptation raised again; light deep in a room now takes the warm tone of wood and plaster.",
+  "time": "2026-12-25 04:58:49"
+ },
+ {
+  "view": "interior-bath",
+  "n": 3,
+  "file": "interior-bath/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "At noon the room was still too dim, and light from the windows stayed blue all the way into the corners.",
+  "fix": "Eye adaptation raised again; light deep in a room now takes the warm tone of wood and plaster.",
+  "time": "2026-12-25 04:58:50"
+ },
+ {
+  "view": "interior-workshop",
+  "n": 3,
+  "file": "interior-workshop/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "At noon the room was still too dim, and light from the windows stayed blue all the way into the corners.",
+  "fix": "Eye adaptation raised again; light deep in a room now takes the warm tone of wood and plaster.",
+  "time": "2026-12-25 04:58:50"
+ },
+ {
+  "view": "interior-lookout",
+  "n": 3,
+  "file": "interior-lookout/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "At noon the room was still too dim, and light from the windows stayed blue all the way into the corners.",
+  "fix": "Eye adaptation raised again; light deep in a room now takes the warm tone of wood and plaster.",
+  "time": "2026-12-25 04:58:50"
+ },
+ {
+  "view": "street-north",
+  "n": 1,
+  "file": "street-north/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The two-hour drive test ran into a shop: twelve houses at the north end of the main street stood up to six metres on the road. The rows were drawn along a straight line, the road had been relaxed into a curve later.",
+  "fix": "Rows now follow the finished road. Every house, pole, rail, sign and tree of the region is checked against every road.",
+  "time": "2026-12-25 05:12:29"
+ },
+ {
+  "view": "street-north",
+  "n": 2,
+  "file": "street-north/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera: both edge lines visible, poles and cables back in place.",
+  "fix": "",
+  "time": "2026-12-25 05:12:29"
+ },
+ {
+  "view": "street-north",
+  "n": 3,
+  "file": "street-north/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "Seen from above: the right-hand row covers the lane.",
+  "fix": "Same correction.",
+  "time": "2026-12-25 05:12:30"
+ },
+ {
+  "view": "street-north",
+  "n": 4,
+  "file": "street-north/04_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera: the road runs free between the rows.",
+  "fix": "",
+  "time": "2026-12-25 05:12:30"
+ },
+ {
+  "view": "sunken-road",
+  "n": 1,
+  "file": "sunken-road/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Eighty metres of the signed circuit lay up to four metres under water: every hollow below the level of the reservoir was filled, even far from its shore.",
+  "fix": "The lake now ends at its real shore.",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "sunken-road",
+  "n": 2,
+  "file": "sunken-road/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera: dry road with guard rail and forest.",
+  "fix": "",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "sunken-road",
+  "n": 3,
+  "file": "sunken-road/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "From above: the Gorge Road crossed the circuit on another level, so a car would have fallen through the crossing.",
+  "fix": "The Gorge Road now meets the circuit in a proper junction. All crossings of the region were checked for height.",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "sunken-road",
+  "n": 4,
+  "file": "sunken-road/04_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera: a plain T-junction.",
+  "fix": "",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "dam-wall",
+  "n": 1,
+  "file": "dam-wall/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The dam had no wall: a road deck floated in the air and the lake stood behind it like a slab of glass.",
+  "fix": "Concrete gravity dam with spillway gates, piers, joints and a basin at its foot.",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "dam-wall",
+  "n": 2,
+  "file": "dam-wall/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera from the valley.",
+  "fix": "",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "dam-wall",
+  "n": 3,
+  "file": "dam-wall/03_bad.jpg",
+  "verdict": "bad",
+  "problem": "The same from higher up: the water simply ends.",
+  "fix": "Water now stops on the centre line of the dam.",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "dam-wall",
+  "n": 4,
+  "file": "dam-wall/04_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera.",
+  "fix": "",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "dam-wall",
+  "n": 5,
+  "file": "dam-wall/05_bad.jpg",
+  "verdict": "bad",
+  "problem": "From the lake one looked under the road into the valley.",
+  "fix": "Upstream face of the wall.",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "dam-wall",
+  "n": 6,
+  "file": "dam-wall/06_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera.",
+  "fix": "",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "road-bridge",
+  "n": 1,
+  "file": "road-bridge/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Road bridges were paper thin: no slab, no piers, only the railings threw a shadow, and the ramps filled half of the river.",
+  "fix": "Slab, girders, piers and abutments; ramps may no longer fill the river.",
+  "time": "2026-12-25 05:50:18"
+ },
+ {
+  "view": "road-bridge",
+  "n": 2,
+  "file": "road-bridge/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera.",
+  "fix": "",
+  "time": "2026-12-25 05:50:19"
+ },
+ {
+  "view": "river-boardwalk",
+  "n": 2,
+  "file": "river-boardwalk/02_bad.jpg",
+  "verdict": "bad",
+  "problem": "Half of the river beside the boardwalk was a dry brown flat, because the terrace of the town spilled into the river bed.",
+  "fix": "The channel is cut last, after town, roads and paths.",
+  "time": "2026-12-25 05:50:19"
+ },
+ {
+  "view": "river-boardwalk",
+  "n": 3,
+  "file": "river-boardwalk/03_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera: water right beside the boardwalk.",
+  "fix": "",
+  "time": "2026-12-25 05:50:19"
+ },
+ {
+  "view": "shrine-parking",
+  "n": 1,
+  "file": "shrine-parking/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Car park at the shrine: a patch of meadow in the asphalt and three cedars standing on it. The two-hour drive also hit the name stone of the new gate, which stood on the lane.",
+  "fix": "Ground is kept below every paved area, trees keep off car parks, the gate moved to the foot of the steps.",
+  "time": "2026-12-25 05:50:19"
+ },
+ {
+  "view": "shrine-parking",
+  "n": 2,
+  "file": "shrine-parking/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera: free and clean.",
+  "fix": "",
+  "time": "2026-12-25 05:50:19"
+ },
+ {
+  "view": "river-valley-road",
+  "n": 1,
+  "file": "river-valley-road/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "On the River Valley Road the hillside lay across the lane.",
+  "fix": "Ground is kept below every road; 685,000 points of all roads checked, 7 remain within centimetres.",
+  "time": "2026-12-25 05:50:19"
+ },
+ {
+  "view": "river-valley-road",
+  "n": 2,
+  "file": "river-valley-road/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera.",
+  "fix": "",
+  "time": "2026-12-25 05:50:19"
+ },
+ {
+  "view": "phone-walk",
+  "n": 1,
+  "file": "phone-walk/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "On a phone the stick and the look area did nothing. The game captured the cursor as on a computer, so fingers reported no position, and the frame loop cleared the stick. The picture was also drawn far too small for the screen.",
+  "fix": "No cursor capture on touch screens, the stick keeps its value, 0.8 million pixels instead of 0.2.",
+  "time": "2026-12-25 06:47:17"
+ },
+ {
+  "view": "phone-walk",
+  "n": 2,
+  "file": "phone-walk/02_good.jpg",
+  "verdict": "good",
+  "problem": "Walking by thumb, checked with real touch events (T31).",
+  "fix": "",
+  "time": "2026-12-25 06:47:17"
+ },
+ {
+  "view": "phone-drive",
+  "n": 1,
+  "file": "phone-drive/01_better.jpg",
+  "verdict": "better",
+  "problem": "Two fingers steer and accelerate, but the pedals sat above the small switches.",
+  "fix": "Pedals larger and lowest, under the thumb; a waiting ring shows where the stick is.",
+  "time": "2026-12-25 06:47:17"
+ },
+ {
+  "view": "phone-drive",
+  "n": 2,
+  "file": "phone-drive/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same place, new layout.",
+  "fix": "",
+  "time": "2026-12-25 06:47:17"
+ },
+ {
+  "view": "daylight-home",
+  "n": 1,
+  "file": "daylight-home/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "7:00, 12:00, 16:30, 18:00 and 18:30 in the entrance hall: brighter in the evening than at noon, because rooms had been lifted for the whole day and the sky raised the exposure at dusk once more.",
+  "fix": "Rooms have their own adaptation, highest at noon.",
+  "time": "2026-12-25 07:26:49"
+ },
+ {
+  "view": "daylight-plaza",
+  "n": 1,
+  "file": "daylight-plaza/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The same hours on the plaza: the last half hour went dark so fast that the light seemed to jump.",
+  "fix": "The last sunlight fades longer and the eye opens evenly.",
+  "time": "2026-12-25 07:26:49"
+ },
+ {
+  "view": "daylight-home",
+  "n": 2,
+  "file": "daylight-home/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same five hours: noon is the brightest.",
+  "fix": "",
+  "time": "2026-12-25 07:31:10"
+ },
+ {
+  "view": "daylight-plaza",
+  "n": 2,
+  "file": "daylight-plaza/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same five hours: dusk falls evenly.",
+  "fix": "",
+  "time": "2026-12-25 07:31:10"
+ },
+ {
+  "view": "hands-shade",
+  "n": 1,
+  "file": "hands-shade/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "In the shade the hands were grey like stone and the trim steel blue.",
+  "fix": "Skin and trim keep a warm tone in shaded light.",
+  "time": "2026-12-25 07:31:10"
+ },
+ {
+  "view": "hands-shade",
+  "n": 2,
+  "file": "hands-shade/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same camera.",
+  "fix": "",
+  "time": "2026-12-25 07:31:10"
+ },
+ {
+  "view": "long-drive",
+  "n": 1,
+  "file": "long-drive/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "Kilometre 60 of the two-hour drive: both hands low on the wheel and out of sight. They took a new grip at every touch of a key, 712 times in fifteen minutes.",
+  "fix": "Small corrections keep both hands on the rim; 30 new grips in fifteen minutes.",
+  "time": "2026-12-25 08:26:28"
+ },
+ {
+  "view": "long-drive",
+  "n": 2,
+  "file": "long-drive/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same kilometre.",
+  "fix": "",
+  "time": "2026-12-25 08:26:28"
+ },
+ {
+  "view": "hosted-page",
+  "n": 1,
+  "file": "hosted-page/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "On the page inside Claude the game did not open for anyone but its owner: the host holds back binary files, and the map was one.",
+  "fix": "Map and hand travel as text and are turned back in the browser. The tested program is unchanged.",
+  "time": "2026-12-25 09:09:31"
+ },
+ {
+  "view": "hosted-page",
+  "n": 2,
+  "file": "hosted-page/02_good.jpg",
+  "verdict": "good",
+  "problem": "Same page: title screen, started with a real click.",
+  "fix": "",
+  "time": "2026-12-25 09:09:31"
+ },
+ {
+  "view": "phone-first-drive",
+  "n": 1,
+  "file": "phone-first-drive/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The hint after sitting down named keyboard keys on a phone and did not mention the closed shutter.",
+  "fix": "A prompt names the next step and the button for it is lit.",
+  "time": "2026-12-25 09:53:40"
+ },
+ {
+  "view": "phone-first-drive",
+  "n": 2,
+  "file": "phone-first-drive/02_good.jpg",
+  "verdict": "good",
+  "problem": "One lit button per step; here the shutter opener.",
+  "fix": "",
+  "time": "2026-12-25 10:18:00"
+ },
+ {
+  "view": "closed-shutter",
+  "n": 1,
+  "file": "closed-shutter/01_bad.jpg",
+  "verdict": "bad",
+  "problem": "The car stands against the closed shutter while the mirrors show a free street, and nothing says why it does not move.",
+  "fix": "Mirror camera moved inside the tail; the prompt names the shutter.",
+  "time": "2026-12-25 09:54:10"
+ },
+ {
+  "view": "closed-shutter",
+  "n": 2,
+  "file": "closed-shutter/02_good.jpg",
+  "verdict": "good",
+  "problem": "The mirrors show the shutter and its button is lit.",
+  "fix": "",
+  "time": "2026-12-25 10:24:00"
+ }
+]

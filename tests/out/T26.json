@@ -1,0 +1,965 @@
+{
+ "id": "T26",
+ "name": "Garage and control handoff",
+ "status": "pass",
+ "seconds": 80,
+ "checks": [
+  {
+   "name": "car waits in the garage, engine off, handbrake set",
+   "ok": true,
+   "measured": {
+    "x": 1.9,
+    "y": 62.04,
+    "z": 6.15,
+    "heading": 1.57,
+    "v": 0,
+    "kmh": 0,
+    "groundSpeed": 0,
+    "car": "mini",
+    "mph": 0,
+    "cog": 1,
+    "lane": false,
+    "steer": 0,
+    "column": 0,
+    "gear": "P",
+    "engine": "off",
+    "handbrake": true,
+    "throttle": 0,
+    "brake": 0,
+    "lights": false,
+    "indicator": 0,
+    "hazard": false,
+    "indicatorLit": false,
+    "odometer": 48213.4,
+    "trip": 0,
+    "rpm": 0,
+    "pitch": 0,
+    "roll": 0,
+    "occupied": false,
+    "offRoad": false,
+    "surface": "asphalt",
+    "contact": null,
+    "spin": 0,
+    "distance": 0,
+    "maxSpeed": 0,
+    "doors": {
+     "R": 0,
+     "L": 0
+    },
+    "lamps": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": false,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    }
+   }
+  },
+  {
+   "name": "walk from the genkan to the switch",
+   "ok": true,
+   "measured": {
+    "w1": {
+     "ok": true,
+     "left": 0.146,
+     "x": 4.0087271141690035,
+     "y": 62.12,
+     "z": 3.3023596713372876,
+     "seconds": 0.98,
+     "dip": 0,
+     "local": [
+      -3.3,
+      3.01
+     ],
+     "ly": 0.12
+    },
+    "w2": {
+     "ok": true,
+     "left": 0.138,
+     "x": 4.079222853127551,
+     "y": 62.04,
+     "z": 4.6140519472380195,
+     "seconds": 0.88,
+     "dip": 0,
+     "local": [
+      -4.61,
+      3.08
+     ],
+     "ly": 0.04
+    },
+    "prompt": {
+     "current": "site:home:home.garageSwitch",
+     "label": {
+      "jp": "車庫を開ける",
+      "en": "Open garage"
+     },
+     "progress": 0,
+     "holding": false
+    }
+   }
+  },
+  {
+   "name": "seated, started, in reverse",
+   "ok": true,
+   "measured": {
+    "prompt": {
+     "current": "car:door",
+     "label": {
+      "jp": "乗る",
+      "en": "Get in"
+     },
+     "progress": 0,
+     "holding": false
+    },
+    "mode": "drive",
+    "inside": true,
+    "engine": "on",
+    "gear": "R",
+    "moved": 1.687869379287747,
+    "hit": true,
+    "gap": 0.0007143265517610686
+   }
+  },
+  {
+   "name": "closed garage door stops the car",
+   "ok": true,
+   "measured": {
+    "prompt": {
+     "current": "car:door",
+     "label": {
+      "jp": "乗る",
+      "en": "Get in"
+     },
+     "progress": 0,
+     "holding": false
+    },
+    "mode": "drive",
+    "inside": true,
+    "engine": "on",
+    "gear": "R",
+    "moved": 1.687869379287747,
+    "hit": true,
+    "gap": 0.0007143265517610686
+   },
+   "limit": "tail between 3 cm inside and 10 cm short of the shutter"
+  },
+  {
+   "name": "leaving puts the car in park",
+   "ok": true,
+   "measured": {
+    "x": 1.9820458151254783,
+    "y": 62.04,
+    "z": 6.150065335294802,
+    "heading": 1.57,
+    "v": 0,
+    "kmh": 0,
+    "groundSpeed": 0,
+    "car": "mini",
+    "mph": 0,
+    "cog": 1,
+    "lane": false,
+    "steer": 0,
+    "column": 0,
+    "gear": "P",
+    "engine": "off",
+    "handbrake": true,
+    "throttle": 0,
+    "brake": 0,
+    "lights": false,
+    "indicator": 0,
+    "hazard": false,
+    "indicatorLit": false,
+    "odometer": 48213.40330681511,
+    "trip": 0.0033068151030265533,
+    "rpm": 0,
+    "pitch": 0,
+    "roll": 0,
+    "occupied": false,
+    "offRoad": false,
+    "surface": "concrete",
+    "contact": null,
+    "spin": -0.30163912183677544,
+    "distance": 3.3068151030265525,
+    "maxSpeed": 1.9735201693227111,
+    "doors": {
+     "R": 0,
+     "L": 0
+    },
+    "lamps": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": false,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    }
+   }
+  },
+  {
+   "name": "garage open",
+   "ok": true,
+   "measured": {
+    "t": 1,
+    "target": 1,
+    "open": true,
+    "blocking": false,
+    "bottom": 2.282
+   }
+  },
+  {
+   "name": "reversed onto the lane under 8 km/h without a scrape",
+   "ok": true,
+   "measured": {
+    "max": 8,
+    "hit": 0,
+    "pose": {
+     "x": 14.305233498172262,
+     "z": 8.826314618344824,
+     "h": -0.09288561054535052
+    }
+   }
+  },
+  {
+   "name": "E is refused while moving",
+   "ok": true,
+   "measured": {
+    "mode": "drive",
+    "v": 6.989713271984848
+   }
+  },
+  {
+   "name": "parked elsewhere and walked off",
+   "ok": true,
+   "measured": {
+    "gear": "D",
+    "movingExit": {
+     "mode": "drive",
+     "v": 6.989713271984848
+    },
+    "far": 134.7084707281199,
+    "stopped": 0,
+    "mode": "walk",
+    "car": {
+     "x": 101.1847642058946,
+     "y": 52.57367469345676,
+     "z": 3.467576190761268,
+     "heading": -3.1943060178207396,
+     "v": 0,
+     "kmh": 0,
+     "groundSpeed": 0,
+     "car": "mini",
+     "mph": 0,
+     "cog": 1,
+     "lane": false,
+     "steer": -1.6562705139697287e-37,
+     "column": -2.0979978600454554e-36,
+     "gear": "P",
+     "engine": "off",
+     "handbrake": true,
+     "throttle": 0,
+     "brake": 0,
+     "lights": false,
+     "indicator": 0,
+     "hazard": false,
+     "indicatorLit": false,
+     "odometer": 48213.720560065034,
+     "trip": 0.32056006497014133,
+     "rpm": 0,
+     "pitch": -0.05627451519308646,
+     "roll": -0.0008058380478756617,
+     "occupied": false,
+     "offRoad": false,
+     "surface": "asphalt",
+     "contact": null,
+     "spin": 1065.8654159817565,
+     "distance": 320.56006497014187,
+     "maxSpeed": 7.048343766089551,
+     "doors": {
+      "R": 0,
+      "L": 0
+     },
+     "lamps": {
+      "head": false,
+      "tail": false,
+      "stop": false,
+      "reverse": false,
+      "indL": false,
+      "indR": false,
+      "t_left": false,
+      "t_right": false,
+      "t_brake": false,
+      "t_lights": false,
+      "t_door": false
+     }
+    },
+    "walked": 5.8659338505692915
+   }
+  },
+  {
+   "name": "one car, where it was left, after a reload",
+   "ok": true,
+   "measured": {
+    "cars": 1,
+    "car": {
+     "x": 101.1847642058946,
+     "y": 52.573674693456745,
+     "z": 3.467576190761268,
+     "heading": -3.1943060178207396,
+     "v": 0,
+     "kmh": 0,
+     "groundSpeed": 0,
+     "car": "mini",
+     "mph": 0,
+     "cog": 1,
+     "lane": false,
+     "steer": 0,
+     "column": 0,
+     "gear": "P",
+     "engine": "off",
+     "handbrake": true,
+     "throttle": 0,
+     "brake": 0,
+     "lights": false,
+     "indicator": 0,
+     "hazard": false,
+     "indicatorLit": false,
+     "odometer": 48213.720560065034,
+     "trip": 0,
+     "rpm": 0,
+     "pitch": -0.056274515193086475,
+     "roll": -0.0008058380478756619,
+     "occupied": false,
+     "offRoad": false,
+     "surface": "asphalt",
+     "contact": null,
+     "spin": 0,
+     "distance": 0,
+     "maxSpeed": 7.048343766089551,
+     "doors": {
+      "R": 0,
+      "L": 0
+     },
+     "lamps": {
+      "head": false,
+      "tail": false,
+      "stop": false,
+      "reverse": false,
+      "indL": false,
+      "indR": false,
+      "t_left": false,
+      "t_right": false,
+      "t_brake": false,
+      "t_lights": false,
+      "t_door": false
+     }
+    },
+    "mode": "walk",
+    "garage": 1
+   }
+  },
+  {
+   "name": "drove back to the home lane",
+   "ok": true,
+   "measured": {
+    "mode": "drive",
+    "metres": 298,
+    "log": [
+     [
+      "D",
+      97.1,
+      6.8,
+      -4.37,
+      false
+     ],
+     [
+      "R",
+      101,
+      6.1,
+      -5.41,
+      false
+     ]
+    ],
+    "turns": 2,
+    "at": {
+     "x": 13.995714153153875,
+     "z": -9.477355679770405,
+     "h": -3.1355826581628623
+    },
+    "seconds": 67.09999999999997
+   }
+  },
+  {
+   "name": "car back in the garage, door shut behind it",
+   "ok": true,
+   "measured": {
+    "path": [
+     [
+      1.89,
+      6.13,
+      -4.72
+     ]
+    ],
+    "follow": {
+     "left": 0.02,
+     "off": 0.1,
+     "contact": false,
+     "seconds": 15
+    },
+    "pose": {
+     "x": 1.765986831011552,
+     "z": 6.133287013058367,
+     "err": -0.009637968022641918
+    },
+    "hits": 0,
+    "mode": "walk",
+    "garage": {
+     "t": 0,
+     "target": 0,
+     "open": false,
+     "blocking": true,
+     "bottom": 0.022
+    },
+    "indoors": {
+     "site": "home",
+     "room": "wood",
+     "lx": -2.740060609799526,
+     "ly": 0.11999999999999744,
+     "lz": 2.9785582610591415
+    }
+   }
+  },
+  {
+   "name": "indoors again",
+   "ok": true,
+   "measured": {
+    "site": "home",
+    "room": "wood",
+    "lx": -2.740060609799526,
+    "ly": 0.11999999999999744,
+    "lz": 2.9785582610591415
+   }
+  },
+  {
+   "name": "blocked driver door: the clear side is used",
+   "ok": true,
+   "measured": {
+    "mode": "walk",
+    "side": -1.0192805741800157
+   }
+  },
+  {
+   "name": "both doors blocked: stay seated",
+   "ok": true,
+   "measured": "drive"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "against the closed shutter: the prompt names it",
+   "ok": true,
+   "measured": {
+    "step": "garage",
+    "prompt": {
+     "key": "O",
+     "text": "シャッターを開ける Open the shutter"
+    },
+    "contact": "garage",
+    "mirror": 0.02
+   }
+  },
+  {
+   "name": "the mirror shows the shutter while it is shut, the street when it is open",
+   "ok": true,
+   "measured": [
+    0.02,
+    0.569
+   ],
+   "limit": "unevenness below 0.2, then above 0.35"
+  },
+  {
+   "name": "O opens the shutter from the seat",
+   "ok": true,
+   "measured": 1
+  },
+  {
+   "name": "the prompts alone lead out of the garage and forward",
+   "ok": true,
+   "measured": {
+    "end": {
+     "x": 13.074925327812098,
+     "gear": "D",
+     "v": 0.6301485857373244
+    },
+    "shown": [
+     "I エンジンをかける Start the engine",
+     "O シャッターを開ける Open the shutter",
+     "G R に入れる Shift to R",
+     "Space 駐車ブレーキを解除 Release the handbrake",
+     "W アクセル Accelerate",
+     "G D に入れる Shift to D",
+     "W アクセル Accelerate"
+    ]
+   }
+  },
+  {
+   "name": "selector refused at speed, and the prompt says why",
+   "ok": true,
+   "measured": {
+    "v": 3.404942319505071,
+    "same": true,
+    "prompt": {
+     "key": "S",
+     "text": "止まってからシフト Stop, then shift"
+    }
+   }
+  },
+  {
+   "name": "at a crawl the car stops first, then shifts",
+   "ok": true,
+   "measured": {
+    "v": 0.6813713570404132,
+    "before": "D",
+    "during": "D",
+    "after": "P",
+    "slowest": 0
+   }
+  },
+  {
+   "name": "later the prompt is silent until the car is asked to move and cannot",
+   "ok": true,
+   "measured": [
+    null,
+    {
+     "key": "I",
+     "text": "エンジンをかける Start the engine"
+    }
+   ]
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "toSwitch": {
+   "w1": {
+    "ok": true,
+    "left": 0.146,
+    "x": 4.0087271141690035,
+    "y": 62.12,
+    "z": 3.3023596713372876,
+    "seconds": 0.98,
+    "dip": 0,
+    "local": [
+     -3.3,
+     3.01
+    ],
+    "ly": 0.12
+   },
+   "w2": {
+    "ok": true,
+    "left": 0.138,
+    "x": 4.079222853127551,
+    "y": 62.04,
+    "z": 4.6140519472380195,
+    "seconds": 0.88,
+    "dip": 0,
+    "local": [
+     -4.61,
+     3.08
+    ],
+    "ly": 0.04
+   },
+   "prompt": {
+    "current": "site:home:home.garageSwitch",
+    "label": {
+     "jp": "車庫を開ける",
+     "en": "Open garage"
+    },
+    "progress": 0,
+    "holding": false
+   }
+  },
+  "closedDoor": {
+   "prompt": {
+    "current": "car:door",
+    "label": {
+     "jp": "乗る",
+     "en": "Get in"
+    },
+    "progress": 0,
+    "holding": false
+   },
+   "mode": "drive",
+   "inside": true,
+   "engine": "on",
+   "gear": "R",
+   "moved": 1.687869379287747,
+   "hit": true,
+   "gap": 0.0007143265517610686
+  },
+  "openDoor": {
+   "out": "walk",
+   "car": {
+    "x": 1.9820458151254783,
+    "y": 62.04,
+    "z": 6.150065335294802,
+    "heading": 1.57,
+    "v": 0,
+    "kmh": 0,
+    "groundSpeed": 0,
+    "car": "mini",
+    "mph": 0,
+    "cog": 1,
+    "lane": false,
+    "steer": 0,
+    "column": 0,
+    "gear": "P",
+    "engine": "off",
+    "handbrake": true,
+    "throttle": 0,
+    "brake": 0,
+    "lights": false,
+    "indicator": 0,
+    "hazard": false,
+    "indicatorLit": false,
+    "odometer": 48213.40330681511,
+    "trip": 0.0033068151030265533,
+    "rpm": 0,
+    "pitch": 0,
+    "roll": 0,
+    "occupied": false,
+    "offRoad": false,
+    "surface": "concrete",
+    "contact": null,
+    "spin": -0.30163912183677544,
+    "distance": 3.3068151030265525,
+    "maxSpeed": 1.9735201693227111,
+    "doors": {
+     "R": 0,
+     "L": 0
+    },
+    "lamps": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": false,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    }
+   },
+   "garage": {
+    "t": 1,
+    "target": 1,
+    "open": true,
+    "blocking": false,
+    "bottom": 2.282
+   },
+   "mode": "drive",
+   "gear": "R"
+  },
+  "reverse": {
+   "max": 8,
+   "hit": 0,
+   "pose": {
+    "x": 14.305233498172262,
+    "z": 8.826314618344824,
+    "h": -0.09288561054535052
+   }
+  },
+  "away": {
+   "gear": "D",
+   "movingExit": {
+    "mode": "drive",
+    "v": 6.989713271984848
+   },
+   "far": 134.7084707281199,
+   "stopped": 0,
+   "mode": "walk",
+   "car": {
+    "x": 101.1847642058946,
+    "y": 52.57367469345676,
+    "z": 3.467576190761268,
+    "heading": -3.1943060178207396,
+    "v": 0,
+    "kmh": 0,
+    "groundSpeed": 0,
+    "car": "mini",
+    "mph": 0,
+    "cog": 1,
+    "lane": false,
+    "steer": -1.6562705139697287e-37,
+    "column": -2.0979978600454554e-36,
+    "gear": "P",
+    "engine": "off",
+    "handbrake": true,
+    "throttle": 0,
+    "brake": 0,
+    "lights": false,
+    "indicator": 0,
+    "hazard": false,
+    "indicatorLit": false,
+    "odometer": 48213.720560065034,
+    "trip": 0.32056006497014133,
+    "rpm": 0,
+    "pitch": -0.05627451519308646,
+    "roll": -0.0008058380478756617,
+    "occupied": false,
+    "offRoad": false,
+    "surface": "asphalt",
+    "contact": null,
+    "spin": 1065.8654159817565,
+    "distance": 320.56006497014187,
+    "maxSpeed": 7.048343766089551,
+    "doors": {
+     "R": 0,
+     "L": 0
+    },
+    "lamps": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": false,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    }
+   },
+   "walked": 5.8659338505692915
+  },
+  "reload": {
+   "cars": 1,
+   "car": {
+    "x": 101.1847642058946,
+    "y": 52.573674693456745,
+    "z": 3.467576190761268,
+    "heading": -3.1943060178207396,
+    "v": 0,
+    "kmh": 0,
+    "groundSpeed": 0,
+    "car": "mini",
+    "mph": 0,
+    "cog": 1,
+    "lane": false,
+    "steer": 0,
+    "column": 0,
+    "gear": "P",
+    "engine": "off",
+    "handbrake": true,
+    "throttle": 0,
+    "brake": 0,
+    "lights": false,
+    "indicator": 0,
+    "hazard": false,
+    "indicatorLit": false,
+    "odometer": 48213.720560065034,
+    "trip": 0,
+    "rpm": 0,
+    "pitch": -0.056274515193086475,
+    "roll": -0.0008058380478756619,
+    "occupied": false,
+    "offRoad": false,
+    "surface": "asphalt",
+    "contact": null,
+    "spin": 0,
+    "distance": 0,
+    "maxSpeed": 7.048343766089551,
+    "doors": {
+     "R": 0,
+     "L": 0
+    },
+    "lamps": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": false,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    }
+   },
+   "mode": "walk",
+   "garage": 1
+  },
+  "home": {
+   "mode": "drive",
+   "metres": 298,
+   "log": [
+    [
+     "D",
+     97.1,
+     6.8,
+     -4.37,
+     false
+    ],
+    [
+     "R",
+     101,
+     6.1,
+     -5.41,
+     false
+    ]
+   ],
+   "turns": 2,
+   "at": {
+    "x": 13.995714153153875,
+    "z": -9.477355679770405,
+    "h": -3.1355826581628623
+   },
+   "seconds": 67.09999999999997
+  },
+  "parked": {
+   "path": [
+    [
+     1.89,
+     6.13,
+     -4.72
+    ]
+   ],
+   "follow": {
+    "left": 0.02,
+    "off": 0.1,
+    "contact": false,
+    "seconds": 15
+   },
+   "pose": {
+    "x": 1.765986831011552,
+    "z": 6.133287013058367,
+    "err": -0.009637968022641918
+   },
+   "hits": 0,
+   "mode": "walk",
+   "garage": {
+    "t": 0,
+    "target": 0,
+    "open": false,
+    "blocking": true,
+    "bottom": 0.022
+   },
+   "indoors": {
+    "site": "home",
+    "room": "wood",
+    "lx": -2.740060609799526,
+    "ly": 0.11999999999999744,
+    "lz": 2.9785582610591415
+   }
+  },
+  "shutIn": {
+   "right": {
+    "mode": "walk",
+    "side": -1.0192805741800157
+   },
+   "both": "drive"
+  },
+  "prompts": {
+   "shown": [
+    "I エンジンをかける Start the engine",
+    "O シャッターを開ける Open the shutter",
+    "G R に入れる Shift to R",
+    "Space 駐車ブレーキを解除 Release the handbrake",
+    "W アクセル Accelerate",
+    "G D に入れる Shift to D",
+    "W アクセル Accelerate"
+   ],
+   "log": [],
+   "mode": "drive",
+   "against": {
+    "step": "garage",
+    "prompt": {
+     "key": "O",
+     "text": "シャッターを開ける Open the shutter"
+    },
+    "contact": "garage",
+    "mirror": 0.02
+   },
+   "opened": {
+    "t": 1,
+    "mirror": 0.569
+   },
+   "shut": 0,
+   "end": {
+    "x": 13.074925327812098,
+    "gear": "D",
+    "v": 0.6301485857373244
+   },
+   "fast": {
+    "v": 3.404942319505071,
+    "same": true,
+    "prompt": {
+     "key": "S",
+     "text": "止まってからシフト Stop, then shift"
+    }
+   },
+   "crawl": {
+    "v": 0.6813713570404132,
+    "before": "D",
+    "during": "D",
+    "after": "P",
+    "slowest": 0
+   },
+   "quiet": null,
+   "asked": {
+    "key": "I",
+    "text": "エンジンをかける Start the engine"
+   }
+  }
+ },
+ "files": [
+  "T26-genkan.jpg",
+  "T26-looking-back.jpg",
+  "T26-on-the-lane.jpg",
+  "T26-parked-away.jpg",
+  "T26-home-again.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:16:39.504Z"
+}

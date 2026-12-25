@@ -1,0 +1,611 @@
+{
+ "id": "T10",
+ "name": "Interaction",
+ "status": "pass",
+ "seconds": 19.3,
+ "checks": [
+  {
+   "name": "prompt in reach at every target",
+   "ok": true,
+   "measured": 41,
+   "limit": "all of at least 38"
+  },
+  {
+   "name": "no prompt from beyond reach",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "prompts only within 2.2 m",
+   "ok": true,
+   "measured": 1.84
+  },
+  {
+   "name": "hold fills over 0.6 s",
+   "ok": true,
+   "measured": 0.56
+  },
+  {
+   "name": "letting go cancels",
+   "ok": true,
+   "measured": {
+    "half": 0.5555555555555557,
+    "released": 0,
+    "modeAfterRelease": "walk",
+    "lookedAway": 0,
+    "done": "pour",
+    "cancelled": {
+     "mode": "walk",
+     "prev": "walk",
+     "activity": null,
+     "held": null,
+     "sequence": null
+    }
+   }
+  },
+  {
+   "name": "looking away cancels",
+   "ok": true,
+   "measured": 0
+  },
+  {
+   "name": "full hold starts the activity, Esc leaves it",
+   "ok": true,
+   "measured": {
+    "half": 0.5555555555555557,
+    "released": 0,
+    "modeAfterRelease": "walk",
+    "lookedAway": 0,
+    "done": "pour",
+    "cancelled": {
+     "mode": "walk",
+     "prev": "walk",
+     "activity": null,
+     "held": null,
+     "sequence": null
+    }
+   }
+  },
+  {
+   "name": "door opens and closes",
+   "ok": true,
+   "measured": {
+    "before": 0,
+    "open": 1,
+    "closed": 0,
+    "garage": [
+     0,
+     1
+    ],
+    "map": "map",
+    "back": "walk",
+    "garageUntouched": 1
+   }
+  },
+  {
+   "name": "garage switch works from outside",
+   "ok": true,
+   "measured": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "no interaction leaks into the map",
+   "ok": true,
+   "measured": {
+    "before": 0,
+    "open": 1,
+    "closed": 0,
+    "garage": [
+     0,
+     1
+    ],
+    "map": "map",
+    "back": "walk",
+    "garageUntouched": 1
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "targets": [
+   {
+    "id": "site:home:home.front",
+    "ok": true,
+    "label": {
+     "jp": "開ける",
+     "en": "Open"
+    },
+    "dist": 1.15,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:home:home.side",
+    "ok": true,
+    "label": {
+     "jp": "閉める",
+     "en": "Close"
+    },
+    "dist": 1.14,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:home:home.garageSwitch",
+    "ok": true,
+    "label": {
+     "jp": "車庫を開ける",
+     "en": "Open garage"
+    },
+    "dist": 1.13,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:home:home.garageOutside",
+    "ok": true,
+    "label": {
+     "jp": "車庫を開ける",
+     "en": "Open garage"
+    },
+    "dist": 1.11,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:cafe:cafe.kettle",
+    "ok": true,
+    "label": {
+     "jp": "珈琲を淹れる",
+     "en": "Pour coffee"
+    },
+    "dist": 1.2,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:cafe:cafe.door",
+    "ok": true,
+    "label": {
+     "jp": "開ける",
+     "en": "Open"
+    },
+    "dist": 1.17,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:station:station.stamp",
+    "ok": true,
+    "label": {
+     "jp": "記念スタンプ",
+     "en": "Date stamp"
+    },
+    "dist": 1.31,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:station:station.front",
+    "ok": true,
+    "label": {
+     "jp": "閉める",
+     "en": "Close"
+    },
+    "dist": 1.11,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:station:station.platform",
+    "ok": true,
+    "label": {
+     "jp": "改札の戸",
+     "en": "Platform door"
+    },
+    "dist": 1.17,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:shop:shop.box",
+    "ok": true,
+    "label": {
+     "jp": "百円を入れる",
+     "en": "Leave a coin"
+    },
+    "dist": 1.26,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:postOffice:post.parcel",
+    "ok": true,
+    "label": {
+     "jp": "小包を受け取る",
+     "en": "Pick up parcel"
+    },
+    "dist": 1.23,
+    "far": false,
+    "tried": 4
+   },
+   {
+    "id": "site:postOffice:post.door",
+    "ok": true,
+    "label": {
+     "jp": "閉める",
+     "en": "Close"
+    },
+    "dist": 1.15,
+    "far": false,
+    "tried": 3
+   },
+   {
+    "id": "site:postOffice:post.door2",
+    "ok": true,
+    "label": {
+     "jp": "閉める",
+     "en": "Close"
+    },
+    "dist": 1.16,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:shrineHall:shrine.lantern0",
+    "ok": true,
+    "label": {
+     "jp": "灯籠を灯す",
+     "en": "Light the lantern"
+    },
+    "dist": 1.12,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:shrineHall:shrine.lantern1",
+    "ok": true,
+    "label": {
+     "jp": "灯籠を灯す",
+     "en": "Light the lantern"
+    },
+    "dist": 1.12,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:shrineHall:shrine.lantern2",
+    "ok": true,
+    "label": {
+     "jp": "灯籠を灯す",
+     "en": "Light the lantern"
+    },
+    "dist": 1.07,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:shrineHall:shrine.lantern3",
+    "ok": true,
+    "label": {
+     "jp": "灯籠を灯す",
+     "en": "Light the lantern"
+    },
+    "dist": 1.12,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:shrineHall:shrine.rope",
+    "ok": true,
+    "label": {
+     "jp": "鈴の緒を引く",
+     "en": "Pull the bell rope"
+    },
+    "dist": 1.23,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:shrineHall:shrine.door",
+    "ok": true,
+    "label": {
+     "jp": "戸を引く",
+     "en": "Slide the door"
+    },
+    "dist": 1.16,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:shrineHall:shrine.door2",
+    "ok": true,
+    "label": {
+     "jp": "戸を引く",
+     "en": "Slide the door"
+    },
+    "dist": 1.16,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:teaHouse:tea.bowl",
+    "ok": true,
+    "label": {
+     "jp": "茶碗を回す",
+     "en": "Turn the bowl"
+    },
+    "dist": 1.84,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:teaHouse:tea.shoji",
+    "ok": true,
+    "label": {
+     "jp": "障子を開ける",
+     "en": "Open the shoji"
+    },
+    "dist": 1.24,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:teaHouse:tea.shoji2",
+    "ok": true,
+    "label": {
+     "jp": "障子を開ける",
+     "en": "Open the shoji"
+    },
+    "dist": 1.24,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:teaHouse:tea.entry",
+    "ok": true,
+    "label": {
+     "jp": "開ける",
+     "en": "Open"
+    },
+    "dist": 1.22,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:bathhouse:bath.tap",
+    "ok": true,
+    "label": {
+     "jp": "蛇口をひねる",
+     "en": "Turn the tap"
+    },
+    "dist": 1.46,
+    "far": false,
+    "tried": 4
+   },
+   {
+    "id": "site:bathhouse:bath.door",
+    "ok": true,
+    "label": {
+     "jp": "浴室",
+     "en": "Bath hall"
+    },
+    "dist": 1.17,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:workshop:pottery.wheel",
+    "ok": true,
+    "label": {
+     "jp": "ろくろを回す",
+     "en": "Turn the wheel"
+    },
+    "dist": 1.45,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:workshop:work.door",
+    "ok": true,
+    "label": {
+     "jp": "開ける",
+     "en": "Open"
+    },
+    "dist": 1.16,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:lookout:lookout.bench",
+    "ok": true,
+    "label": {
+     "jp": "腰を下ろす",
+     "en": "Sit and watch"
+    },
+    "dist": 1.74,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:lookout:lookout.shutter0",
+    "ok": true,
+    "label": {
+     "jp": "開ける",
+     "en": "Open"
+    },
+    "dist": 1.06,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:lookout:lookout.shutter1",
+    "ok": true,
+    "label": {
+     "jp": "開ける",
+     "en": "Open"
+    },
+    "dist": 1.06,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:lookout:lookout.shutters",
+    "ok": true,
+    "label": {
+     "jp": "雨戸を開ける",
+     "en": "Open the shutters"
+    },
+    "dist": 1.17,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:lookout:lookout.door",
+    "ok": true,
+    "label": {
+     "jp": "開ける",
+     "en": "Open"
+    },
+    "dist": 1.09,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "car:door",
+    "ok": true,
+    "label": {
+     "jp": "乗る",
+     "en": "Get in"
+    },
+    "dist": 1.28,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "board.plaza",
+    "ok": true,
+    "label": {
+     "jp": "案内図を見る",
+     "en": "Read the map"
+    },
+    "dist": 1.08,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "board.crossing",
+    "ok": true,
+    "label": {
+     "jp": "案内図を見る",
+     "en": "Read the map"
+    },
+    "dist": 1.07,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "garden:broom",
+    "ok": true,
+    "label": {
+     "jp": "竹ぼうきを取る",
+     "en": "Take the broom"
+    },
+    "dist": 1.26,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:postOffice:post.stamp",
+    "ok": true,
+    "label": {
+     "jp": "荷札に消印を押す",
+     "en": "Stamp the tag"
+    },
+    "dist": 1.33,
+    "far": false,
+    "tried": 1,
+    "held": "parcel"
+   },
+   {
+    "id": "site:cafe:cafe.shelf",
+    "ok": true,
+    "label": {
+     "jp": "小包を置く",
+     "en": "Leave the parcel"
+    },
+    "dist": 1.26,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "car:parcel",
+    "ok": true,
+    "label": {
+     "jp": "小包を取る",
+     "en": "Take the parcel"
+    },
+    "dist": 1.38,
+    "far": false,
+    "tried": 1
+   },
+   {
+    "id": "site:cafe:cafe.windowSeat",
+    "ok": true,
+    "label": {
+     "jp": "カップを置く",
+     "en": "Place the cup"
+    },
+    "dist": 1.36,
+    "far": false,
+    "tried": 1
+   }
+  ],
+  "hold": {
+   "half": 0.5555555555555557,
+   "released": 0,
+   "modeAfterRelease": "walk",
+   "lookedAway": 0,
+   "done": "pour",
+   "cancelled": {
+    "mode": "walk",
+    "prev": "walk",
+    "activity": null,
+    "held": null,
+    "sequence": null
+   }
+  },
+  "handlers": {
+   "before": 0,
+   "open": 1,
+   "closed": 0,
+   "garage": [
+    0,
+    1
+   ],
+   "map": "map",
+   "back": "walk",
+   "garageUntouched": 1
+  }
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:16:13.516Z"
+}

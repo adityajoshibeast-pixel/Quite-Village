@@ -1,0 +1,293 @@
+{
+ "id": "T19",
+ "name": "Adaptive quality",
+ "status": "pass",
+ "seconds": 11,
+ "checks": [
+  {
+   "name": "10 s of 50 ms frames degrade",
+   "ok": true,
+   "measured": {
+    "level": 2,
+    "steps": [
+     "dof",
+     "ao"
+    ],
+    "t": 10
+   }
+  },
+  {
+   "name": "first step after about 3 s",
+   "ok": true,
+   "measured": 3.4999999999999956,
+   "limit": "3 s"
+  },
+  {
+   "name": "no recovery in the next 8 s",
+   "ok": true,
+   "measured": {
+    "level": 2,
+    "steps": [
+     "dof",
+     "ao"
+    ],
+    "t": 18
+   }
+  },
+  {
+   "name": "recovery waits 20 s after the last step down",
+   "ok": true,
+   "measured": 20.00799999999815,
+   "limit": ">=20 s"
+  },
+  {
+   "name": "steps come back one at a time, at least 15 s apart",
+   "ok": true,
+   "measured": [
+    {
+     "t": 27.007999999998134,
+     "dir": "up",
+     "step": "ao"
+    },
+    {
+     "t": 42.01600000000093,
+     "dir": "up",
+     "step": "dof"
+    }
+   ]
+  },
+  {
+   "name": "all detail restored",
+   "ok": true,
+   "measured": {
+    "level": 0,
+    "steps": [],
+    "t": 227
+   }
+  },
+  {
+   "name": "order of sacrifice",
+   "ok": true,
+   "measured": [
+    "dof",
+    "ao",
+    "shadow",
+    "res90",
+    "res80",
+    "res70",
+    "foliage"
+   ]
+  },
+  {
+   "name": "restored in reverse order",
+   "ok": true,
+   "measured": {
+    "down": [
+     "dof",
+     "ao"
+    ],
+    "up": [
+     "ao",
+     "dof"
+    ]
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "run": {
+   "slow": {
+    "level": 2,
+    "steps": [
+     "dof",
+     "ao"
+    ],
+    "t": 10
+   },
+   "slowLog": [
+    {
+     "t": 3.4999999999999956,
+     "dir": "down",
+     "step": "dof"
+    },
+    {
+     "t": 6.999999999999983,
+     "dir": "down",
+     "step": "ao"
+    }
+   ],
+   "fast8s": {
+    "level": 2,
+    "steps": [
+     "dof",
+     "ao"
+    ],
+    "t": 18
+   },
+   "fastLog": [
+    {
+     "t": 3.4999999999999956,
+     "dir": "down",
+     "step": "dof"
+    },
+    {
+     "t": 6.999999999999983,
+     "dir": "down",
+     "step": "ao"
+    }
+   ],
+   "after15": {
+    "level": 2,
+    "steps": [
+     "dof",
+     "ao"
+    ],
+    "t": 27
+   },
+   "log15": [
+    {
+     "t": 3.4999999999999956,
+     "dir": "down",
+     "step": "dof"
+    },
+    {
+     "t": 6.999999999999983,
+     "dir": "down",
+     "step": "ao"
+    }
+   ],
+   "after": {
+    "level": 0,
+    "steps": [],
+    "t": 227
+   },
+   "log": [
+    {
+     "t": 3.4999999999999956,
+     "dir": "down",
+     "step": "dof"
+    },
+    {
+     "t": 6.999999999999983,
+     "dir": "down",
+     "step": "ao"
+    },
+    {
+     "t": 27.007999999998134,
+     "dir": "up",
+     "step": "ao"
+    },
+    {
+     "t": 42.01600000000093,
+     "dir": "up",
+     "step": "dof"
+    }
+   ],
+   "effective": {
+    "name": "high",
+    "samples": 4,
+    "smaa": "polish",
+    "shadow": 2048,
+    "dpr": 1,
+    "ao": "full",
+    "dof": true,
+    "bloom": true,
+    "aniso": 8,
+    "grass": 1,
+    "petals": 2000,
+    "trees": 1,
+    "texSize": 1024,
+    "mirrorHz": 15,
+    "mirror": "high",
+    "vsm": false,
+    "detail": 1,
+    "lights": 4,
+    "resScale": 1
+   },
+   "deep": {
+    "level": 7,
+    "steps": [
+     "dof",
+     "ao",
+     "shadow",
+     "res90",
+     "res80",
+     "res70",
+     "foliage"
+    ],
+    "t": 267.02
+   },
+   "deepSteps": [
+    "dof",
+    "ao",
+    "shadow",
+    "res90",
+    "res80",
+    "res70",
+    "foliage"
+   ],
+   "deepLog": [
+    {
+     "t": 231.38000000009396,
+     "dir": "down",
+     "step": "dof"
+    },
+    {
+     "t": 234.9200000000941,
+     "dir": "down",
+     "step": "ao"
+    },
+    {
+     "t": 238.46000000009423,
+     "dir": "down",
+     "step": "shadow"
+    },
+    {
+     "t": 242.00000000009436,
+     "dir": "down",
+     "step": "res90"
+    },
+    {
+     "t": 245.5400000000945,
+     "dir": "down",
+     "step": "res80"
+    },
+    {
+     "t": 249.08000000009463,
+     "dir": "down",
+     "step": "res70"
+    },
+    {
+     "t": 252.62000000009476,
+     "dir": "down",
+     "step": "foliage"
+    }
+   ],
+   "ratio": {
+    "w": 960,
+    "h": 540,
+    "bw": 672,
+    "bh": 378,
+    "pr": 0.7
+   }
+  }
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:20:59.045Z"
+}

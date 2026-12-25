@@ -1,0 +1,131 @@
+{
+ "id": "T24",
+ "name": "Lint, build, sizes",
+ "status": "pass",
+ "seconds": 17.9,
+ "checks": [
+  {
+   "name": "eslint",
+   "ok": true,
+   "measured": "0 problems"
+  },
+  {
+   "name": "production build",
+   "ok": true,
+   "measured": "built"
+  },
+  {
+   "name": "distribution size",
+   "ok": true,
+   "measured": 44.4,
+   "limit": "<300 MB"
+  },
+  {
+   "name": "no chunk over 5 MB",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no build tool in the runtime",
+   "ok": true,
+   "measured": [
+    "js/three-BgHTQG_d.js",
+    "js/draco_decoder-fzg4nYZr.js",
+    "js/index-DQxjOHFI.js",
+    "assets/lib/draco/draco_decoder.js",
+    "js/draco_wasm_wrapper-DxJM36Ib.js",
+    "assets/lib/draco/draco_wasm_wrapper.js",
+    "js/draco_wasm_wrapper-fZCQGLGb.js",
+    "assets/lib/basis/basis_transcoder.js",
+    "js/basis_transcoder-o4Hde_L7.js"
+   ]
+  },
+  {
+   "name": "static server only, no outside request",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "build": "vite v8.4.6 building client environment for production...\ntransforming...\n✓ 106 modules transformed.\nrendering chunks...\ncomputing gzip size...\n../../../tmp/qv-build-check/index.html                           1.36 kB │ gzip:   0.80 kB\n../../../tmp/qv-build-check/js/basis_transcoder-o4Hde_L7.js     57.52 kB\n../../../tmp/qv-build-check/js/draco_wasm_wrapper-fZCQGLGb.js   58.45 kB\n../../../tmp/qv-build-check/js/draco_wasm_wrapper-DxJM36Ib.js   58.76 kB\n../../../tmp/qv-build-check/js/draco_decoder-Z1_iN-Ht.wasm     192.42 kB │ gzip:  64.11 kB\n../../../tmp/qv-build-check/js/draco_decoder-C32yEggz.wasm     285.74 kB │ gzip:  89.66 kB\n../../../tmp/qv-build-check/js/basis_transcoder-VXdx5NbI.wasm  527.33 kB │ gzip: 248.94 kB\n../../../tmp/qv-build-check/js/draco_decoder-fzg4nYZr.js       719.41 kB\n../../../tmp/qv-build-check/js/index-Do_LeJj2.css               16.85 kB │ gzip:   4.59 kB\n../../../tmp/qv-build-check/js/index-DQxjOHFI.js               616.11 kB │ gzip: 231.33 kB\n../../../tmp/qv-build-check/js/three-BgHTQG_d.js               989.85 kB │ gzip: 288.29 kB\n\n✓ built in 628ms\n",
+  "size": {
+   "files": 202,
+   "rawMB": 44.41493606567383,
+   "gzipMB": 39.730146408081055,
+   "byType": {
+    ".md": 0.01,
+    ".mp3": 3.65,
+    ".json": 1.5,
+    ".js": 2.98,
+    ".wasm": 1.65,
+    ".glb": 0.26,
+    ".webp": 32.89,
+    ".png": 0.83,
+    ".bin": 0.65,
+    ".html": 0,
+    ".css": 0.02
+   },
+   "largest": [
+    [
+     "assets/world/world.json",
+     1.48
+    ],
+    [
+     "assets/textures/foliage.webp",
+     1.22
+    ],
+    [
+     "assets/textures/surf/15_n.webp",
+     1.06
+    ],
+    [
+     "assets/textures/surf/01_n.webp",
+     1.06
+    ],
+    [
+     "assets/textures/surf/14_n.webp",
+     1.05
+    ],
+    [
+     "assets/textures/surf/30_n.webp",
+     1.04
+    ],
+    [
+     "assets/textures/surf/31_n.webp",
+     1.02
+    ],
+    [
+     "assets/textures/surf/32_n.webp",
+     0.98
+    ],
+    [
+     "js/three-BgHTQG_d.js",
+     0.94
+    ],
+    [
+     "assets/textures/surf/29_n.webp",
+     0.94
+    ]
+   ]
+  }
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:00:46.052Z"
+}

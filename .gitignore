@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+evidence/raw/
+tools/bake/work/
+dist/
+tests/out/*.jpg
+tests/out/*.png
+evidence/gallery/
+__pycache__/
+host/

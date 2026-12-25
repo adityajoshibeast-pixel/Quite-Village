@@ -1,0 +1,6 @@
+// T01 Boot. Ready within 60 s on software GL with a clean console; first-interactive time measured apart, on a 40 Mbit/s, 20 ms line.
+export const id = 'T01', name = 'Boot';
+export async function run(t) {
+  const p = await t.open({ begin: false, settings: { quality: 'high' } }); t.data.readyMs = p.bootMs; t.data.stats = await p.evaluate(() => __game.stats()); t.check('ready on software GL', p.bootMs < 60000, p.bootMs, '<60000 ms'); const m = await p.evaluate(() => ({ mode: __game.mode().mode, ready: __game.ready, frames: __game.stats().frames, title: getComputedStyle(document.querySelector('canvas')).display !== 'none' })); t.check('first frame rendered before ready', m.ready && m.frames > 0, m); t.check('title context', m.mode === 'title', m.mode); await t.pageShot('title'); t.clean();
+  const q = await t.open({ begin: false, settings: null, throttle: { down: 40, up: 10, latency: 20 } }); t.data.normalLine = { profile: '40 Mbit/s down, 10 up, 20 ms added latency, cold cache, Auto preset', firstInteractiveMs: q.bootMs, transferredMB: +(await q.evaluate(() => performance.getEntriesByType('resource').reduce((s, r) => s + r.encodedBodySize, 0) / 1048576)).toFixed(2), requests: q.requests.length }; t.check('first interactive frame on a normal line', q.bootMs < 20000, q.bootMs, '<20000 ms'); t.clean(q);
+}

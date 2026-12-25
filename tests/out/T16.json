@@ -1,0 +1,848 @@
+{
+ "id": "T16",
+ "name": "Map",
+ "status": "pass",
+ "seconds": 11.9,
+ "checks": [
+  {
+   "name": "M opens the map",
+   "ok": true,
+   "measured": "map"
+  },
+  {
+   "name": "every landmark and entrance is marked",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "Esc closes, Tab opens",
+   "ok": true,
+   "measured": [
+    "walk",
+    "map"
+   ]
+  },
+  {
+   "name": "own position within one map cell",
+   "ok": true,
+   "measured": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "still right after an origin rebase",
+   "ok": true,
+   "measured": [
+    [
+     0,
+     0
+    ],
+    [
+     4352,
+     640
+    ]
+   ]
+  },
+  {
+   "name": "parked car pin",
+   "ok": true,
+   "measured": {
+    "id": "car",
+    "type": "car",
+    "x": 1.9,
+    "z": 6.15,
+    "tint": null
+   }
+  },
+  {
+   "name": "walking route on foot",
+   "ok": true,
+   "measured": {
+    "legs": [
+     [
+      "foot",
+      3
+     ]
+    ],
+    "metres": 3
+   }
+  },
+  {
+   "name": "drive to a bay, then a dotted walk to the door",
+   "ok": true,
+   "measured": [
+    {
+     "legs": [
+      [
+       "car",
+       8122,
+       false
+      ],
+      [
+       "foot",
+       53,
+       true
+      ]
+     ],
+     "carOnFootpath": false,
+     "bay": "shrineHall",
+     "toBay": 5.796619704621112,
+     "toDoor": 0
+    },
+    {
+     "legs": [
+      [
+       "car",
+       13130,
+       false
+      ],
+      [
+       "foot",
+       95,
+       true
+      ]
+     ],
+     "carOnFootpath": false,
+     "bay": "teaHouse",
+     "toBay": 5.742097442067657,
+     "toDoor": 0
+    },
+    {
+     "legs": [
+      [
+       "car",
+       1181,
+       false
+      ],
+      [
+       "foot",
+       125,
+       false
+      ]
+     ],
+     "carOnFootpath": false,
+     "bay": "workshop",
+     "toBay": 12.69740326088624,
+     "toDoor": 0
+    },
+    {
+     "legs": [
+      [
+       "car",
+       10564,
+       false
+      ],
+      [
+       "foot",
+       7,
+       false
+      ]
+     ],
+     "carOnFootpath": false,
+     "bay": "postOffice",
+     "toBay": 5.9939988144352245,
+     "toDoor": 0
+    },
+    {
+     "legs": [
+      [
+       "car",
+       9082,
+       false
+      ],
+      [
+       "foot",
+       52,
+       true
+      ]
+     ],
+     "carOnFootpath": false,
+     "bay": "lookout",
+     "toBay": 5.69530508401443,
+     "toDoor": 0
+    }
+   ]
+  },
+  {
+   "name": "the car is never sent up steps",
+   "ok": true,
+   "measured": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "physical board opens the map",
+   "ok": true,
+   "measured": {
+    "c": {
+     "current": "board.plaza",
+     "label": {
+      "jp": "案内図を見る",
+      "en": "Read the map"
+     },
+     "progress": 0,
+     "holding": false
+    },
+    "mode": "map"
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "first": {
+   "mode": "map",
+   "open": true,
+   "markers": [
+    "door:home",
+    "door:cafe",
+    "door:station",
+    "door:shop",
+    "door:postOffice",
+    "door:shrineHall",
+    "door:teaHouse",
+    "door:bathhouse",
+    "door:workshop",
+    "door:lookout",
+    "park:home",
+    "park:cafe",
+    "park:station",
+    "park:bathhouse",
+    "park:workshop",
+    "park:shop",
+    "park:postOffice",
+    "park:shrineHall",
+    "park:teaHouse",
+    "park:lookout",
+    "lm:spawn",
+    "lm:plaza",
+    "lm:garden",
+    "lm:stairs",
+    "lm:mainStreet",
+    "lm:crossing",
+    "lm:river",
+    "lm:footbridge",
+    "lm:torii",
+    "lm:overlook",
+    "lm:dam",
+    "lm:straight",
+    "board.plaza",
+    "board.crossing",
+    "car",
+    "car:super",
+    "player"
+   ],
+   "screen": 10,
+   "player": {
+    "x": 5.1,
+    "y": 62.12,
+    "z": 2.32,
+    "heading": 2.37
+   },
+   "where": {
+    "x": 5.1,
+    "y": 62.12,
+    "z": 2.32,
+    "heading": 2.37
+   },
+   "canvas": [
+    720,
+    405
+   ]
+  },
+  "position": {
+   "out": [
+    {
+     "tag": "home",
+     "err": 0,
+     "origin": [
+      0,
+      0
+     ],
+     "count": 1,
+     "at": [
+      5.1,
+      2.32
+     ],
+     "shown": {
+      "x": 5.1,
+      "y": 62.12,
+      "z": 2.32,
+      "heading": 2.37
+     }
+    },
+    {
+     "tag": "coast",
+     "err": 0,
+     "origin": [
+      4352,
+      640
+     ],
+     "count": 2,
+     "at": [
+      4366.18,
+      602.31
+     ],
+     "shown": {
+      "x": 4366.18,
+      "y": 4.51,
+      "z": 602.31,
+      "heading": 1.68
+     }
+    }
+   ],
+   "closed": "walk",
+   "opened": "map",
+   "car": {
+    "x": 1.9,
+    "y": 62.04,
+    "z": 6.15,
+    "heading": 1.57,
+    "v": 0,
+    "kmh": 0,
+    "groundSpeed": 0,
+    "car": "mini",
+    "mph": 0,
+    "cog": 1,
+    "lane": false,
+    "steer": 0,
+    "column": 0,
+    "gear": "P",
+    "engine": "off",
+    "handbrake": true,
+    "throttle": 0,
+    "brake": 0,
+    "lights": false,
+    "indicator": 0,
+    "hazard": false,
+    "indicatorLit": false,
+    "odometer": 48213.4,
+    "trip": 0,
+    "rpm": 0,
+    "pitch": 0,
+    "roll": 0,
+    "occupied": false,
+    "offRoad": false,
+    "surface": "asphalt",
+    "contact": null,
+    "spin": 0,
+    "distance": 0,
+    "maxSpeed": 0,
+    "doors": {
+     "R": 0,
+     "L": 0
+    },
+    "lamps": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": false,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    }
+   },
+   "snap": {
+    "open": true,
+    "pin": null,
+    "view": {
+     "x": 4366.18,
+     "z": 602.31,
+     "s": 0.053783039219787374
+    },
+    "markers": [
+     {
+      "id": "door:home",
+      "type": "entrance",
+      "x": 5.5,
+      "z": 2.8,
+      "label": "Home",
+      "jp": "我が家"
+     },
+     {
+      "id": "door:cafe",
+      "type": "entrance",
+      "x": 585.5,
+      "z": 68.4,
+      "label": "Kissaten Hidamari",
+      "jp": "喫茶 ひだまり"
+     },
+     {
+      "id": "door:station",
+      "type": "entrance",
+      "x": 512,
+      "z": 87,
+      "label": "Kasuga Station",
+      "jp": "春日駅"
+     },
+     {
+      "id": "door:shop",
+      "type": "entrance",
+      "x": 1259.87,
+      "z": -1819.41,
+      "label": "Farm Shop",
+      "jp": "無人直売所"
+     },
+     {
+      "id": "door:postOffice",
+      "type": "entrance",
+      "x": 4364.29,
+      "z": 602.51,
+      "label": "Seaside Post Office",
+      "jp": "浜の郵便局"
+     },
+     {
+      "id": "door:shrineHall",
+      "type": "entrance",
+      "x": 2095.72,
+      "z": -498.09,
+      "label": "Kasuga Shrine Hall",
+      "jp": "春日の社"
+     },
+     {
+      "id": "door:teaHouse",
+      "type": "entrance",
+      "x": 875.55,
+      "z": 4074.03,
+      "label": "Tea House Above the Fields",
+      "jp": "茶畑の茶室"
+     },
+     {
+      "id": "door:bathhouse",
+      "type": "entrance",
+      "x": 580,
+      "z": -112,
+      "label": "Tsuru-no-yu Bathhouse",
+      "jp": "湯屋 せせらぎ"
+     },
+     {
+      "id": "door:workshop",
+      "type": "entrance",
+      "x": 740.5,
+      "z": -150,
+      "label": "Riverside Pottery",
+      "jp": "川辺の窯"
+     },
+     {
+      "id": "door:lookout",
+      "type": "entrance",
+      "x": 2083.4,
+      "z": 243.63,
+      "label": "Sunset Lookout Lodge",
+      "jp": "夕映え展望荘"
+     },
+     {
+      "id": "park:home",
+      "type": "parking",
+      "x": 1.9,
+      "z": 6.15
+     },
+     {
+      "id": "park:cafe",
+      "type": "parking",
+      "x": 559,
+      "z": 48
+     },
+     {
+      "id": "park:station",
+      "type": "parking",
+      "x": 547,
+      "z": 48
+     },
+     {
+      "id": "park:bathhouse",
+      "type": "parking",
+      "x": 587.6,
+      "z": -118.6
+     },
+     {
+      "id": "park:workshop",
+      "type": "parking",
+      "x": 613,
+      "z": -140.6
+     },
+     {
+      "id": "park:shop",
+      "type": "parking",
+      "x": 1252.68,
+      "z": -1815.37
+     },
+     {
+      "id": "park:postOffice",
+      "type": "parking",
+      "x": 4367.64,
+      "z": 595.31
+     },
+     {
+      "id": "park:shrineHall",
+      "type": "parking",
+      "x": 2128.69,
+      "z": -546.52
+     },
+     {
+      "id": "park:teaHouse",
+      "type": "parking",
+      "x": 943.23,
+      "z": 4014.69
+     },
+     {
+      "id": "park:lookout",
+      "type": "parking",
+      "x": 2135.16,
+      "z": 232.51
+     },
+     {
+      "id": "lm:spawn",
+      "type": "landmark",
+      "x": 5.1,
+      "z": 2.32
+     },
+     {
+      "id": "lm:plaza",
+      "type": "landmark",
+      "x": 57,
+      "z": -66,
+      "label": "Blossom Viewpoint Plaza",
+      "jp": "花見広場"
+     },
+     {
+      "id": "lm:garden",
+      "type": "landmark",
+      "x": 57,
+      "z": -22,
+      "label": "Eight-Pile Garden",
+      "jp": "落ち葉の庭"
+     },
+     {
+      "id": "lm:stairs",
+      "type": "landmark",
+      "x": 19,
+      "z": 26,
+      "label": "Stone Stair Street",
+      "jp": "石段通り"
+     },
+     {
+      "id": "lm:mainStreet",
+      "type": "landmark",
+      "x": 601,
+      "z": 96,
+      "label": "River Street",
+      "jp": "川端商店街"
+     },
+     {
+      "id": "lm:crossing",
+      "type": "landmark",
+      "x": 482,
+      "z": 151,
+      "label": "Railway Crossing",
+      "jp": "踏切"
+     },
+     {
+      "id": "lm:river",
+      "type": "landmark",
+      "x": 690,
+      "z": 60,
+      "label": "Riverside Boardwalk",
+      "jp": "川の遊歩道"
+     },
+     {
+      "id": "lm:footbridge",
+      "type": "landmark",
+      "x": 690,
+      "z": -146,
+      "label": "Arched Footbridge",
+      "jp": "太鼓橋"
+     },
+     {
+      "id": "lm:torii",
+      "type": "landmark",
+      "x": 2129.03,
+      "z": -543.61,
+      "label": "Shrine Torii",
+      "jp": "鳥居"
+     },
+     {
+      "id": "lm:overlook",
+      "type": "landmark",
+      "x": 2075.7,
+      "z": 245.13,
+      "label": "Final Overlook",
+      "jp": "夕映え展望"
+     },
+     {
+      "id": "lm:dam",
+      "type": "landmark",
+      "x": 968.82,
+      "z": -3619.37,
+      "label": "Dam Crest",
+      "jp": "ダム堤"
+     },
+     {
+      "id": "lm:straight",
+      "type": "landmark",
+      "x": 258.22,
+      "z": -154.6,
+      "label": "Kasuga Straight",
+      "jp": "春日直線"
+     },
+     {
+      "id": "board.plaza",
+      "type": "board",
+      "x": 47,
+      "z": -66.5
+     },
+     {
+      "id": "board.crossing",
+      "type": "board",
+      "x": 522,
+      "z": 142.2
+     },
+     {
+      "id": "car",
+      "type": "car",
+      "x": 1.9,
+      "z": 6.15,
+      "tint": null
+     },
+     {
+      "id": "car:super",
+      "type": "car",
+      "x": 8.2,
+      "z": 13.1,
+      "tint": "#c2262b"
+     },
+     {
+      "id": "player",
+      "type": "player",
+      "x": 4366.18,
+      "z": 602.31,
+      "heading": 1.68
+     }
+    ],
+    "route": null,
+    "player": {
+     "x": 4366.18,
+     "y": 4.51,
+     "z": 602.31,
+     "heading": 1.68
+    },
+    "cell": 80,
+    "screen": [
+     {
+      "id": "door:home",
+      "px": 245.4693765350576,
+      "py": 237.75653015734528,
+      "x": 5.5,
+      "z": 2.8
+     },
+     {
+      "id": "door:cafe",
+      "px": 276.66353928253426,
+      "py": 241.28469753016333,
+      "x": 585.5,
+      "z": 68.4
+     },
+     {
+      "id": "door:station",
+      "px": 272.7104858998799,
+      "py": 242.28506205965138,
+      "x": 512,
+      "z": 87
+     },
+     {
+      "id": "door:shop",
+      "px": 312.9332074411823,
+      "py": 139.7525382606565,
+      "x": 1259.87,
+      "z": -1819.41
+     },
+     {
+      "id": "door:postOffice",
+      "px": 479.8983500558746,
+      "py": 270.010756607844,
+      "x": 4364.29,
+      "z": 602.51
+     },
+     {
+      "id": "door:shrineHall",
+      "px": 357.8877607730415,
+      "py": 210.81714364254597,
+      "x": 2095.72,
+      "z": -498.09
+     },
+     {
+      "id": "door:teaHouse",
+      "px": 292.2633098082336,
+      "py": 456.7196529201202,
+      "x": 875.55,
+      "z": 4074.03
+     },
+     {
+      "id": "door:bathhouse",
+      "px": 276.36773256682545,
+      "py": 231.58223725491368,
+      "x": 580,
+      "z": -112
+     },
+     {
+      "id": "door:workshop",
+      "px": 284.99991036160134,
+      "py": 229.53848176456177,
+      "x": 740.5,
+      "z": -150
+     },
+     {
+      "id": "door:lookout",
+      "px": 357.2251537298538,
+      "py": 250.70909949264666,
+      "x": 2083.4,
+      "z": 243.63
+     }
+    ]
+   }
+  },
+  "routes": {
+   "walk": {
+    "legs": [
+     [
+      "foot",
+      3
+     ]
+    ],
+    "metres": 3
+   },
+   "shrineHall": {
+    "legs": [
+     [
+      "car",
+      8122,
+      false
+     ],
+     [
+      "foot",
+      53,
+      true
+     ]
+    ],
+    "carOnFootpath": false,
+    "bay": "shrineHall",
+    "toBay": 5.796619704621112,
+    "toDoor": 0
+   },
+   "teaHouse": {
+    "legs": [
+     [
+      "car",
+      13130,
+      false
+     ],
+     [
+      "foot",
+      95,
+      true
+     ]
+    ],
+    "carOnFootpath": false,
+    "bay": "teaHouse",
+    "toBay": 5.742097442067657,
+    "toDoor": 0
+   },
+   "workshop": {
+    "legs": [
+     [
+      "car",
+      1181,
+      false
+     ],
+     [
+      "foot",
+      125,
+      false
+     ]
+    ],
+    "carOnFootpath": false,
+    "bay": "workshop",
+    "toBay": 12.69740326088624,
+    "toDoor": 0
+   },
+   "postOffice": {
+    "legs": [
+     [
+      "car",
+      10564,
+      false
+     ],
+     [
+      "foot",
+      7,
+      false
+     ]
+    ],
+    "carOnFootpath": false,
+    "bay": "postOffice",
+    "toBay": 5.9939988144352245,
+    "toDoor": 0
+   },
+   "lookout": {
+    "legs": [
+     [
+      "car",
+      9082,
+      false
+     ],
+     [
+      "foot",
+      52,
+      true
+     ]
+    ],
+    "carOnFootpath": false,
+    "bay": "lookout",
+    "toBay": 5.69530508401443,
+    "toDoor": 0
+   }
+  },
+  "board": {
+   "c": {
+    "current": "board.plaza",
+    "label": {
+     "jp": "案内図を見る",
+     "en": "Read the map"
+    },
+    "progress": 0,
+    "holding": false
+   },
+   "mode": "map"
+  }
+ },
+ "files": [
+  "T16-map-region.jpg",
+  "T16-map-coast.jpg",
+  "T16-map-route.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:19:45.443Z"
+}

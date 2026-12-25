@@ -1,0 +1,1072 @@
+{
+ "id": "T29",
+ "name": "Ten places on foot",
+ "status": "pass",
+ "seconds": 164.2,
+ "checks": [
+  {
+   "name": "home: in, used, out",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "outside": true,
+    "back": 0.43,
+    "prompt": "Open garage"
+   }
+  },
+  {
+   "name": "cafe: in, used, out",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "outside": true,
+    "back": 0.14,
+    "prompt": "Pour coffee"
+   }
+  },
+  {
+   "name": "station: in, used, out",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "outside": true,
+    "back": 0.14,
+    "prompt": "Date stamp"
+   }
+  },
+  {
+   "name": "shop: in, used, out",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "outside": true,
+    "back": 0.14,
+    "prompt": "Leave a coin"
+   }
+  },
+  {
+   "name": "postOffice: in, used, out",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "outside": true,
+    "back": 0.15,
+    "prompt": "Pick up parcel"
+   }
+  },
+  {
+   "name": "shrineHall: in, used, out",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "outside": true,
+    "back": 0.15,
+    "prompt": "Pull the bell rope"
+   }
+  },
+  {
+   "name": "teaHouse: in, used, out",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "outside": true,
+    "back": 0.13,
+    "prompt": "Turn the bowl"
+   }
+  },
+  {
+   "name": "bathhouse: in, used, out",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "outside": true,
+    "back": 0.13,
+    "prompt": "Turn the tap"
+   }
+  },
+  {
+   "name": "workshop: in, used, out",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "outside": true,
+    "back": 0.15,
+    "prompt": "Turn the wheel"
+   }
+  },
+  {
+   "name": "lookout: in, used, out",
+   "ok": true,
+   "measured": {
+    "used": true,
+    "problems": [],
+    "outside": true,
+    "back": 0.13,
+    "prompt": "Sit and watch"
+   }
+  },
+  {
+   "name": "home connects to every entrance on foot, last metres walked",
+   "ok": true,
+   "measured": {
+    "home": {
+     "km": 0,
+     "gap": 5.69,
+     "left": 0.29,
+     "stairs": false
+    },
+    "cafe": {
+     "km": 0.76,
+     "gap": 2.35,
+     "left": 0.29,
+     "stairs": true
+    },
+    "station": {
+     "km": 0.69,
+     "gap": 21.41,
+     "left": 0.28,
+     "stairs": true
+    },
+    "shop": {
+     "km": 2.85,
+     "gap": 8.3,
+     "left": 0.28,
+     "stairs": true
+    },
+    "postOffice": {
+     "km": 5.52,
+     "gap": 8.21,
+     "left": 0.28,
+     "stairs": true
+    },
+    "shrineHall": {
+     "km": 3.74,
+     "gap": 0,
+     "left": 0,
+     "stairs": true
+    },
+    "teaHouse": {
+     "km": 5.19,
+     "gap": 0.23,
+     "left": 0.23,
+     "stairs": true
+    },
+    "bathhouse": {
+     "km": 0.94,
+     "gap": 17.73,
+     "left": 0.3,
+     "stairs": true
+    },
+    "workshop": {
+     "km": 1.11,
+     "gap": 1,
+     "left": 0.28,
+     "stairs": true
+    },
+    "lookout": {
+     "km": 2.96,
+     "gap": 0,
+     "left": 0,
+     "stairs": true
+    }
+   },
+   "limit": "within 0.7 m of the door mat"
+  },
+  {
+   "name": "home lane connects to every bay, last metres driven",
+   "ok": true,
+   "measured": {
+    "home": {
+     "km": 0,
+     "gap": 11.07,
+     "allCar": true,
+     "left": 0,
+     "note": "driven in T26"
+    },
+    "cafe": {
+     "km": 0.94,
+     "gap": 16.2,
+     "allCar": true,
+     "left": 1.3,
+     "contact": false
+    },
+    "station": {
+     "km": 0.93,
+     "gap": 17.73,
+     "allCar": true,
+     "left": 1.28,
+     "contact": false
+    },
+    "bathhouse": {
+     "km": 1.16,
+     "gap": 12.39,
+     "allCar": true,
+     "left": 1.31,
+     "contact": false
+    },
+    "workshop": {
+     "km": 1.18,
+     "gap": 12.7,
+     "allCar": true,
+     "left": 1.31,
+     "contact": false
+    },
+    "shop": {
+     "km": 4.04,
+     "gap": 4.31,
+     "allCar": true,
+     "left": 1.44,
+     "contact": false
+    },
+    "postOffice": {
+     "km": 10.56,
+     "gap": 5.99,
+     "allCar": true,
+     "left": 1.31,
+     "contact": false
+    },
+    "shrineHall": {
+     "km": 8.12,
+     "gap": 5.8,
+     "allCar": true,
+     "left": 0.1,
+     "contact": "torii"
+    },
+    "teaHouse": {
+     "km": 13.13,
+     "gap": 5.74,
+     "allCar": true,
+     "left": 1.28,
+     "contact": false
+    },
+    "lookout": {
+     "km": 9.08,
+     "gap": 5.7,
+     "allCar": true,
+     "left": 1.29,
+     "contact": false
+    }
+   },
+   "limit": "car centre within 2.5 m of the bay"
+  },
+  {
+   "name": "car kept off: stone stair street",
+   "ok": true,
+   "measured": {
+    "name": "stone stair street",
+    "past": -1.61,
+    "contact": true,
+    "v": 0
+   },
+   "limit": "stopped by contact less than 6 m past the point where the path leaves road or car park"
+  },
+  {
+   "name": "car kept off: arched footbridge",
+   "ok": true,
+   "measured": {
+    "name": "arched footbridge",
+    "past": -1.48,
+    "contact": true,
+    "v": 0
+   },
+   "limit": "stopped by contact less than 6 m past the point where the path leaves road or car park"
+  },
+  {
+   "name": "car kept off: riverside boardwalk",
+   "ok": true,
+   "measured": {
+    "name": "riverside boardwalk",
+    "past": -4.13,
+    "contact": true,
+    "v": 0
+   },
+   "limit": "stopped by contact less than 6 m past the point where the path leaves road or car park"
+  },
+  {
+   "name": "car kept off: bollards of the narrow alley",
+   "ok": true,
+   "measured": {
+    "name": "bollards of the narrow alley",
+    "past": -4.1,
+    "contact": true,
+    "v": 0
+   },
+   "limit": "stopped by contact less than 6 m past the point where the path leaves road or car park"
+  },
+  {
+   "name": "car kept off: shrine ascent",
+   "ok": true,
+   "measured": {
+    "name": "shrine ascent",
+    "past": 0.06,
+    "contact": true,
+    "v": 0
+   },
+   "limit": "stopped by contact less than 6 m past the point where the path leaves road or car park"
+  },
+  {
+   "name": "car kept off: breakwater",
+   "ok": true,
+   "measured": {
+    "name": "breakwater",
+    "past": -4.12,
+    "contact": true,
+    "v": 0
+   },
+   "limit": "stopped by contact less than 6 m past the point where the path leaves road or car park"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "visits": {
+   "home": {
+    "id": "home",
+    "problems": [],
+    "prompt": "Open garage",
+    "used": true,
+    "marks": {
+     "inside": {
+      "zone": "home",
+      "room": "wood",
+      "local": [
+       -2.8,
+       3.83
+      ],
+      "y": 0.12,
+      "pose": {
+       "x": 4.831666695057845,
+       "y": 62.12,
+       "z": 2.7999896647355653,
+       "yaw": 1.570771598691386,
+       "pitch": -0.00005883979842313768,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": "home",
+      "room": "wood",
+      "local": [
+       2.47,
+       0.23
+      ],
+      "y": 0.34,
+      "pose": {
+       "x": 1.232090787424178,
+       "y": 62.34,
+       "z": -2.473528082939691,
+       "yaw": 0.24856365114290607,
+       "pitch": -8.054143810896992e-16,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.43
+   },
+   "cafe": {
+    "id": "cafe",
+    "problems": [],
+    "prompt": "Pour coffee",
+    "used": true,
+    "back": "walk",
+    "marks": {
+     "inside": {
+      "zone": "cafe",
+      "room": "wood",
+      "local": [
+       0,
+       3.13
+      ],
+      "y": 0.12,
+      "pose": {
+       "x": 585.5000090400866,
+       "y": 23.85,
+       "z": 69.26833332152776,
+       "yaw": 3.141584456243556,
+       "pitch": -0.00001144909499472614,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": "cafe",
+      "room": "wood",
+      "local": [
+       2.36,
+       0.4
+      ],
+      "y": 0.12,
+      "pose": {
+       "x": 583.1363567714238,
+       "y": 23.85,
+       "z": 71.99921252763717,
+       "yaw": 3.019095842880169,
+       "pitch": -0.4809075945175693,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.14
+   },
+   "station": {
+    "id": "station",
+    "problems": [],
+    "prompt": "Date stamp",
+    "used": true,
+    "extra": true,
+    "marks": {
+     "inside": {
+      "zone": "station",
+      "room": "wood",
+      "local": [
+       -2.38,
+       1.73
+      ],
+      "y": 0.55,
+      "pose": {
+       "x": 511.2290454188332,
+       "y": 24.220000000000002,
+       "z": 87.3790166904505,
+       "yaw": 1.5783710236724362,
+       "pitch": 0,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": "station",
+      "room": "wood",
+      "local": [
+       1.6,
+       0.3
+      ],
+      "y": 0.55,
+      "pose": {
+       "x": 509.8006100013606,
+       "y": 24.220000000000002,
+       "z": 83.40353827877671,
+       "yaw": 1.4465750428962092,
+       "pitch": -0.6576034717953565,
+       "grounded": true
+      }
+     },
+     "platform": {
+      "zone": null,
+      "room": null,
+      "local": [
+       -2.38,
+       -4.07
+      ],
+      "y": 0.55,
+      "pose": {
+       "x": 505.4278209694476,
+       "y": 24.220000000000002,
+       "z": 87.37755725697608,
+       "yaw": 1.59002662660059,
+       "pitch": -0.00005673571344420609,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.14
+   },
+   "shop": {
+    "id": "shop",
+    "problems": [],
+    "prompt": "Leave a coin",
+    "used": true,
+    "marks": {
+     "inside": {
+      "zone": "shop",
+      "room": "wood",
+      "local": [
+       0,
+       2.33
+      ],
+      "y": 0.1,
+      "pose": {
+       "x": 1260.4886941889629,
+       "y": 72.58999999999999,
+       "z": -1819.168616586562,
+       "yaw": -1.946118976949706,
+       "pitch": 0,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": "shop",
+      "room": "wood",
+      "local": [
+       2.33,
+       -0.59
+      ],
+      "y": 0.1,
+      "pose": {
+       "x": 1262.3559835393432,
+       "y": 72.58999999999999,
+       "z": -1815.9296794477511,
+       "yaw": -2.183629428281523,
+       "pitch": -0.4632431099980273,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.14
+   },
+   "postOffice": {
+    "id": "postOffice",
+    "problems": [],
+    "prompt": "Pick up parcel",
+    "prompt2": "Stamp the tag",
+    "used": true,
+    "marks": {
+     "inside": {
+      "zone": "postOffice",
+      "room": "wood",
+      "local": [
+       0,
+       2.53
+      ],
+      "y": 0.12,
+      "pose": {
+       "x": 4363.327309164292,
+       "y": 4.62,
+       "z": 602.6091490796322,
+       "yaw": 1.675237832596173,
+       "pitch": 0,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": "postOffice",
+      "room": "wood",
+      "local": [
+       2.07,
+       2.16
+      ],
+      "y": 0.12,
+      "pose": {
+       "x": 4362.739902614261,
+       "y": 4.62,
+       "z": 600.591607587745,
+       "yaw": 0.758234108468939,
+       "pitch": -0.5218945259449984,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.15
+   },
+   "shrineHall": {
+    "id": "shrineHall",
+    "problems": [],
+    "prompt": "Pull the bell rope",
+    "used": true,
+    "marks": {
+     "inside": {
+      "zone": "shrineHall",
+      "room": "hall",
+      "local": [
+       0,
+       0.68
+      ],
+      "y": 0.95,
+      "pose": {
+       "x": 2094.939407518341,
+       "y": 250.01,
+       "z": -497.0252679525113,
+       "yaw": 2.5069736093874146,
+       "pitch": -0.00004902956985965493,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": "shrineHall",
+      "room": "hall",
+      "local": [
+       0,
+       0.68
+      ],
+      "y": 0.95,
+      "pose": {
+       "x": 2094.939407518341,
+       "y": 250.01,
+       "z": -497.0252679525113,
+       "yaw": 2.509668266128651,
+       "pitch": -0.42615809602911475,
+       "grounded": true
+      }
+     },
+     "rail": {
+      "zone": "shrineHall",
+      "room": "hall",
+      "local": [
+       1.11,
+       -0.6
+      ],
+      "y": 0.95,
+      "pose": {
+       "x": 2093.291460317711,
+       "y": 250.01,
+       "z": -496.652259724754,
+       "yaw": 1.782362473624407,
+       "pitch": -0.0011081658772812187,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.15
+   },
+   "teaHouse": {
+    "id": "teaHouse",
+    "problems": [],
+    "prompt": "Turn the bowl",
+    "used": true,
+    "extra": true,
+    "back": "walk",
+    "marks": {
+     "inside": {
+      "zone": "teaHouse",
+      "room": "tatami",
+      "local": [
+       2.43,
+       0.6
+      ],
+      "y": 0.42,
+      "pose": {
+       "x": 876.3281369437282,
+       "y": 190.06,
+       "z": 4074.8972045064074,
+       "yaw": -2.405086060287449,
+       "pitch": -0.0000031229718062317414,
+       "grounded": true
+      }
+     },
+     "view": {
+      "zone": "teaHouse",
+      "room": "tatami",
+      "local": [
+       -0.17,
+       1.84
+      ],
+      "y": 0.42,
+      "pose": {
+       "x": 878.9966948188301,
+       "y": 190.06,
+       "z": 4075.990861833572,
+       "yaw": -1.0932614343593392,
+       "pitch": -0.5013297991854593,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": "teaHouse",
+      "room": "tatami",
+      "local": [
+       1.18,
+       1.44
+      ],
+      "y": 0.42,
+      "pose": {
+       "x": 877.7909405050772,
+       "y": 190.06,
+       "z": 4075.257611253191,
+       "yaw": -2.868810953001693,
+       "pitch": -0.8952835147627898,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.13
+   },
+   "bathhouse": {
+    "id": "bathhouse",
+    "problems": [],
+    "prompt": "Turn the tap",
+    "used": true,
+    "extra": true,
+    "marks": {
+     "inside": {
+      "zone": "bathhouse",
+      "room": "wood",
+      "local": [
+       0,
+       3.95
+      ],
+      "y": 0.14,
+      "pose": {
+       "x": 578.945000004699,
+       "y": 24.38,
+       "z": -112.00001446416415,
+       "yaw": 1.57079981634502,
+       "pitch": 0,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": "bathhouse",
+      "room": "tiled",
+      "local": [
+       -4.11,
+       -3.73
+      ],
+      "y": 0.34,
+      "pose": {
+       "x": 571.2739061577648,
+       "y": 24.58,
+       "z": -107.89230864255093,
+       "yaw": 3.076721550683794,
+       "pitch": -0.5492746055769092,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.13
+   },
+   "workshop": {
+    "id": "workshop",
+    "problems": [],
+    "prompt": "Turn the wheel",
+    "used": true,
+    "marks": {
+     "inside": {
+      "zone": "workshop",
+      "room": "wood",
+      "local": [
+       0,
+       2.33
+      ],
+      "y": 0.1,
+      "pose": {
+       "x": 741.6683333309938,
+       "y": 24.450000000000003,
+       "z": -150.0000083431107,
+       "yaw": -1.57079831712007,
+       "pitch": -0.000008831144165511727,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": "workshop",
+      "room": "wood",
+      "local": [
+       1.09,
+       1.58
+      ],
+      "y": 0.1,
+      "pose": {
+       "x": 742.4246376557979,
+       "y": 24.450000000000003,
+       "z": -148.9143126630903,
+       "yaw": -2.8167886582493304,
+       "pitch": -0.5891707733077369,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.15
+   },
+   "lookout": {
+    "id": "lookout",
+    "problems": [],
+    "prompt": "Sit and watch",
+    "used": true,
+    "extra": true,
+    "back": "walk",
+    "marks": {
+     "inside": {
+      "zone": "lookout",
+      "room": "wood",
+      "local": [
+       -1.5,
+       -2.63
+      ],
+      "y": 0.15,
+      "pose": {
+       "x": 2082.531666683046,
+       "y": 254.58,
+       "z": 243.63001050844358,
+       "yaw": 1.570786259888661,
+       "pitch": -0.000020475991867225725,
+       "grounded": true
+      }
+     },
+     "upstairs": {
+      "zone": "lookout",
+      "room": "wood",
+      "local": [
+       1.32,
+       2.16
+      ],
+      "y": 3.15,
+      "pose": {
+       "x": 2077.7436289710986,
+       "y": 257.58,
+       "z": 246.44803701084183,
+       "yaw": 0.3540572032001993,
+       "pitch": -1.6246841793793725e-20,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": null,
+      "room": null,
+      "local": [
+       0.01,
+       3.67
+      ],
+      "y": 3.15,
+      "pose": {
+       "x": 2076.225683701522,
+       "y": 257.58000000000004,
+       "z": 245.13780128221757,
+       "yaw": 1.5612706780672156,
+       "pitch": -0.9589801065000195,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.13
+   }
+  },
+  "graph": {
+   "foot": {
+    "home": {
+     "km": 0,
+     "gap": 5.69,
+     "left": 0.29,
+     "stairs": false
+    },
+    "cafe": {
+     "km": 0.76,
+     "gap": 2.35,
+     "left": 0.29,
+     "stairs": true
+    },
+    "station": {
+     "km": 0.69,
+     "gap": 21.41,
+     "left": 0.28,
+     "stairs": true
+    },
+    "shop": {
+     "km": 2.85,
+     "gap": 8.3,
+     "left": 0.28,
+     "stairs": true
+    },
+    "postOffice": {
+     "km": 5.52,
+     "gap": 8.21,
+     "left": 0.28,
+     "stairs": true
+    },
+    "shrineHall": {
+     "km": 3.74,
+     "gap": 0,
+     "left": 0,
+     "stairs": true
+    },
+    "teaHouse": {
+     "km": 5.19,
+     "gap": 0.23,
+     "left": 0.23,
+     "stairs": true
+    },
+    "bathhouse": {
+     "km": 0.94,
+     "gap": 17.73,
+     "left": 0.3,
+     "stairs": true
+    },
+    "workshop": {
+     "km": 1.11,
+     "gap": 1,
+     "left": 0.28,
+     "stairs": true
+    },
+    "lookout": {
+     "km": 2.96,
+     "gap": 0,
+     "left": 0,
+     "stairs": true
+    }
+   },
+   "car": {
+    "home": {
+     "km": 0,
+     "gap": 11.07,
+     "allCar": true,
+     "left": 0,
+     "note": "driven in T26"
+    },
+    "cafe": {
+     "km": 0.94,
+     "gap": 16.2,
+     "allCar": true,
+     "left": 1.3,
+     "contact": false
+    },
+    "station": {
+     "km": 0.93,
+     "gap": 17.73,
+     "allCar": true,
+     "left": 1.28,
+     "contact": false
+    },
+    "bathhouse": {
+     "km": 1.16,
+     "gap": 12.39,
+     "allCar": true,
+     "left": 1.31,
+     "contact": false
+    },
+    "workshop": {
+     "km": 1.18,
+     "gap": 12.7,
+     "allCar": true,
+     "left": 1.31,
+     "contact": false
+    },
+    "shop": {
+     "km": 4.04,
+     "gap": 4.31,
+     "allCar": true,
+     "left": 1.44,
+     "contact": false
+    },
+    "postOffice": {
+     "km": 10.56,
+     "gap": 5.99,
+     "allCar": true,
+     "left": 1.31,
+     "contact": false
+    },
+    "shrineHall": {
+     "km": 8.12,
+     "gap": 5.8,
+     "allCar": true,
+     "left": 0.1,
+     "contact": "torii"
+    },
+    "teaHouse": {
+     "km": 13.13,
+     "gap": 5.74,
+     "allCar": true,
+     "left": 1.28,
+     "contact": false
+    },
+    "lookout": {
+     "km": 9.08,
+     "gap": 5.7,
+     "allCar": true,
+     "left": 1.29,
+     "contact": false
+    }
+   }
+  },
+  "carRejected": [
+   {
+    "name": "stone stair street",
+    "past": -1.61,
+    "contact": true,
+    "v": 0
+   },
+   {
+    "name": "arched footbridge",
+    "past": -1.48,
+    "contact": true,
+    "v": 0
+   },
+   {
+    "name": "riverside boardwalk",
+    "past": -4.13,
+    "contact": true,
+    "v": 0
+   },
+   {
+    "name": "bollards of the narrow alley",
+    "past": -4.1,
+    "contact": true,
+    "v": 0
+   },
+   {
+    "name": "shrine ascent",
+    "past": 0.06,
+    "contact": true,
+    "v": 0
+   },
+   {
+    "name": "breakwater",
+    "past": -4.12,
+    "contact": true,
+    "v": 0
+   }
+  ]
+ },
+ "files": [
+  "T29-home-outside.jpg",
+  "T29-home-inside.jpg",
+  "T29-home-room.jpg",
+  "T29-cafe-outside.jpg",
+  "T29-cafe-inside.jpg",
+  "T29-cafe-room.jpg",
+  "T29-station-outside.jpg",
+  "T29-station-inside.jpg",
+  "T29-station-room.jpg",
+  "T29-shop-outside.jpg",
+  "T29-shop-inside.jpg",
+  "T29-shop-room.jpg",
+  "T29-postOffice-outside.jpg",
+  "T29-postOffice-inside.jpg",
+  "T29-postOffice-room.jpg",
+  "T29-shrineHall-outside.jpg",
+  "T29-shrineHall-inside.jpg",
+  "T29-shrineHall-room.jpg",
+  "T29-teaHouse-outside.jpg",
+  "T29-teaHouse-inside.jpg",
+  "T29-teaHouse-room.jpg",
+  "T29-bathhouse-outside.jpg",
+  "T29-bathhouse-inside.jpg",
+  "T29-bathhouse-room.jpg",
+  "T29-workshop-outside.jpg",
+  "T29-workshop-inside.jpg",
+  "T29-workshop-room.jpg",
+  "T29-lookout-outside.jpg",
+  "T29-lookout-inside.jpg",
+  "T29-lookout-room.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:30:01.797Z"
+}

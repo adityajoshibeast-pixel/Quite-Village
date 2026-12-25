@@ -1,0 +1,14 @@
+// Writes the exact static shell of every destination for an offline light baker.
+// node tools/bake/export_sites.mjs [outDir] -> <id>.json (counts, sun directions) + <id>.bin (positions, uv2, albedo, chart ids, indices, paper)
+import fs from 'node:fs'; import path from 'node:path';
+import { buildSite } from '../../src/world/sites/build.js'; import { SITE_IDS } from '../../src/world/sites/meta.js'; import { setSignRects } from '../../src/world/Kit.js'; import { SURF_AVG } from '../../src/render/MaterialLibrary.js';
+const out = process.argv[2] || 'tools/bake/work'; fs.mkdirSync(out, { recursive: true }); setSignRects(JSON.parse(fs.readFileSync('public/assets/textures/signs.json'))); const world = JSON.parse(fs.readFileSync('public/assets/world/world.json'));
+const LAT = 36 * Math.PI / 180, DEC = 9 * Math.PI / 180; const src = fs.readFileSync('src/render/SkyAtmosphere.js', 'utf8'); const pick = (n, d) => { const m = src.match(new RegExp(n + '\\s*=\\s*([^,;]+)[,;]')); try { return m ? Function('return ' + m[1])() : d; } catch { return d; } }; const lat = pick('LAT', LAT), dec = pick('DEC', DEC);
+const sun = (h) => { const H = (h - 12) * 15 * Math.PI / 180, E = -Math.cos(dec) * Math.sin(H), N = Math.cos(lat) * Math.sin(dec) - Math.sin(lat) * Math.cos(dec) * Math.cos(H), U = Math.sin(lat) * Math.sin(dec) + Math.cos(lat) * Math.cos(dec) * Math.cos(H); const l = Math.hypot(E, N, U); return [E / l, U / l, -N / l]; };
+export const BAKE_HOURS = [8.4, 12, 16.2];
+for (const id of SITE_IDS) {
+  const S = buildSite(id, true), g = S.g, d = g.packCharts(1024), n = g.n, yaw = world.sites[id].yaw, c = Math.cos(yaw), s = Math.sin(yaw); const alb = new Float32Array(n * 3), chart = new Float32Array(n); for (let i = 0; i < n; i++) { const L = g.S[i * 4], a = L < 34 ? SURF_AVG[L] : [0.5, 0.5, 0.5]; for (let k = 0; k < 3; k++) { const t = g.T[i * 4 + k] / 255; alb[i * 3 + k] = Math.min(0.92, t * t * 4 * a[k]); } chart[i] = g.C[i * 3]; }
+  const pap = S.paper, parts = [g.P.slice(0, n * 3), g.UV2.slice(0, n * 2), alb, chart, Float32Array.from(g.I.subarray(0, g.ni)), pap.P.slice(0, pap.n * 3), Float32Array.from(pap.I.subarray(0, pap.ni))]; const buf = Buffer.concat(parts.map(a => Buffer.from(a.buffer, a.byteOffset, a.byteLength))); fs.writeFileSync(path.join(out, id + '.bin'), buf); const local = (v) => [v[0] * c - v[2] * s, v[1], v[0] * s + v[2] * c]; // world to site frame
+  fs.writeFileSync(path.join(out, id + '.json'), JSON.stringify({ id, verts: n, indices: g.ni, paperVerts: pap.n, paperIndices: pap.ni, density: d, page: 1024, hours: BAKE_HOURS, suns: BAKE_HOURS.map(h => local(sun(h))), rects: g.rects })); console.log(id, 'verts', n, 'tris', g.ni / 3, 'texel/m', d.toFixed(1), 'paper', pap.ni / 3);
+}
+console.log('sun at 7:00', sun(7).map(v => +v.toFixed(3)), 'lat', (lat * 57.3).toFixed(1), 'dec', (dec * 57.3).toFixed(1));

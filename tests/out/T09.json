@@ -1,0 +1,458 @@
+{
+ "id": "T09",
+ "name": "Bounds, slopes, stairs, seams",
+ "status": "pass",
+ "seconds": 19.3,
+ "checks": [
+  {
+   "name": "west edge",
+   "ok": true,
+   "measured": {
+    "name": "west edge",
+    "from": [
+     -5182,
+     0
+    ],
+    "to": [
+     -5200,
+     469.08,
+     0
+    ],
+    "walked": 18,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0
+   },
+   "limit": "inside, grounded within 0.05 m, not under the floor"
+  },
+  {
+   "name": "north edge",
+   "ok": true,
+   "measured": {
+    "name": "north edge",
+    "from": [
+     0,
+     -4832
+    ],
+    "to": [
+     0,
+     532.81,
+     -4850
+    ],
+    "walked": 18,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0
+   },
+   "limit": "inside, grounded within 0.05 m, not under the floor"
+  },
+  {
+   "name": "south edge",
+   "ok": true,
+   "measured": {
+    "name": "south edge",
+    "from": [
+     0,
+     4832
+    ],
+    "to": [
+     0,
+     213.38,
+     4850
+    ],
+    "walked": 18,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0
+   },
+   "limit": "inside, grounded within 0.05 m, not under the floor"
+  },
+  {
+   "name": "sea at the coast",
+   "ok": true,
+   "measured": {
+    "name": "sea at the coast",
+    "from": [
+     4422,
+     600
+    ],
+    "to": [
+     4424.9,
+     3.6,
+     600.03
+    ],
+    "walked": 2.9,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0
+   },
+   "limit": "inside, grounded within 0.05 m, not under the floor"
+  },
+  {
+   "name": "sea in the north-east",
+   "ok": true,
+   "measured": {
+    "name": "sea in the north-east",
+    "from": [
+     4802,
+     -1800
+    ],
+    "to": [
+     4817.79,
+     -0.54,
+     -1800
+    ],
+    "walked": 15.8,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0.55
+   },
+   "limit": "inside, grounded within 0.05 m, not under the floor"
+  },
+  {
+   "name": "reservoir shore",
+   "ok": true,
+   "measured": {
+    "name": "reservoir shore",
+    "from": [
+     1060.6,
+     -3562.78
+    ],
+    "to": [
+     1091.05,
+     235.49,
+     -3603.13
+    ],
+    "walked": 50.6,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0.55
+   },
+   "limit": "inside, grounded within 0.05 m, not under the floor"
+  },
+  {
+   "name": "stone stair street down and across",
+   "ok": true,
+   "measured": {
+    "name": "stone stair street down and across",
+    "points": 71,
+    "reached": 71,
+    "metres": 117,
+    "climb": 6.4,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   "limit": "every point reached, grounded within 0.05 m"
+  },
+  {
+   "name": "garden to plaza",
+   "ok": true,
+   "measured": {
+    "name": "garden to plaza",
+    "points": 30,
+    "reached": 30,
+    "metres": 43,
+    "climb": 1.5,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   "limit": "every point reached, grounded within 0.05 m"
+  },
+  {
+   "name": "shrine ascent",
+   "ok": true,
+   "measured": {
+    "name": "shrine ascent",
+    "points": 36,
+    "reached": 36,
+    "metres": 53,
+    "climb": 14.4,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   "limit": "every point reached, grounded within 0.05 m"
+  },
+  {
+   "name": "switchback to the tea house",
+   "ok": true,
+   "measured": {
+    "name": "switchback to the tea house",
+    "points": 33,
+    "reached": 33,
+    "metres": 95,
+    "climb": 14.1,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   "limit": "every point reached, grounded within 0.05 m"
+  },
+  {
+   "name": "footbridge to the pottery",
+   "ok": true,
+   "measured": {
+    "name": "footbridge to the pottery",
+    "points": 49,
+    "reached": 49,
+    "metres": 125,
+    "climb": 1.9,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   "limit": "every point reached, grounded within 0.05 m"
+  },
+  {
+   "name": "ridge path to the lodge",
+   "ok": true,
+   "measured": {
+    "name": "ridge path to the lodge",
+    "points": 18,
+    "reached": 18,
+    "metres": 52,
+    "climb": 9.3,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   "limit": "every point reached, grounded within 0.05 m"
+  },
+  {
+   "name": "chunk seams on foot",
+   "ok": true,
+   "measured": {
+    "cross": 4,
+    "error": 0,
+    "air": 0,
+    "under": 0
+   },
+   "limit": "at least one 128 m seam, grounded within 0.05 m"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "edges": [
+   {
+    "name": "west edge",
+    "from": [
+     -5182,
+     0
+    ],
+    "to": [
+     -5200,
+     469.08,
+     0
+    ],
+    "walked": 18,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0
+   },
+   {
+    "name": "north edge",
+    "from": [
+     0,
+     -4832
+    ],
+    "to": [
+     0,
+     532.81,
+     -4850
+    ],
+    "walked": 18,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0
+   },
+   {
+    "name": "south edge",
+    "from": [
+     0,
+     4832
+    ],
+    "to": [
+     0,
+     213.38,
+     4850
+    ],
+    "walked": 18,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0
+   },
+   {
+    "name": "sea at the coast",
+    "from": [
+     4422,
+     600
+    ],
+    "to": [
+     4424.9,
+     3.6,
+     600.03
+    ],
+    "walked": 2.9,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0
+   },
+   {
+    "name": "sea in the north-east",
+    "from": [
+     4802,
+     -1800
+    ],
+    "to": [
+     4817.79,
+     -0.54,
+     -1800
+    ],
+    "walked": 15.8,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0.55
+   },
+   {
+    "name": "reservoir shore",
+    "from": [
+     1060.6,
+     -3562.78
+    ],
+    "to": [
+     1091.05,
+     235.49,
+     -3603.13
+    ],
+    "walked": 50.6,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "inside": true,
+    "depth": 0.55
+   }
+  ],
+  "routes": [
+   {
+    "name": "stone stair street down and across",
+    "points": 71,
+    "reached": 71,
+    "metres": 117,
+    "climb": 6.4,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   {
+    "name": "garden to plaza",
+    "points": 30,
+    "reached": 30,
+    "metres": 43,
+    "climb": 1.5,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   {
+    "name": "shrine ascent",
+    "points": 36,
+    "reached": 36,
+    "metres": 53,
+    "climb": 14.4,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   {
+    "name": "switchback to the tea house",
+    "points": 33,
+    "reached": 33,
+    "metres": 95,
+    "climb": 14.1,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   {
+    "name": "footbridge to the pottery",
+    "points": 49,
+    "reached": 49,
+    "metres": 125,
+    "climb": 1.9,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   },
+   {
+    "name": "ridge path to the lodge",
+    "points": 18,
+    "reached": 18,
+    "metres": 52,
+    "climb": 9.3,
+    "error": 0,
+    "air": 0,
+    "under": 0,
+    "stop": null
+   }
+  ],
+  "seams": {
+   "cross": 4,
+   "error": 0,
+   "air": 0,
+   "under": 0
+  }
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:17:07.955Z"
+}

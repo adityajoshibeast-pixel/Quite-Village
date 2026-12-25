@@ -1,0 +1,842 @@
+{
+ "id": "T32",
+ "name": "Second car at 200 mph",
+ "status": "pass",
+ "seconds": 43.4,
+ "checks": [
+  {
+   "name": "two cars at home: the blue one in the garage, the red one beside it",
+   "ok": true,
+   "measured": [
+    {
+     "id": "mini",
+     "x": 1.9,
+     "z": 6.15,
+     "engine": "off",
+     "handbrake": true
+    },
+    {
+     "id": "super",
+     "x": 8.2,
+     "z": 13.1,
+     "engine": "off",
+     "handbrake": true
+    }
+   ]
+  },
+  {
+   "name": "walked from the genkan to the driver's door",
+   "ok": true,
+   "measured": {
+    "walk": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "prompt": {
+     "current": "super:door",
+     "label": {
+      "jp": "赤い車に乗る",
+      "en": "Get in the red car, 200 mph"
+     },
+     "progress": 0,
+     "holding": false
+    }
+   }
+  },
+  {
+   "name": "the door swings up, E puts the driver into the red car",
+   "ok": true,
+   "measured": {
+    "door": -0.9562451747171961,
+    "mode": "drive",
+    "car": "super",
+    "seated": true,
+    "closed": 0,
+    "blue": {
+     "id": "mini",
+     "active": false,
+     "x": 1.9,
+     "y": 62.04,
+     "z": 6.15,
+     "heading": 1.57,
+     "v": 0,
+     "kmh": 0,
+     "groundSpeed": 0,
+     "car": "mini",
+     "mph": 0,
+     "cog": 1,
+     "lane": false,
+     "steer": 0,
+     "column": 0,
+     "gear": "P",
+     "engine": "off",
+     "handbrake": true,
+     "throttle": 0,
+     "brake": 0,
+     "lights": false,
+     "indicator": 0,
+     "hazard": false,
+     "indicatorLit": false,
+     "odometer": 48213.4,
+     "trip": 0,
+     "rpm": 0,
+     "pitch": 0,
+     "roll": 0,
+     "occupied": false,
+     "offRoad": false,
+     "surface": "asphalt",
+     "contact": null,
+     "spin": 0,
+     "distance": 0,
+     "maxSpeed": 0,
+     "doors": {
+      "R": 0,
+      "L": 0
+     },
+     "lamps": {
+      "head": false,
+      "tail": false,
+      "stop": false,
+      "reverse": false,
+      "indL": false,
+      "indR": false,
+      "t_left": false,
+      "t_right": false,
+      "t_brake": false,
+      "t_lights": false,
+      "t_door": false
+     }
+    },
+    "pin": "straight",
+    "engine": "on",
+    "gear": "D",
+    "brake": false
+   }
+  },
+  {
+   "name": "started, in D, handbrake off; the map leads to the straight",
+   "ok": true,
+   "measured": {
+    "door": -0.9562451747171961,
+    "mode": "drive",
+    "car": "super",
+    "seated": true,
+    "closed": 0,
+    "blue": {
+     "id": "mini",
+     "active": false,
+     "x": 1.9,
+     "y": 62.04,
+     "z": 6.15,
+     "heading": 1.57,
+     "v": 0,
+     "kmh": 0,
+     "groundSpeed": 0,
+     "car": "mini",
+     "mph": 0,
+     "cog": 1,
+     "lane": false,
+     "steer": 0,
+     "column": 0,
+     "gear": "P",
+     "engine": "off",
+     "handbrake": true,
+     "throttle": 0,
+     "brake": 0,
+     "lights": false,
+     "indicator": 0,
+     "hazard": false,
+     "indicatorLit": false,
+     "odometer": 48213.4,
+     "trip": 0,
+     "rpm": 0,
+     "pitch": 0,
+     "roll": 0,
+     "occupied": false,
+     "offRoad": false,
+     "surface": "asphalt",
+     "contact": null,
+     "spin": 0,
+     "distance": 0,
+     "maxSpeed": 0,
+     "doors": {
+      "R": 0,
+      "L": 0
+     },
+     "lamps": {
+      "head": false,
+      "tail": false,
+      "stop": false,
+      "reverse": false,
+      "indL": false,
+      "indR": false,
+      "t_left": false,
+      "t_right": false,
+      "t_brake": false,
+      "t_lights": false,
+      "t_door": false
+     }
+    },
+    "pin": "straight",
+    "engine": "on",
+    "gear": "D",
+    "brake": false
+   }
+  },
+  {
+   "name": "driven from the garage to the straight with A, D, W and S",
+   "ok": true,
+   "measured": {
+    "metres": 474,
+    "seconds": 45.4,
+    "contacts": 0,
+    "top": 12.74
+   }
+  },
+  {
+   "name": "ground always under the car",
+   "ok": true,
+   "measured": 0
+  },
+  {
+   "name": "the pin is taken off on arrival",
+   "ok": true,
+   "measured": null
+  },
+  {
+   "name": "200 mph over the ground",
+   "ok": true,
+   "measured": 200,
+   "limit": "200 mph = 89.408 m in one second"
+  },
+  {
+   "name": "never faster than that",
+   "ok": true,
+   "measured": 200
+  },
+  {
+   "name": "reached on the straight itself",
+   "ok": true,
+   "measured": {
+    "60": [
+     2.77,
+     38
+    ],
+    "100": [
+     4.73,
+     109
+    ],
+    "150": [
+     7.53,
+     268
+    ],
+    "199.5": [
+     12.03,
+     625
+    ]
+   },
+   "limit": "[seconds, metres] to 60, 100, 150 and 200 mph"
+  },
+  {
+   "name": "display and overlay agree with the ground",
+   "ok": true,
+   "measured": {
+    "display": {
+     "mph": 200,
+     "kmh": 322,
+     "gear": "D",
+     "cog": 7,
+     "on": true
+    },
+    "overlay": "D 200 mph 322 km/h"
+   }
+  },
+  {
+   "name": "stays in its lane without a hand on the wheel",
+   "ok": true,
+   "measured": {
+    "sideways": 0.262,
+    "off": 0,
+    "contacts": 0
+   }
+  },
+  {
+   "name": "ground always resident at full speed",
+   "ok": true,
+   "measured": 0
+  },
+  {
+   "name": "hands stay on the rim",
+   "ok": true,
+   "measured": 0,
+   "limit": "<6 mm"
+  },
+  {
+   "name": "within the budget of the lowest preset",
+   "ok": true,
+   "measured": {
+    "draws": 113,
+    "triangles": 305435
+   },
+   "limit": "150 draws, 600,000 triangles"
+  },
+  {
+   "name": "warned before the road bends",
+   "ok": true,
+   "measured": {
+    "mph": 200,
+    "left": 470.30566056351904,
+    "prompt": "S ブレーキ、まもなくカーブ Brake, the straight is ending"
+   }
+  },
+  {
+   "name": "stops before the end of the straight",
+   "ok": true,
+   "measured": {
+    "metres": 267.5,
+    "seconds": 6.1,
+    "meanG": 1.52
+   }
+  },
+  {
+   "name": "out again, standing beside it",
+   "ok": true,
+   "measured": {
+    "beside": 1.46,
+    "gear": "P"
+   }
+  },
+  {
+   "name": "both cars where they were left after a reload",
+   "ok": true,
+   "measured": {
+    "n": {
+     "car": 1,
+     "super": 1
+    },
+    "red": [
+     -440.53786513218864,
+     -1900.265927798011
+    ],
+    "blue": [
+     1.9,
+     6.15
+    ]
+   }
+  },
+  {
+   "name": "grass takes the speed away",
+   "ok": true,
+   "measured": {
+    "before": 41.991837683629214,
+    "off": true,
+    "slow": 0,
+    "button": true,
+    "mode": "drive",
+    "back": {
+     "road": true,
+     "offRoad": false,
+     "stopped": true
+    }
+   }
+  },
+  {
+   "name": "\"Put the car back on the road\" does so",
+   "ok": true,
+   "measured": {
+    "before": 41.991837683629214,
+    "off": true,
+    "slow": 0,
+    "button": true,
+    "mode": "drive",
+    "back": {
+     "road": true,
+     "offRoad": false,
+     "stopped": true
+    }
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "an older save gets the red car on a free place",
+   "ok": true,
+   "measured": {
+    "blue": [
+     8.2,
+     13.1
+    ],
+    "red": [
+     11.9,
+     -22
+    ],
+    "apart": 35.294475488382034,
+    "y": 62,
+    "active": true
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "200 mph by touch alone",
+   "ok": true,
+   "measured": 200
+  },
+  {
+   "name": "and to a stop again",
+   "ok": true,
+   "measured": {
+    "v": 0,
+    "off": false
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "seated": {
+   "door": -0.9562451747171961,
+   "mode": "drive",
+   "car": "super",
+   "seated": true,
+   "closed": 0,
+   "blue": {
+    "id": "mini",
+    "active": false,
+    "x": 1.9,
+    "y": 62.04,
+    "z": 6.15,
+    "heading": 1.57,
+    "v": 0,
+    "kmh": 0,
+    "groundSpeed": 0,
+    "car": "mini",
+    "mph": 0,
+    "cog": 1,
+    "lane": false,
+    "steer": 0,
+    "column": 0,
+    "gear": "P",
+    "engine": "off",
+    "handbrake": true,
+    "throttle": 0,
+    "brake": 0,
+    "lights": false,
+    "indicator": 0,
+    "hazard": false,
+    "indicatorLit": false,
+    "odometer": 48213.4,
+    "trip": 0,
+    "rpm": 0,
+    "pitch": 0,
+    "roll": 0,
+    "occupied": false,
+    "offRoad": false,
+    "surface": "asphalt",
+    "contact": null,
+    "spin": 0,
+    "distance": 0,
+    "maxSpeed": 0,
+    "doors": {
+     "R": 0,
+     "L": 0
+    },
+    "lamps": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": false,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    }
+   },
+   "pin": "straight",
+   "engine": "on",
+   "gear": "D",
+   "brake": false
+  },
+  "toStraight": {
+   "seconds": 45.4,
+   "top": 12.736687671889895,
+   "contacts": 0,
+   "off": 183,
+   "farthest": 11.074659454811192,
+   "tags": [],
+   "left": 1.6,
+   "metres": 474,
+   "missing": 0,
+   "pin": null,
+   "edge": "straight",
+   "at": {
+    "x": 259.85279471848764,
+    "z": -155.2000938483618
+   }
+  },
+  "run": {
+   "at": {
+    "60": [
+     2.77,
+     38
+    ],
+    "100": [
+     4.73,
+     109
+    ],
+    "150": [
+     7.53,
+     268
+    ],
+    "199.5": [
+     12.03,
+     625
+    ]
+   },
+   "path": [],
+   "off": 0,
+   "hit": 0,
+   "missing": 0,
+   "lane": 0.2622593513522178,
+   "draws": 113,
+   "tris": 305435,
+   "grip": 2.2914314707516465e-13,
+   "warned": {
+    "mph": 200,
+    "left": 470.30566056351904
+   },
+   "lastSecond": 89.40800000000172,
+   "fastest": 89.40800000000604,
+   "shown": {
+    "mph": 200,
+    "kmh": 322,
+    "gear": "D",
+    "cog": 7,
+    "on": true
+   },
+   "hud": "D 200 mph 322 km/h",
+   "prompt": "S ブレーキ、まもなくカーブ Brake, the straight is ending",
+   "metres": 1613.2001751697533,
+   "seconds": 23.083333333333304,
+   "state": {
+    "x": -340.2064389210976,
+    "y": 87.97343216966678,
+    "z": -1652.2927340758577,
+    "heading": 0.38446789661985675,
+    "v": 89.408,
+    "kmh": 321.8688,
+    "groundSpeed": 89.40799999999041,
+    "car": "super",
+    "mph": 200,
+    "cog": 7,
+    "lane": true,
+    "steer": 6.113550388285979e-8,
+    "column": 7.744034276841849e-7,
+    "gear": "D",
+    "engine": "on",
+    "handbrake": false,
+    "throttle": 1,
+    "brake": 0,
+    "lights": false,
+    "indicator": 0,
+    "hazard": false,
+    "indicatorLit": false,
+    "odometer": 122.69293417652821,
+    "trip": 2.0929341765275753,
+    "rpm": 8002.778711484593,
+    "pitch": 0.010740197133264793,
+    "roll": 6.725666982504812e-7,
+    "occupied": true,
+    "offRoad": false,
+    "surface": "asphalt",
+    "contact": null,
+    "spin": 6066.475873992989,
+    "distance": 2092.9341765275776,
+    "maxSpeed": 89.40800000006278,
+    "doors": {
+     "R": 0,
+     "L": 0
+    },
+    "lamps": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": false,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    }
+   }
+  },
+  "measuredMph": 200.00000000000387,
+  "brake": {
+   "seconds": 6.066666666666666,
+   "metres": 267.50158857531335,
+   "g": 1.5230964002712173,
+   "left": 202.8199681947226,
+   "mode": "walk",
+   "player": {
+    "x": -439.1469352547488,
+    "y": 92.52706269378564,
+    "z": -1900.7208058872232
+   },
+   "red": {
+    "id": "super",
+    "active": true,
+    "x": -440.53786513218864,
+    "y": 92.5297916616023,
+    "z": -1900.265927798011,
+    "heading": 0.38445469944145483,
+    "v": 0,
+    "kmh": 0,
+    "groundSpeed": 0,
+    "car": "super",
+    "mph": 0,
+    "cog": 1,
+    "lane": false,
+    "steer": -3.3965320061135746e-20,
+    "column": -4.302387092144065e-19,
+    "gear": "P",
+    "engine": "off",
+    "handbrake": true,
+    "throttle": 0,
+    "brake": 0,
+    "lights": false,
+    "indicator": 0,
+    "hazard": false,
+    "indicatorLit": false,
+    "odometer": 122.96043576511143,
+    "trip": 2.360435765110772,
+    "rpm": 0,
+    "pitch": 0.026652470567551562,
+    "roll": 0.00004321197995143338,
+    "occupied": false,
+    "offRoad": false,
+    "surface": "asphalt",
+    "contact": null,
+    "spin": 6841.842797422539,
+    "distance": 2360.435765110776,
+    "maxSpeed": 89.40800000006278,
+    "doors": {
+     "R": 0,
+     "L": 0
+    },
+    "lamps": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": false,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    }
+   },
+   "beside": 1.4634206503941405
+  },
+  "reload": {
+   "n": {
+    "car": 1,
+    "super": 1
+   },
+   "cars": [
+    {
+     "id": "mini",
+     "active": false,
+     "x": 1.9,
+     "y": 61.999997898102535,
+     "z": 6.15,
+     "heading": 1.57,
+     "v": 0,
+     "kmh": 0,
+     "groundSpeed": 0,
+     "car": "mini",
+     "mph": 0,
+     "cog": 1,
+     "lane": false,
+     "steer": 0,
+     "column": 0,
+     "gear": "P",
+     "engine": "off",
+     "handbrake": true,
+     "throttle": 0,
+     "brake": 0,
+     "lights": false,
+     "indicator": 0,
+     "hazard": false,
+     "indicatorLit": false,
+     "odometer": 48213.4,
+     "trip": 0,
+     "rpm": 0,
+     "pitch": 0.0000018437697087589742,
+     "roll": 1.5188725491008461e-9,
+     "occupied": false,
+     "offRoad": true,
+     "surface": "asphalt",
+     "contact": null,
+     "spin": 0,
+     "distance": 0,
+     "maxSpeed": 0,
+     "doors": {
+      "R": 0,
+      "L": 0
+     },
+     "lamps": {
+      "head": false,
+      "tail": false,
+      "stop": false,
+      "reverse": false,
+      "indL": false,
+      "indR": false,
+      "t_left": false,
+      "t_right": false,
+      "t_brake": false,
+      "t_lights": false,
+      "t_door": false
+     }
+    },
+    {
+     "id": "super",
+     "active": true,
+     "x": -440.53786513218864,
+     "y": 92.52979166160233,
+     "z": -1900.265927798011,
+     "heading": 0.38445469944145483,
+     "v": 0,
+     "kmh": 0,
+     "groundSpeed": 0,
+     "car": "super",
+     "mph": 0,
+     "cog": 1,
+     "lane": false,
+     "steer": 0,
+     "column": 0,
+     "gear": "P",
+     "engine": "off",
+     "handbrake": true,
+     "throttle": 0,
+     "brake": 0,
+     "lights": false,
+     "indicator": 0,
+     "hazard": false,
+     "indicatorLit": false,
+     "odometer": 122.96043576511143,
+     "trip": 0,
+     "rpm": 0,
+     "pitch": 0.02665247056755161,
+     "roll": 0.00004321197995144416,
+     "occupied": false,
+     "offRoad": false,
+     "surface": "asphalt",
+     "contact": null,
+     "spin": 0,
+     "distance": 0,
+     "maxSpeed": 89.40800000006278,
+     "doors": {
+      "R": 0,
+      "L": 0
+     },
+     "lamps": {
+      "head": false,
+      "tail": false,
+      "stop": false,
+      "reverse": false,
+      "indL": false,
+      "indR": false,
+      "t_left": false,
+      "t_right": false,
+      "t_brake": false,
+      "t_lights": false,
+      "t_door": false
+     }
+    }
+   ],
+   "mode": "walk"
+  },
+  "offRoad": {
+   "before": 41.991837683629214,
+   "off": true,
+   "slow": 0,
+   "button": true,
+   "mode": "drive",
+   "back": {
+    "road": true,
+    "offRoad": false,
+    "stopped": true
+   }
+  },
+  "phone": {
+   "u": {
+    "mph": 199.99999999956526,
+    "gear": "D",
+    "off": false
+   },
+   "w": {
+    "v": 0,
+    "off": false
+   }
+  }
+ },
+ "files": [
+  "T32-red-car.jpg",
+  "T32-door-up.jpg",
+  "T32-at-the-straight.jpg",
+  "T32-200-mph.jpg",
+  "T32-parked-on-the-straight.jpg",
+  "T32-phone-200-mph.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:35:26.801Z"
+}

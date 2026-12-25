@@ -1,0 +1,265 @@
+{
+ "id": "T25",
+ "name": "Soak",
+ "status": "pass",
+ "seconds": 69.5,
+ "checks": [
+  {
+   "name": "ten simulated minutes",
+   "ok": true,
+   "measured": 619,
+   "limit": ">=600 s"
+  },
+  {
+   "name": "no NaN, stuck mode, second car or parcel",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no exception",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "reload puts player, car and parcel back",
+   "ok": true,
+   "measured": [
+    [
+     {
+      "mode": "walk",
+      "parcel": "shelf",
+      "x": 2076.0649970270206,
+      "z": 245.93936230214845,
+      "inTheMeadow": false,
+      "road": true,
+      "metresBack": 0
+     },
+     "walk",
+     "shelf",
+     0
+    ],
+    [
+     {
+      "mode": "drive",
+      "parcel": "shelf",
+      "x": 1567.3889689487996,
+      "z": -1972.3788844398953,
+      "inTheMeadow": true,
+      "road": true,
+      "metresBack": 32
+     },
+     "drive",
+     "shelf",
+     0
+    ],
+    [
+     {
+      "mode": "drive",
+      "parcel": "shelf",
+      "x": 1567.3889689487996,
+      "z": -1972.3788844398953,
+      "inTheMeadow": false,
+      "road": true,
+      "metresBack": 0
+     },
+     "drive",
+     "shelf",
+     0
+    ],
+    [
+     {
+      "mode": "drive",
+      "parcel": "shelf",
+      "x": 4423.04312793929,
+      "z": 1049.0958926599749,
+      "inTheMeadow": false,
+      "road": true,
+      "metresBack": 0
+     },
+     "drive",
+     "shelf",
+     0
+    ]
+   ],
+   "limit": "within 2 m of the saved place, which lies on the road if the car stood beside it"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "segments": [
+   {
+    "s": 1602317510,
+    "sim": 154.50000000001535,
+    "log": {
+     "walk": 13,
+     "use": 4,
+     "map": 10,
+     "get going": 2,
+     "drive": 9,
+     "swerve": 3,
+     "park": 3,
+     "photo": 4,
+     "elsewhere": 3,
+     "switches": 1,
+     "menu": 1
+    },
+    "bad": [],
+    "before": {
+     "mode": "walk",
+     "parcel": "shelf",
+     "x": 2076.0649970270206,
+     "z": 245.93936230214845,
+     "inTheMeadow": false,
+     "road": true,
+     "metresBack": 0
+    },
+    "errors": [],
+    "after": {
+     "mode": "walk",
+     "x": 2076.0649970270206,
+     "z": 245.93936230214845,
+     "parcel": {
+      "where": "shelf",
+      "stamped": false,
+      "car": "mini",
+      "receipt": false,
+      "meshes": 0
+     },
+     "cars": 1
+    }
+   },
+   {
+    "s": 633716624,
+    "sim": 152.8833333333475,
+    "log": {
+     "photo": 3,
+     "walk": 6,
+     "use": 2,
+     "map": 2,
+     "get going": 1,
+     "drive": 13,
+     "swerve": 1,
+     "switches": 3,
+     "park": 1,
+     "menu": 1
+    },
+    "bad": [],
+    "before": {
+     "mode": "drive",
+     "parcel": "shelf",
+     "x": 1567.3889689487996,
+     "z": -1972.3788844398953,
+     "inTheMeadow": true,
+     "road": true,
+     "metresBack": 32
+    },
+    "errors": [],
+    "after": {
+     "mode": "drive",
+     "x": 1567.3889689487996,
+     "z": -1972.3788844398953,
+     "parcel": {
+      "where": "shelf",
+      "stamped": false,
+      "car": "mini",
+      "receipt": false,
+      "meshes": 0
+     },
+     "cars": 1
+    }
+   },
+   {
+    "s": 579823219,
+    "sim": 157.91666666668485,
+    "log": {
+     "swerve": 6,
+     "map": 4,
+     "drive": 15,
+     "switches": 1,
+     "park": 1,
+     "use": 1
+    },
+    "bad": [],
+    "before": {
+     "mode": "drive",
+     "parcel": "shelf",
+     "x": 1567.3889689487996,
+     "z": -1972.3788844398953,
+     "inTheMeadow": false,
+     "road": true,
+     "metresBack": 0
+    },
+    "errors": [],
+    "after": {
+     "mode": "drive",
+     "x": 1567.3889689487996,
+     "z": -1972.3788844398953,
+     "parcel": {
+      "where": "shelf",
+      "stamped": false,
+      "car": "mini",
+      "receipt": false,
+      "meshes": 0
+     },
+     "cars": 1
+    }
+   },
+   {
+    "s": 130250728,
+    "sim": 154.06666666668178,
+    "log": {
+     "drive": 16,
+     "switches": 1,
+     "map": 6,
+     "park": 1,
+     "photo": 1,
+     "walk": 1,
+     "get going": 1
+    },
+    "bad": [],
+    "before": {
+     "mode": "drive",
+     "parcel": "shelf",
+     "x": 4423.04312793929,
+     "z": 1049.0958926599749,
+     "inTheMeadow": false,
+     "road": true,
+     "metresBack": 0
+    },
+    "errors": [],
+    "after": {
+     "mode": "drive",
+     "x": 4423.04312793929,
+     "z": 1049.0958926599749,
+     "parcel": {
+      "where": "shelf",
+      "stamped": false,
+      "car": "mini",
+      "receipt": false,
+      "meshes": 0
+     },
+     "cars": 1
+    }
+   }
+  ],
+  "simulatedSeconds": 619.3666666667295
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:22:09.165Z"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "T06",
+ "name": "Sun and shade on one wall",
+ "status": "pass",
+ "seconds": 34.4,
+ "checks": [
+  {
+   "name": "one wall has sunlit and shaded parts",
+   "ok": true,
+   "measured": {
+    "n": 163,
+    "normal": [
+     0.000003673205103346574,
+     0.9999999999932537
+    ],
+    "lit": 109,
+    "shade": 54,
+    "Llit": 0.20060976818146217,
+    "Lshade": 0.09507070935963595
+   }
+  },
+  {
+   "name": "sun to shade luminance ratio",
+   "ok": true,
+   "measured": 2.11,
+   "limit": "1.6 to 6"
+  },
+  {
+   "name": "clipped pixels",
+   "ok": true,
+   "measured": 0,
+   "limit": "<1 %"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "wall": {
+   "best": {
+    "n": 163,
+    "normal": [
+     0.000003673205103346574,
+     0.9999999999932537
+    ],
+    "lit": 109,
+    "shade": 54,
+    "Llit": 0.20060976818146217,
+    "Lshade": 0.09507070935963595
+   },
+   "walls": 23,
+   "clipped": 0,
+   "sun": [
+    0,
+    0.8870108331782217,
+    0.461748613235034
+   ]
+  },
+  "ratio": 2.110111195474416
+ },
+ "files": [
+  "T06-wall.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:02:09.456Z"
+}

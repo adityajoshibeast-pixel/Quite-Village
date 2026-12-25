@@ -1,0 +1,842 @@
+{
+"wind": {
+"file": "wind.mp3",
+"gain": 0.9,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "filtered noise with slow swells",
+"loop": [
+0.12,
+24.12
+]
+},
+"leaves": {
+"file": "leaves.mp3",
+"gain": 0.8,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "granular noise",
+"loop": [
+0.12,
+18.12
+]
+},
+"cedar": {
+"file": "cedar.mp3",
+"gain": 0.85,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "broad sigh of needles",
+"loop": [
+0.12,
+22.12
+]
+},
+"river": {
+"file": "river.mp3",
+"gain": 0.9,
+"vary": 0,
+"ref": 7,
+"roll": 1.0,
+"note": "noise and bubble chirps",
+"loop": [
+0.12,
+20.12
+]
+},
+"stream": {
+"file": "stream.mp3",
+"gain": 0.75,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "small channel",
+"loop": [
+0.12,
+16.12
+]
+},
+"surf": {
+"file": "surf.mp3",
+"gain": 0.95,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "three breaking waves",
+"loop": [
+0.12,
+27.12
+]
+},
+"bird_warbler": {
+"file": "bird_warbler.mp3",
+"gain": 0.55,
+"vary": 0.05,
+"ref": 5,
+"roll": 1.1,
+"note": "bush warbler style call"
+},
+"bird_tit": {
+"file": "bird_tit.mp3",
+"gain": 0.4,
+"vary": 0.07,
+"ref": 5,
+"roll": 1.1,
+"note": "tit style call"
+},
+"bird_sparrow": {
+"file": "bird_sparrow.mp3",
+"gain": 0.38,
+"vary": 0.08,
+"ref": 5,
+"roll": 1.1,
+"note": "sparrow style chirps"
+},
+"bird_cuckoo": {
+"file": "bird_cuckoo.mp3",
+"gain": 0.5,
+"vary": 0.03,
+"ref": 8,
+"roll": 1.1,
+"note": "two falling tones"
+},
+"bird_lark": {
+"file": "bird_lark.mp3",
+"gain": 0.33,
+"vary": 0.05,
+"ref": 8,
+"roll": 1.1,
+"note": "quick trill"
+},
+"bird_kite": {
+"file": "bird_kite.mp3",
+"gain": 0.42,
+"vary": 0.04,
+"ref": 12,
+"roll": 1.1,
+"note": "falling tremolo whistle"
+},
+"birds": {
+"file": "birds.mp3",
+"gain": 0.55,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "distant dawn chorus",
+"loop": [
+0.12,
+30.12
+]
+},
+"cicada": {
+"file": "cicada.mp3",
+"gain": 0.42,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "amplitude-modulated narrow noise",
+"loop": [
+0.12,
+12.12
+]
+},
+"cricket": {
+"file": "cricket.mp3",
+"gain": 0.38,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "pulsed tones",
+"loop": [
+0.12,
+14.12
+]
+},
+"room": {
+"file": "room.mp3",
+"gain": 0.5,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "room tone",
+"loop": [
+0.12,
+10.12
+]
+},
+"engine": {
+"file": "engine.mp3",
+"gain": 0.85,
+"vary": 0,
+"ref": 2.5,
+"roll": 1.4,
+"note": "three-cylinder pulse train at 1500 rpm",
+"loop": [
+0.12,
+2.12
+]
+},
+"engine_load": {
+"file": "engine_load.mp3",
+"gain": 0.8,
+"vary": 0,
+"ref": 2.5,
+"roll": 1.4,
+"note": "same engine under load",
+"loop": [
+0.12,
+2.12
+]
+},
+"tyre": {
+"file": "tyre.mp3",
+"gain": 0.8,
+"vary": 0,
+"ref": 2.5,
+"roll": 1.4,
+"note": "road roar",
+"loop": [
+0.12,
+8.12
+]
+},
+"tyre_gravel": {
+"file": "tyre_gravel.mp3",
+"gain": 0.75,
+"vary": 0,
+"ref": 2.5,
+"roll": 1.4,
+"note": "loose stones",
+"loop": [
+0.12,
+6.12
+]
+},
+"brake": {
+"file": "brake.mp3",
+"gain": 0.5,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "light disc whisper",
+"loop": [
+0.12,
+4.12
+]
+},
+"ignition": {
+"file": "ignition.mp3",
+"gain": 0.55,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "starter whirr"
+},
+"engine_off": {
+"file": "engine_off.mp3",
+"gain": 0.6,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"cardoor_open": {
+"file": "cardoor_open.mp3",
+"gain": 0.6,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"cardoor_close": {
+"file": "cardoor_close.mp3",
+"gain": 0.8,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"selector": {
+"file": "selector.mp3",
+"gain": 0.45,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"handbrake_on": {
+"file": "handbrake_on.mp3",
+"gain": 0.5,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"handbrake_off": {
+"file": "handbrake_off.mp3",
+"gain": 0.55,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"switch": {
+"file": "switch.mp3",
+"gain": 0.3,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"ind_on": {
+"file": "ind_on.mp3",
+"gain": 0.28,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"ind_off": {
+"file": "ind_off.mp3",
+"gain": 0.25,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"bump": {
+"file": "bump.mp3",
+"gain": 0.85,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"blocked": {
+"file": "blocked.mp3",
+"gain": 0.5,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_stone1": {
+"file": "foot_stone1.mp3",
+"gain": 0.5,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_gravel1": {
+"file": "foot_gravel1.mp3",
+"gain": 0.6,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_dirt1": {
+"file": "foot_dirt1.mp3",
+"gain": 0.5,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_wood1": {
+"file": "foot_wood1.mp3",
+"gain": 0.5,
+"vary": 0.05,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_grass1": {
+"file": "foot_grass1.mp3",
+"gain": 0.42,
+"vary": 0.07,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_tatami1": {
+"file": "foot_tatami1.mp3",
+"gain": 0.42,
+"vary": 0.05,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_sand1": {
+"file": "foot_sand1.mp3",
+"gain": 0.45,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_stone2": {
+"file": "foot_stone2.mp3",
+"gain": 0.5,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_gravel2": {
+"file": "foot_gravel2.mp3",
+"gain": 0.6,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_dirt2": {
+"file": "foot_dirt2.mp3",
+"gain": 0.5,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_wood2": {
+"file": "foot_wood2.mp3",
+"gain": 0.5,
+"vary": 0.05,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_grass2": {
+"file": "foot_grass2.mp3",
+"gain": 0.42,
+"vary": 0.07,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_tatami2": {
+"file": "foot_tatami2.mp3",
+"gain": 0.42,
+"vary": 0.05,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_sand2": {
+"file": "foot_sand2.mp3",
+"gain": 0.45,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_stone3": {
+"file": "foot_stone3.mp3",
+"gain": 0.5,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_gravel3": {
+"file": "foot_gravel3.mp3",
+"gain": 0.6,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_dirt3": {
+"file": "foot_dirt3.mp3",
+"gain": 0.5,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_wood3": {
+"file": "foot_wood3.mp3",
+"gain": 0.5,
+"vary": 0.05,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_grass3": {
+"file": "foot_grass3.mp3",
+"gain": 0.42,
+"vary": 0.07,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_tatami3": {
+"file": "foot_tatami3.mp3",
+"gain": 0.42,
+"vary": 0.05,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"foot_sand3": {
+"file": "foot_sand3.mp3",
+"gain": 0.45,
+"vary": 0.06,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"super_low": {
+"file": "super_low.mp3",
+"gain": 0.8,
+"vary": 0,
+"ref": 4,
+"roll": 1.2,
+"note": "eight-cylinder pulse train at 2400 rpm",
+"loop": [
+0.12,
+2.12
+]
+},
+"super_high": {
+"file": "super_high.mp3",
+"gain": 0.75,
+"vary": 0,
+"ref": 5,
+"roll": 1.1,
+"note": "same engine at 6000 rpm",
+"loop": [
+0.12,
+2.12
+]
+},
+"super_load": {
+"file": "super_load.mp3",
+"gain": 0.75,
+"vary": 0,
+"ref": 5,
+"roll": 1.1,
+"note": "same engine at 3900 rpm, throttle open",
+"loop": [
+0.12,
+2.12
+]
+},
+"super_start": {
+"file": "super_start.mp3",
+"gain": 0.8,
+"vary": 0,
+"ref": 5,
+"roll": 1.1,
+"note": "starter, then the revs flare and settle"
+},
+"super_off": {
+"file": "super_off.mp3",
+"gain": 0.6,
+"vary": 0,
+"ref": 4,
+"roll": 1.2,
+"note": ""
+},
+"cog_up": {
+"file": "cog_up.mp3",
+"gain": 0.55,
+"vary": 0.06,
+"ref": 5,
+"roll": 1.1,
+"note": "short cut of the ignition between two gears"
+},
+"cog_down": {
+"file": "cog_down.mp3",
+"gain": 0.5,
+"vary": 0.05,
+"ref": 5,
+"roll": 1.1,
+"note": "throttle blip"
+},
+"rush": {
+"file": "rush.mp3",
+"gain": 0.8,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "air over the body at speed",
+"loop": [
+0.12,
+10.12
+]
+},
+"slide": {
+"file": "slide.mp3",
+"gain": 0.6,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"door_open": {
+"file": "door_open.mp3",
+"gain": 0.5,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"door_close": {
+"file": "door_close.mp3",
+"gain": 0.65,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"garage": {
+"file": "garage.mp3",
+"gain": 0.75,
+"vary": 0,
+"ref": 3,
+"roll": 1.1,
+"note": "motor, rollers and panel rattle"
+},
+"button": {
+"file": "button.mp3",
+"gain": 0.35,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"kettle_lift": {
+"file": "kettle_lift.mp3",
+"gain": 0.3,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"kettle_down": {
+"file": "kettle_down.mp3",
+"gain": 0.4,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"cup_down": {
+"file": "cup_down.mp3",
+"gain": 0.4,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"drip": {
+"file": "drip.mp3",
+"gain": 0.35,
+"vary": 0.18,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"parcel_up": {
+"file": "parcel_up.mp3",
+"gain": 0.5,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"parcel_down": {
+"file": "parcel_down.mp3",
+"gain": 0.6,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"stamp": {
+"file": "stamp.mp3",
+"gain": 0.7,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"coin": {
+"file": "coin.mp3",
+"gain": 0.5,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"valve": {
+"file": "valve.mp3",
+"gain": 0.3,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"wheel": {
+"file": "wheel.mp3",
+"gain": 0.55,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"rope": {
+"file": "rope.mp3",
+"gain": 0.35,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"shrine_bell": {
+"file": "shrine_bell.mp3",
+"gain": 0.95,
+"vary": 0.01,
+"ref": 5,
+"roll": 0.9,
+"note": "large hollow bell, several strikes, long ring"
+},
+"match": {
+"file": "match.mp3",
+"gain": 0.3,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"broom1": {
+"file": "broom1.mp3",
+"gain": 0.5,
+"vary": 0.08,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"broom2": {
+"file": "broom2.mp3",
+"gain": 0.5,
+"vary": 0.08,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"broom3": {
+"file": "broom3.mp3",
+"gain": 0.5,
+"vary": 0.08,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"shutter": {
+"file": "shutter.mp3",
+"gain": 0.5,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"paper": {
+"file": "paper.mp3",
+"gain": 0.35,
+"vary": 0.04,
+"ref": 2.0,
+"roll": 1.1,
+"note": ""
+},
+"chime_done": {
+"file": "chime_done.mp3",
+"gain": 0.32,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "one small bell"
+},
+"chime1": {
+"file": "chime1.mp3",
+"gain": 0.3,
+"vary": 0.01,
+"ref": 2.5,
+"roll": 1.3,
+"note": "glass wind bell"
+},
+"chime2": {
+"file": "chime2.mp3",
+"gain": 0.3,
+"vary": 0.01,
+"ref": 2.5,
+"roll": 1.3,
+"note": "glass wind bell"
+},
+"chime3": {
+"file": "chime3.mp3",
+"gain": 0.3,
+"vary": 0.01,
+"ref": 2.5,
+"roll": 1.3,
+"note": "glass wind bell"
+},
+"chime4": {
+"file": "chime4.mp3",
+"gain": 0.3,
+"vary": 0.01,
+"ref": 2.5,
+"roll": 1.3,
+"note": "glass wind bell"
+},
+"crossing_bell": {
+"file": "crossing_bell.mp3",
+"gain": 0.8,
+"vary": 0,
+"ref": 7,
+"roll": 0.95,
+"note": "level crossing strike"
+},
+"train": {
+"file": "train.mp3",
+"gain": 1.0,
+"vary": 0,
+"ref": 9,
+"roll": 0.95,
+"note": "diesel railcar with rail joints",
+"loop": [
+0.12,
+4.12
+]
+},
+"tap": {
+"file": "tap.mp3",
+"gain": 0.6,
+"vary": 0,
+"ref": 1.5,
+"roll": 1.4,
+"note": "water into a basin",
+"loop": [
+0.12,
+6.12
+]
+},
+"pour": {
+"file": "pour.mp3",
+"gain": 0.5,
+"vary": 0,
+"ref": 2.0,
+"roll": 1.1,
+"note": "thin stream into coffee",
+"loop": [
+0.12,
+5.12
+]
+}
+}

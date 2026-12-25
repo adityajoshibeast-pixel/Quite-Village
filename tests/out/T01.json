@@ -1,0 +1,115 @@
+{
+ "id": "T01",
+ "name": "Boot",
+ "status": "pass",
+ "seconds": 49.9,
+ "checks": [
+  {
+   "name": "ready on software GL",
+   "ok": true,
+   "measured": 30576,
+   "limit": "<60000 ms"
+  },
+  {
+   "name": "first frame rendered before ready",
+   "ok": true,
+   "measured": {
+    "mode": "title",
+    "ready": true,
+    "frames": 6,
+    "title": true
+   }
+  },
+  {
+   "name": "title context",
+   "ok": true,
+   "measured": "title"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "first interactive frame on a normal line",
+   "ok": true,
+   "measured": 15615,
+   "limit": "<20000 ms"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "readyMs": 30576,
+  "stats": {
+   "fps": 62.5,
+   "frameMs": 16,
+   "drawCalls": 140,
+   "triangles": 616954,
+   "geometries": 97,
+   "textures": 38,
+   "programs": 83,
+   "textureMB": 498.81584375,
+   "heapMB": 78.26010513305664,
+   "quality": {
+    "preset": "high",
+    "auto": false,
+    "level": 0,
+    "steps": [],
+    "avgMs": 16.666666666666668,
+    "slow": 0,
+    "fast": 0,
+    "sinceDown": 1000000000,
+    "sinceUp": 1000000000,
+    "log": []
+   },
+   "size": {
+    "w": 960,
+    "h": 540,
+    "bw": 960,
+    "bh": 540,
+    "pr": 1
+   },
+   "softwareGL": true,
+   "gpu": "angle (mesa, vulkan 1.4.354 (llvmpipe (llvm 20.1.2 256 bits) (0x00000000)), llvmpipe)",
+   "listeners": 23,
+   "frames": 6,
+   "sceneObjects": 494
+  },
+  "normalLine": {
+   "profile": "40 Mbit/s down, 10 up, 20 ms added latency, cold cache, Auto preset",
+   "firstInteractiveMs": 15615,
+   "transferredMB": 35.85,
+   "requests": 84
+  }
+ },
+ "files": [
+  "T01-title.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:00:27.555Z"
+}

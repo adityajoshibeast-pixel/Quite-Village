@@ -1,0 +1,1866 @@
+{
+ "generated": "tools/world/build_world.mjs",
+ "units": "metres; right-handed; Y up; heading is three.js yaw (forward = -sin h, -cos h)",
+ "regions": [
+  {
+   "id": "hillside",
+   "label": "Hillside Homes",
+   "jp": "丘の家並み",
+   "tourMetres": 3030,
+   "discoveries": [
+    "stone-marker",
+    "old-well"
+   ],
+   "halfWidth": 2.5,
+   "mid": [
+    4179.7,
+    -2487.13
+   ]
+  },
+  {
+   "id": "riverside",
+   "label": "River Street",
+   "jp": "川端の町",
+   "tourMetres": 1941,
+   "discoveries": [
+    "arched-footbridge",
+    "ferry-landing",
+    "barber-corner"
+   ],
+   "halfWidth": 3,
+   "mid": [
+    552.9,
+    -660.96
+   ]
+  },
+  {
+   "id": "terraces",
+   "label": "Rice Terraces",
+   "jp": "棚田",
+   "tourMetres": 10503,
+   "discoveries": [
+    "waterwheel",
+    "lone-cherry"
+   ],
+   "halfWidth": 2.3,
+   "mid": [
+    -131.66,
+    -2663.76
+   ]
+  },
+  {
+   "id": "cedar",
+   "label": "Cedar Pass",
+   "jp": "杉の峠",
+   "tourMetres": 19590,
+   "discoveries": [
+    "giant-cedar",
+    "charcoal-kiln",
+    "waterfall"
+   ],
+   "halfWidth": 2.25,
+   "mid": [
+    -3761.82,
+    -2727.03
+   ]
+  },
+  {
+   "id": "reservoir",
+   "label": "Reservoir",
+   "jp": "湖とダム",
+   "tourMetres": 6330,
+   "discoveries": [
+    "dam-gatehouse",
+    "lake-torii"
+   ],
+   "halfWidth": 2.6,
+   "mid": [
+    1526.13,
+    -3560.78
+   ]
+  },
+  {
+   "id": "coast",
+   "label": "Fishing Coast",
+   "jp": "漁師の浜",
+   "tourMetres": 13152,
+   "discoveries": [
+    "lighthouse",
+    "net-sheds",
+    "wedded-rocks"
+   ],
+   "halfWidth": 3,
+   "mid": [
+    4377.21,
+    -1343.89
+   ]
+  },
+  {
+   "id": "tea",
+   "label": "Tea Uplands",
+   "jp": "茶の丘",
+   "tourMetres": 21081,
+   "discoveries": [
+    "tea-factory",
+    "azumaya"
+   ],
+   "halfWidth": 2.35,
+   "mid": [
+    853.34,
+    4556.71
+   ]
+  },
+  {
+   "id": "ridge",
+   "label": "Shrine Ridge",
+   "jp": "社の尾根",
+   "tourMetres": 12315,
+   "discoveries": [
+    "torii-tunnel",
+    "windbells"
+   ],
+   "halfWidth": 2.2,
+   "mid": [
+    2167.38,
+    -1056.45
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "home",
+   "label": "Home",
+   "jp": "我が家",
+   "region": "hillside",
+   "access": "drive",
+   "x": 7.3,
+   "z": 2.8,
+   "y": 62,
+   "heading": 1.57
+  },
+  {
+   "id": "cafe",
+   "label": "Kissaten Hidamari",
+   "jp": "喫茶 ひだまり",
+   "region": "riverside",
+   "access": "drive",
+   "x": 585.5,
+   "z": 66.4,
+   "y": 23.64,
+   "heading": 3.14
+  },
+  {
+   "id": "station",
+   "label": "Kasuga Station",
+   "jp": "春日駅",
+   "region": "riverside",
+   "access": "drive",
+   "x": 515.7,
+   "z": 87,
+   "y": 23.69,
+   "heading": 1.57
+  },
+  {
+   "id": "shop",
+   "label": "Farm Shop",
+   "jp": "無人直売所",
+   "region": "terraces",
+   "access": "drive",
+   "x": 1257.82,
+   "z": -1820.22,
+   "y": 72.5,
+   "heading": 4.34
+  },
+  {
+   "id": "postOffice",
+   "label": "Seaside Post Office",
+   "jp": "浜の郵便局",
+   "region": "coast",
+   "access": "drive",
+   "x": 4366.18,
+   "z": 602.31,
+   "y": 4.51,
+   "heading": 1.68
+  },
+  {
+   "id": "shrineHall",
+   "label": "Kasuga Shrine Hall",
+   "jp": "春日の社",
+   "region": "ridge",
+   "access": "stairs",
+   "x": 2099.27,
+   "z": -502.93,
+   "y": 249.06,
+   "heading": 2.51
+  },
+  {
+   "id": "teaHouse",
+   "label": "Tea House Above the Fields",
+   "jp": "茶畑の茶室",
+   "region": "tea",
+   "access": "footpath",
+   "x": 874.2,
+   "z": 4072.55,
+   "y": 189.66,
+   "heading": 3.88
+  },
+  {
+   "id": "bathhouse",
+   "label": "Tsuru-no-yu Bathhouse",
+   "jp": "湯屋 せせらぎ",
+   "region": "riverside",
+   "access": "drive",
+   "x": 582.2,
+   "z": -112,
+   "y": 24.19,
+   "heading": 1.57
+  },
+  {
+   "id": "workshop",
+   "label": "Riverside Pottery",
+   "jp": "川辺の窯",
+   "region": "riverside",
+   "access": "footbridge",
+   "x": 738.6,
+   "z": -150,
+   "y": 24.4,
+   "heading": 4.71
+  },
+  {
+   "id": "lookout",
+   "label": "Sunset Lookout Lodge",
+   "jp": "夕映え展望荘",
+   "region": "ridge",
+   "access": "footpath",
+   "x": 2085.3,
+   "z": 243.63,
+   "y": 254.45,
+   "heading": 1.57
+  },
+  {
+   "id": "spawn",
+   "label": "Home genkan",
+   "jp": "玄関",
+   "region": "hillside",
+   "access": "foot",
+   "x": 5.1,
+   "z": 2.32,
+   "y": 62.12,
+   "heading": 2.37
+  },
+  {
+   "id": "plaza",
+   "label": "Blossom Viewpoint Plaza",
+   "jp": "花見広場",
+   "region": "hillside",
+   "access": "foot",
+   "x": 57,
+   "z": -66,
+   "y": 58.92,
+   "heading": 0
+  },
+  {
+   "id": "garden",
+   "label": "Eight-Pile Garden",
+   "jp": "落ち葉の庭",
+   "region": "hillside",
+   "access": "foot",
+   "x": 57,
+   "z": -22,
+   "y": 57.41,
+   "heading": 0
+  },
+  {
+   "id": "stairs",
+   "label": "Stone Stair Street",
+   "jp": "石段通り",
+   "region": "hillside",
+   "access": "foot",
+   "x": 19,
+   "z": 26,
+   "y": 61.81,
+   "heading": 4.71
+  },
+  {
+   "id": "mainStreet",
+   "label": "River Street",
+   "jp": "川端商店街",
+   "region": "riverside",
+   "access": "drive",
+   "x": 601,
+   "z": 96,
+   "y": 23.65,
+   "heading": 0
+  },
+  {
+   "id": "crossing",
+   "label": "Railway Crossing",
+   "jp": "踏切",
+   "region": "riverside",
+   "access": "drive",
+   "x": 482,
+   "z": 151,
+   "y": 23.76,
+   "heading": 4.71
+  },
+  {
+   "id": "river",
+   "label": "Riverside Boardwalk",
+   "jp": "川の遊歩道",
+   "region": "riverside",
+   "access": "foot",
+   "x": 690,
+   "z": 60,
+   "y": 23.86,
+   "heading": 0.5
+  },
+  {
+   "id": "footbridge",
+   "label": "Arched Footbridge",
+   "jp": "太鼓橋",
+   "region": "riverside",
+   "access": "foot",
+   "x": 690,
+   "z": -146,
+   "y": 24.39,
+   "heading": 5.38
+  },
+  {
+   "id": "torii",
+   "label": "Shrine Torii",
+   "jp": "鳥居",
+   "region": "ridge",
+   "access": "drive",
+   "x": 2129.03,
+   "z": -543.61,
+   "y": 234.8,
+   "heading": 2.51
+  },
+  {
+   "id": "overlook",
+   "label": "Final Overlook",
+   "jp": "夕映え展望",
+   "region": "ridge",
+   "access": "foot",
+   "x": 2075.7,
+   "z": 245.13,
+   "y": 257.58,
+   "heading": 1.57
+  },
+  {
+   "id": "dam",
+   "label": "Dam Crest",
+   "jp": "ダム堤",
+   "region": "reservoir",
+   "access": "drive",
+   "x": 968.82,
+   "z": -3619.37,
+   "y": 240.5,
+   "heading": 4.17
+  },
+  {
+   "id": "straight",
+   "label": "Kasuga Straight",
+   "jp": "春日直線",
+   "region": "hillside",
+   "access": "drive",
+   "x": 258.22,
+   "z": -154.6,
+   "y": 50.67,
+   "heading": 0.38
+  }
+ ],
+ "entrances": [
+  {
+   "id": "home",
+   "label": "Home",
+   "jp": "我が家",
+   "region": "hillside",
+   "access": "drive",
+   "site": {
+    "x": 1,
+    "z": 0,
+    "y": 62,
+    "yaw": 1.5708
+   },
+   "door": {
+    "x": 5.5,
+    "z": 2.8,
+    "y": 62.12,
+    "nx": 1,
+    "nz": 0,
+    "width": 1.3
+   },
+   "arrive": {
+    "x": 7.3,
+    "z": 2.8,
+    "y": 62,
+    "heading": 1.57
+   },
+   "inside": {
+    "x": 1.75,
+    "z": 2.55,
+    "y": 62.34,
+    "heading": 4.29
+   },
+   "inspect": {
+    "x": 2.4,
+    "z": -2.4,
+    "y": 62.34,
+    "heading": 3.97
+   },
+   "use": {
+    "x": 4.6,
+    "z": 5,
+    "y": 62.04,
+    "heading": 6.15
+   },
+   "object": {
+    "id": "home.garageSwitch",
+    "x": 4.74,
+    "y": 63.3,
+    "z": 4.16
+   },
+   "parking": "home"
+  },
+  {
+   "id": "cafe",
+   "label": "Kissaten Hidamari",
+   "jp": "喫茶 ひだまり",
+   "region": "riverside",
+   "access": "drive",
+   "site": {
+    "x": 585.5,
+    "z": 72.4,
+    "y": 23.73,
+    "yaw": 3.14159
+   },
+   "door": {
+    "x": 585.5,
+    "z": 68.4,
+    "y": 23.85,
+    "nx": 0,
+    "nz": -1,
+    "width": 1
+   },
+   "arrive": {
+    "x": 585.5,
+    "z": 66.4,
+    "y": 23.64,
+    "heading": 3.14
+   },
+   "inside": {
+    "x": 585.5,
+    "z": 69.8,
+    "y": 23.85,
+    "heading": 3.14
+   },
+   "inspect": {
+    "x": 587.7,
+    "z": 74,
+    "y": 23.85,
+    "heading": 0.74
+   },
+   "use": {
+    "x": 583.2,
+    "z": 71.95,
+    "y": 23.85,
+    "heading": 3.14
+   },
+   "object": {
+    "id": "cafe.kettle",
+    "x": 583.15,
+    "y": 24.85,
+    "z": 73.12
+   },
+   "parking": "cafe"
+  },
+  {
+   "id": "station",
+   "label": "Kasuga Station",
+   "jp": "春日駅",
+   "region": "riverside",
+   "access": "drive",
+   "site": {
+    "x": 509.5,
+    "z": 85,
+    "y": 23.67,
+    "yaw": 1.5708
+   },
+   "door": {
+    "x": 512,
+    "z": 87,
+    "y": 24.22,
+    "nx": 1,
+    "nz": 0,
+    "width": 1.5
+   },
+   "arrive": {
+    "x": 515.7,
+    "z": 87,
+    "y": 23.69,
+    "heading": 1.57
+   },
+   "inside": {
+    "x": 510.6,
+    "z": 87,
+    "y": 24.22,
+    "heading": 1.57
+   },
+   "inspect": {
+    "x": 508.9,
+    "z": 89.4,
+    "y": 24.22,
+    "heading": 0.07
+   },
+   "use": {
+    "x": 508.9,
+    "z": 84.25,
+    "y": 24.22,
+    "heading": 0
+   },
+   "object": {
+    "id": "station.stamp",
+    "x": 508.8,
+    "y": 25.03,
+    "z": 83.25
+   },
+   "parking": "station"
+  },
+  {
+   "id": "shop",
+   "label": "Farm Shop",
+   "jp": "無人直売所",
+   "region": "terraces",
+   "access": "drive",
+   "site": {
+    "x": 1262.66,
+    "z": -1818.31,
+    "y": 72.49,
+    "yaw": -1.94744
+   },
+   "door": {
+    "x": 1259.87,
+    "z": -1819.41,
+    "y": 72.59,
+    "nx": -0.93,
+    "nz": -0.37,
+    "width": 2.2
+   },
+   "arrive": {
+    "x": 1257.82,
+    "z": -1820.22,
+    "y": 72.5,
+    "heading": 4.34
+   },
+   "inside": {
+    "x": 1261.08,
+    "z": -1818.93,
+    "y": 72.59,
+    "heading": 4.34
+   },
+   "inspect": {
+    "x": 1264.58,
+    "z": -1819.91,
+    "y": 72.59,
+    "heading": 4.74
+   },
+   "use": {
+    "x": 1262.52,
+    "z": -1815.78,
+    "y": 72.59,
+    "heading": 4.14
+   },
+   "object": {
+    "id": "shop.box",
+    "x": 1263.45,
+    "y": 73.57,
+    "z": -1815.14
+   },
+   "parking": "shop"
+  },
+  {
+   "id": "postOffice",
+   "label": "Seaside Post Office",
+   "jp": "浜の郵便局",
+   "region": "coast",
+   "access": "drive",
+   "site": {
+    "x": 4360.81,
+    "z": 602.88,
+    "y": 4.5,
+    "yaw": 1.67813
+   },
+   "door": {
+    "x": 4364.29,
+    "z": 602.51,
+    "y": 4.62,
+    "nx": 0.99,
+    "nz": -0.11,
+    "width": 1.5
+   },
+   "arrive": {
+    "x": 4366.18,
+    "z": 602.31,
+    "y": 4.51,
+    "heading": 1.68
+   },
+   "inside": {
+    "x": 4363,
+    "z": 602.65,
+    "y": 4.62,
+    "heading": 1.68
+   },
+   "inspect": {
+    "x": 4361.15,
+    "z": 600.43,
+    "y": 4.62,
+    "heading": 1.08
+   },
+   "use": {
+    "x": 4361.6,
+    "z": 605.52,
+    "y": 4.62,
+    "heading": 3.25
+   },
+   "object": {
+    "id": "post.parcel",
+    "x": 4361.73,
+    "y": 5.62,
+    "z": 606.76
+   },
+   "parking": "postOffice"
+  },
+  {
+   "id": "shrineHall",
+   "label": "Kasuga Shrine Hall",
+   "jp": "春日の社",
+   "region": "ridge",
+   "access": "stairs",
+   "site": {
+    "x": 2094.54,
+    "z": -496.48,
+    "y": 249.06,
+    "yaw": 2.50994
+   },
+   "door": {
+    "x": 2095.72,
+    "z": -498.09,
+    "y": 250.01,
+    "nx": 0.59,
+    "nz": -0.81,
+    "width": 2.2
+   },
+   "arrive": {
+    "x": 2099.27,
+    "z": -502.93,
+    "y": 249.06,
+    "heading": 2.51
+   },
+   "inside": {
+    "x": 2095.07,
+    "z": -497.2,
+    "y": 250.01,
+    "heading": 2.51
+   },
+   "inspect": {
+    "x": 2092.85,
+    "z": -497.22,
+    "y": 250.01,
+    "heading": 2.81
+   },
+   "use": {
+    "x": 2094.75,
+    "z": -496.76,
+    "y": 250.01,
+    "heading": 2.51
+   },
+   "object": {
+    "id": "shrine.rope",
+    "x": 2094.1,
+    "y": 251.11,
+    "z": -495.87
+   },
+   "parking": "shrineHall"
+  },
+  {
+   "id": "teaHouse",
+   "label": "Tea House Above the Fields",
+   "jp": "茶畑の茶室",
+   "region": "tea",
+   "access": "footpath",
+   "site": {
+    "x": 877.52,
+    "z": 4077.1,
+    "y": 189.64,
+    "yaw": 2.30875
+   },
+   "door": {
+    "x": 875.55,
+    "z": 4074.03,
+    "y": 190.06,
+    "nx": -0.67,
+    "nz": -0.74,
+    "width": 1
+   },
+   "arrive": {
+    "x": 874.2,
+    "z": 4072.55,
+    "y": 189.66,
+    "heading": 3.88
+   },
+   "inside": {
+    "x": 876.15,
+    "z": 4074.7,
+    "y": 190.06,
+    "heading": 3.88
+   },
+   "inspect": {
+    "x": 878.9,
+    "z": 4078.02,
+    "y": 190.06,
+    "heading": 4.91
+   },
+   "use": {
+    "x": 877.38,
+    "z": 4077.1,
+    "y": 190.06,
+    "heading": 5.45
+   },
+   "object": {
+    "id": "tea.bowl",
+    "x": 878.12,
+    "y": 190.2,
+    "z": 4076.42
+   },
+   "parking": "teaHouse"
+  },
+  {
+   "id": "bathhouse",
+   "label": "Tsuru-no-yu Bathhouse",
+   "jp": "湯屋 せせらぎ",
+   "region": "riverside",
+   "access": "drive",
+   "site": {
+    "x": 575,
+    "z": -112,
+    "y": 24.24,
+    "yaw": 1.5708
+   },
+   "door": {
+    "x": 580,
+    "z": -112,
+    "y": 24.38,
+    "nx": 1,
+    "nz": 0,
+    "width": 1.6
+   },
+   "arrive": {
+    "x": 582.2,
+    "z": -112,
+    "y": 24.19,
+    "heading": 1.57
+   },
+   "inside": {
+    "x": 578.7,
+    "z": -112,
+    "y": 24.38,
+    "heading": 1.57
+   },
+   "inspect": {
+    "x": 575.6,
+    "z": -109.2,
+    "y": 24.58,
+    "heading": 2.27
+   },
+   "use": {
+    "x": 571.6,
+    "z": -107.3,
+    "y": 24.58,
+    "heading": 3.14
+   },
+   "object": {
+    "id": "bath.tap",
+    "x": 571.6,
+    "y": 25.1,
+    "z": -106.28
+   },
+   "parking": "bathhouse"
+  },
+  {
+   "id": "workshop",
+   "label": "Riverside Pottery",
+   "jp": "川辺の窯",
+   "region": "riverside",
+   "access": "footbridge",
+   "site": {
+    "x": 744,
+    "z": -150,
+    "y": 24.35,
+    "yaw": -1.5708
+   },
+   "door": {
+    "x": 740.5,
+    "z": -150,
+    "y": 24.45,
+    "nx": -1,
+    "nz": 0,
+    "width": 1.3
+   },
+   "arrive": {
+    "x": 738.6,
+    "z": -150,
+    "y": 24.4,
+    "heading": 4.71
+   },
+   "inside": {
+    "x": 741.7,
+    "z": -150,
+    "y": 24.45,
+    "heading": 4.71
+   },
+   "inspect": {
+    "x": 743.8,
+    "z": -152.4,
+    "y": 24.45,
+    "heading": 5.61
+   },
+   "use": {
+    "x": 743.9,
+    "z": -147.5,
+    "y": 24.45,
+    "heading": 1.57
+   },
+   "object": {
+    "id": "pottery.wheel",
+    "x": 742.9,
+    "y": 25.07,
+    "z": -147.5
+   },
+   "parking": "workshop"
+  },
+  {
+   "id": "lookout",
+   "label": "Sunset Lookout Lodge",
+   "jp": "夕映え展望荘",
+   "region": "ridge",
+   "access": "footpath",
+   "site": {
+    "x": 2079.9,
+    "z": 245.13,
+    "y": 254.43,
+    "yaw": -1.5708
+   },
+   "door": {
+    "x": 2083.4,
+    "z": 243.63,
+    "y": 254.58,
+    "nx": 1,
+    "nz": 0,
+    "width": 1
+   },
+   "arrive": {
+    "x": 2085.3,
+    "z": 243.63,
+    "y": 254.45,
+    "heading": 1.57
+   },
+   "inside": {
+    "x": 2082.2,
+    "z": 243.63,
+    "y": 254.58,
+    "heading": 1.57
+   },
+   "inspect": {
+    "x": 2078.3,
+    "z": 244.73,
+    "y": 257.58,
+    "heading": 1.57
+   },
+   "use": {
+    "x": 2077.6,
+    "z": 245.13,
+    "y": 257.58,
+    "heading": 1.57
+   },
+   "object": {
+    "id": "lookout.shutters",
+    "x": 2076.48,
+    "y": 259.03,
+    "z": 245.13
+   },
+   "parking": "lookout"
+  }
+ ],
+ "parking": [
+  {
+   "id": "home",
+   "site": "home",
+   "region": "hillside",
+   "x": 1.9,
+   "z": 6.15,
+   "y": 62,
+   "heading": 1.57,
+   "access": "drive"
+  },
+  {
+   "id": "cafe",
+   "site": "cafe",
+   "region": "riverside",
+   "x": 559,
+   "z": 48,
+   "y": 23.77,
+   "heading": 0,
+   "access": "drive"
+  },
+  {
+   "id": "station",
+   "site": "station",
+   "region": "riverside",
+   "x": 547,
+   "z": 48,
+   "y": 23.77,
+   "heading": 0,
+   "access": "drive"
+  },
+  {
+   "id": "bathhouse",
+   "site": "bathhouse",
+   "region": "riverside",
+   "x": 587.6,
+   "z": -118.6,
+   "y": 24.24,
+   "heading": 1.57,
+   "access": "drive"
+  },
+  {
+   "id": "workshop",
+   "site": "workshop",
+   "region": "riverside",
+   "x": 613,
+   "z": -140.6,
+   "y": 24.3,
+   "heading": 4.71,
+   "access": "drive"
+  },
+  {
+   "id": "shop",
+   "site": "shop",
+   "region": "terraces",
+   "x": 1252.68,
+   "z": -1815.37,
+   "y": 72.49,
+   "heading": 2.76,
+   "access": "drive"
+  },
+  {
+   "id": "postOffice",
+   "site": "postOffice",
+   "region": "coast",
+   "x": 4367.64,
+   "z": 595.31,
+   "y": 4.5,
+   "heading": 0.11,
+   "access": "drive"
+  },
+  {
+   "id": "shrineHall",
+   "site": "shrineHall",
+   "region": "ridge",
+   "x": 2128.69,
+   "z": -546.52,
+   "y": 234.68,
+   "heading": 0.59,
+   "access": "drive"
+  },
+  {
+   "id": "teaHouse",
+   "site": "teaHouse",
+   "region": "tea",
+   "x": 943.23,
+   "z": 4014.69,
+   "y": 175.51,
+   "heading": 0.39,
+   "access": "drive"
+  },
+  {
+   "id": "lookout",
+   "site": "lookout",
+   "region": "ridge",
+   "x": 2135.16,
+   "z": 232.51,
+   "y": 245.08,
+   "heading": 0.61,
+   "access": "drive"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "cafePourOver",
+   "label": "Pour-over coffee",
+   "jp": "一杯の珈琲",
+   "targets": [
+    {
+     "id": "cafe.kettle",
+     "x": 583.15,
+     "y": 24.85,
+     "z": 73.12
+    },
+    {
+     "id": "cafe.windowSeat",
+     "x": 589.05,
+     "y": 24.59,
+     "z": 70.7
+    }
+   ]
+  },
+  {
+   "id": "lightLanterns",
+   "label": "Light four lanterns",
+   "jp": "石灯籠を灯す",
+   "targets": [
+    {
+     "id": "shrine.lantern0",
+     "x": 2102.55,
+     "y": 250.41,
+     "z": -503.01
+    },
+    {
+     "id": "shrine.lantern1",
+     "x": 2098.35,
+     "y": 250.41,
+     "z": -506.08
+    },
+    {
+     "id": "shrine.lantern2",
+     "x": 2105.79,
+     "y": 250.41,
+     "z": -507.45
+    },
+    {
+     "id": "shrine.lantern3",
+     "x": 2101.6,
+     "y": 250.41,
+     "z": -510.52
+    }
+   ]
+  },
+  {
+   "id": "ringBell",
+   "label": "Ring the shrine bell",
+   "jp": "鈴を鳴らす",
+   "targets": [
+    {
+     "id": "shrine.rope",
+     "x": 2094.1,
+     "y": 251.11,
+     "z": -495.87
+    }
+   ]
+  },
+  {
+   "id": "sweepLeaves",
+   "label": "Sweep eight leaf piles",
+   "jp": "落ち葉を掃く",
+   "targets": [
+    {
+     "id": "garden.pile0",
+     "x": 46.5,
+     "y": 57.4,
+     "z": -35.5
+    },
+    {
+     "id": "garden.pile1",
+     "x": 51.2,
+     "y": 57.4,
+     "z": -36.6
+    },
+    {
+     "id": "garden.pile2",
+     "x": 58.5,
+     "y": 57.4,
+     "z": -35.2
+    },
+    {
+     "id": "garden.pile3",
+     "x": 64.8,
+     "y": 57.4,
+     "z": -36.2
+    },
+    {
+     "id": "garden.pile4",
+     "x": 45.8,
+     "y": 57.4,
+     "z": -27.6
+    },
+    {
+     "id": "garden.pile5",
+     "x": 50.8,
+     "y": 57.4,
+     "z": -24.2
+    },
+    {
+     "id": "garden.pile6",
+     "x": 60.6,
+     "y": 57.4,
+     "z": -25.2
+    },
+    {
+     "id": "garden.pile7",
+     "x": 65.6,
+     "y": 57.4,
+     "z": -28.4
+    }
+   ]
+  },
+  {
+   "id": "deliverParcel",
+   "label": "Deliver a parcel",
+   "jp": "小包を届ける",
+   "targets": [
+    {
+     "id": "post.parcel",
+     "x": 4361.73,
+     "y": 5.62,
+     "z": 606.76
+    },
+    {
+     "id": "post.stamp",
+     "x": 4361.77,
+     "y": 5.42,
+     "z": 599.66
+    },
+    {
+     "id": "cafe.shelf",
+     "x": 581.6,
+     "y": 24.78,
+     "z": 70.1
+    }
+   ]
+  }
+ ],
+ "discoveries": [
+  {
+   "id": "stone-marker",
+   "label": "Stone Marker",
+   "jp": "道標",
+   "region": "hillside",
+   "x": 57,
+   "z": -83,
+   "y": 58.92,
+   "yaw": 0,
+   "road": {
+    "x": 27.09,
+    "z": -102.46
+   }
+  },
+  {
+   "id": "old-well",
+   "label": "Old Hand Pump",
+   "jp": "手押し井戸",
+   "region": "hillside",
+   "x": 64.5,
+   "z": 21,
+   "y": 55.6,
+   "yaw": 0,
+   "road": {
+    "x": 99.96,
+    "z": 20.56
+   }
+  },
+  {
+   "id": "arched-footbridge",
+   "label": "Arched Footbridge",
+   "jp": "太鼓橋",
+   "region": "riverside",
+   "x": 707,
+   "z": -150,
+   "y": 24.4,
+   "yaw": 1.57,
+   "road": {
+    "x": 600.54,
+    "z": -153.14
+   }
+  },
+  {
+   "id": "ferry-landing",
+   "label": "Ferry Landing",
+   "jp": "渡し場跡",
+   "region": "riverside",
+   "x": 694.5,
+   "z": 100,
+   "y": 20.8,
+   "yaw": 0,
+   "road": {
+    "x": 601.06,
+    "z": 101.84
+   }
+  },
+  {
+   "id": "barber-corner",
+   "label": "Barber Corner",
+   "jp": "床屋の角",
+   "region": "riverside",
+   "x": 595,
+   "z": 3,
+   "y": 23.9,
+   "yaw": 1.57,
+   "road": {
+    "x": 600.54,
+    "z": 2.85
+   }
+  },
+  {
+   "id": "waterwheel",
+   "label": "Waterwheel Mill",
+   "jp": "水車小屋",
+   "region": "terraces",
+   "x": 1494.11,
+   "z": -1543.78,
+   "y": 98.9,
+   "yaw": 1.11,
+   "road": {
+    "x": 1503.98,
+    "z": -1538.92
+   }
+  },
+  {
+   "id": "lone-cherry",
+   "label": "Lone Cherry",
+   "jp": "一本桜",
+   "region": "terraces",
+   "x": 40.88,
+   "z": -1613.82,
+   "y": 62.67,
+   "yaw": 2.64,
+   "road": {
+    "x": 53.32,
+    "z": -1636.65
+   }
+  },
+  {
+   "id": "giant-cedar",
+   "label": "Sacred Cedar",
+   "jp": "御神木",
+   "region": "cedar",
+   "x": -3008.24,
+   "z": -2350.03,
+   "y": 457.67,
+   "yaw": 1.62,
+   "road": {
+    "x": -2995.77,
+    "z": -2325.38
+   }
+  },
+  {
+   "id": "charcoal-kiln",
+   "label": "Charcoal Kiln",
+   "jp": "炭焼き小屋",
+   "region": "cedar",
+   "x": -1947.75,
+   "z": -1095.6,
+   "y": 302.24,
+   "yaw": 2.62,
+   "road": {
+    "x": -1940.78,
+    "z": -1107.74
+   }
+  },
+  {
+   "id": "waterfall",
+   "label": "White Thread Falls",
+   "jp": "白糸の滝",
+   "region": "cedar",
+   "x": -1498.83,
+   "z": -3361.37,
+   "y": 371.91,
+   "yaw": 1.92,
+   "road": {
+    "x": -1470.66,
+    "z": -3371.68
+   }
+  },
+  {
+   "id": "dam-gatehouse",
+   "label": "Dam Gatehouse",
+   "jp": "取水塔",
+   "region": "reservoir",
+   "x": 971.48,
+   "z": -3624.53,
+   "y": 240.5,
+   "yaw": -0.49,
+   "road": {
+    "x": 967.84,
+    "z": -3618.1
+   }
+  },
+  {
+   "id": "lake-torii",
+   "label": "Lake Torii",
+   "jp": "湖の鳥居",
+   "region": "reservoir",
+   "x": 1073.85,
+   "z": -3584.28,
+   "y": 236,
+   "yaw": -0.79,
+   "road": {
+    "x": 1060.6,
+    "z": -3562.78
+   }
+  },
+  {
+   "id": "lighthouse",
+   "label": "Breakwater Light",
+   "jp": "防波堤灯台",
+   "region": "coast",
+   "x": 4549,
+   "z": 742.5,
+   "y": 2.6,
+   "yaw": -1.57,
+   "road": {
+    "x": 4383.52,
+    "z": 751.11
+   }
+  },
+  {
+   "id": "net-sheds",
+   "label": "Net Sheds",
+   "jp": "網干し場",
+   "region": "coast",
+   "x": 4424,
+   "z": 600,
+   "y": 3.62,
+   "yaw": -1.57,
+   "road": {
+    "x": 4374.66,
+    "z": 604.41
+   }
+  },
+  {
+   "id": "wedded-rocks",
+   "label": "Wedded Rocks",
+   "jp": "夫婦岩",
+   "region": "coast",
+   "x": 4945.6,
+   "z": -154,
+   "y": 0,
+   "yaw": -1.57,
+   "road": {
+    "x": 4743.39,
+    "z": -133.93
+   }
+  },
+  {
+   "id": "tea-factory",
+   "label": "Tea Factory",
+   "jp": "製茶工場",
+   "region": "tea",
+   "x": 2673.68,
+   "z": 3278.61,
+   "y": 99.15,
+   "yaw": 1.58,
+   "road": {
+    "x": 2688.68,
+    "z": 3278.44
+   }
+  },
+  {
+   "id": "azumaya",
+   "label": "Hill Pavilion",
+   "jp": "東屋",
+   "region": "tea",
+   "x": -577.22,
+   "z": 4221.26,
+   "y": 212.57,
+   "yaw": 2.65,
+   "road": {
+    "x": -551.31,
+    "z": 4225.91
+   }
+  },
+  {
+   "id": "torii-tunnel",
+   "label": "Vermilion Gates",
+   "jp": "千本鳥居",
+   "region": "ridge",
+   "x": 1792.82,
+   "z": 1304.07,
+   "y": 135.99,
+   "yaw": -1.82,
+   "road": {
+    "x": 1748.21,
+    "z": 1292.85
+   }
+  },
+  {
+   "id": "windbells",
+   "label": "Wind-Bell Gallery",
+   "jp": "風鈴回廊",
+   "region": "ridge",
+   "x": 1676.71,
+   "z": -1255.96,
+   "y": 146.1,
+   "yaw": -2.3,
+   "road": {
+    "x": 1667.75,
+    "z": -1263.95
+   }
+  }
+ ],
+ "boards": [
+  {
+   "id": "board.plaza",
+   "x": 47,
+   "z": -66.5,
+   "y": 58.94,
+   "yaw": 0.4
+  },
+  {
+   "id": "board.crossing",
+   "x": 522,
+   "z": 142.2,
+   "y": 23.49,
+   "yaw": 0
+  }
+ ],
+ "screenshots": [
+  {
+   "id": "home-out",
+   "region": "hillside",
+   "kind": "exterior",
+   "x": 14.5,
+   "y": 63.9,
+   "z": 9.5,
+   "tx": 2,
+   "ty": 63.9,
+   "tz": 1.5
+  },
+  {
+   "id": "home-in",
+   "region": "hillside",
+   "kind": "interior",
+   "x": 1.35,
+   "y": 63.95,
+   "z": 2.3,
+   "tx": 5.2,
+   "ty": 63.35,
+   "tz": 3.6
+  },
+  {
+   "id": "cafe-out",
+   "region": "riverside",
+   "kind": "exterior",
+   "x": 593,
+   "y": 25.53,
+   "z": 62.4,
+   "tx": 585.1,
+   "ty": 25.63,
+   "tz": 69.4
+  },
+  {
+   "id": "cafe-in",
+   "region": "riverside",
+   "kind": "interior",
+   "x": 586.1,
+   "y": 25.48,
+   "z": 69.1,
+   "tx": 584.1,
+   "ty": 24.88,
+   "tz": 75
+  },
+  {
+   "id": "station-out",
+   "region": "riverside",
+   "kind": "exterior",
+   "x": 522,
+   "y": 25.67,
+   "z": 76,
+   "tx": 509.5,
+   "ty": 25.87,
+   "tz": 86
+  },
+  {
+   "id": "station-in",
+   "region": "riverside",
+   "kind": "interior",
+   "x": 511.2,
+   "y": 25.82,
+   "z": 90.3,
+   "tx": 507.9,
+   "ty": 25.07,
+   "tz": 83.8
+  },
+  {
+   "id": "shop-out",
+   "region": "terraces",
+   "kind": "exterior",
+   "x": 1252.46,
+   "y": 74.29,
+   "z": -1814.81,
+   "tx": 1262.77,
+   "ty": 73.99,
+   "tz": -1818.59
+  },
+  {
+   "id": "shop-in",
+   "region": "terraces",
+   "kind": "interior",
+   "x": 1260.17,
+   "y": 74.19,
+   "z": -1819.08,
+   "tx": 1264.96,
+   "ty": 73.49,
+   "tz": -1817.07
+  },
+  {
+   "id": "postOffice-out",
+   "region": "coast",
+   "kind": "exterior",
+   "x": 4370.4,
+   "y": 6.5,
+   "z": 593.81,
+   "tx": 4360.87,
+   "ty": 6.4,
+   "tz": 603.38
+  },
+  {
+   "id": "postOffice-in",
+   "region": "coast",
+   "kind": "interior",
+   "x": 4363.6,
+   "y": 6.2,
+   "z": 600.77,
+   "tx": 4359.59,
+   "ty": 5.6,
+   "tz": 604.63
+  },
+  {
+   "id": "shrineHall-out",
+   "region": "ridge",
+   "kind": "exterior",
+   "x": 2103.02,
+   "y": 250.96,
+   "z": -515.68,
+   "tx": 2094.54,
+   "ty": 251.46,
+   "tz": -496.48
+  },
+  {
+   "id": "shrineHall-in",
+   "region": "ridge",
+   "kind": "interior",
+   "x": 2094.12,
+   "y": 251.61,
+   "z": -498.77,
+   "tx": 2092.86,
+   "ty": 251.06,
+   "tz": -493.5
+  },
+  {
+   "id": "teaHouse-out",
+   "region": "tea",
+   "kind": "exterior",
+   "x": 878.13,
+   "y": 191.84,
+   "z": 4064.39,
+   "tx": 877.52,
+   "ty": 191.34,
+   "tz": 4077.1
+  },
+  {
+   "id": "teaHouse-in",
+   "region": "tea",
+   "kind": "interior",
+   "x": 874.89,
+   "y": 191.39,
+   "z": 4077.33,
+   "tx": 880.58,
+   "ty": 190.64,
+   "tz": 4075.41
+  },
+  {
+   "id": "bathhouse-out",
+   "region": "riverside",
+   "kind": "exterior",
+   "x": 589,
+   "y": 26.34,
+   "z": -118.5,
+   "tx": 577,
+   "ty": 27.24,
+   "tz": -111.6
+  },
+  {
+   "id": "bathhouse-in",
+   "region": "riverside",
+   "kind": "interior",
+   "x": 573.3,
+   "y": 26.19,
+   "z": -115.6,
+   "tx": 568.4,
+   "ty": 25.44,
+   "tz": -110
+  },
+  {
+   "id": "workshop-out",
+   "region": "riverside",
+   "kind": "exterior",
+   "x": 734.5,
+   "y": 26.25,
+   "z": -142.5,
+   "tx": 744,
+   "ty": 26.15,
+   "tz": -150.5
+  },
+  {
+   "id": "workshop-in",
+   "region": "riverside",
+   "kind": "interior",
+   "x": 746.8,
+   "y": 26.1,
+   "z": -149.1,
+   "tx": 741.2,
+   "ty": 25.25,
+   "tz": -148.8
+  },
+  {
+   "id": "lookout-out",
+   "region": "ridge",
+   "kind": "exterior",
+   "x": 2091.4,
+   "y": 256.33,
+   "z": 250.33,
+   "tx": 2079.9,
+   "ty": 257.63,
+   "tz": 244.53
+  },
+  {
+   "id": "lookout-in",
+   "region": "ridge",
+   "kind": "interior",
+   "x": 2082.5,
+   "y": 259.23,
+   "z": 246.33,
+   "tx": 2075.9,
+   "ty": 258.73,
+   "tz": 244.53
+  },
+  {
+   "id": "plaza",
+   "region": "hillside",
+   "kind": "landmark",
+   "x": 47,
+   "y": 61.2,
+   "z": -60.5,
+   "tx": 60,
+   "ty": 61,
+   "tz": -80
+  },
+  {
+   "id": "garden",
+   "region": "hillside",
+   "kind": "landmark",
+   "x": 61,
+   "y": 59.4,
+   "z": -21,
+   "tx": 52,
+   "ty": 57.7,
+   "tz": -34
+  },
+  {
+   "id": "stairs",
+   "region": "hillside",
+   "kind": "landmark",
+   "x": 18.5,
+   "y": 63.4,
+   "z": 26.2,
+   "tx": 60,
+   "ty": 56.5,
+   "tz": 25.8
+  },
+  {
+   "id": "homelane",
+   "region": "hillside",
+   "kind": "landmark",
+   "x": 14.6,
+   "y": 63.5,
+   "z": 26,
+   "tx": 12,
+   "ty": 62.8,
+   "tz": -20
+  },
+  {
+   "id": "mainStreet",
+   "region": "riverside",
+   "kind": "landmark",
+   "x": 602.4,
+   "y": 25.3,
+   "z": 98,
+   "tx": 600.4,
+   "ty": 25.4,
+   "tz": 30
+  },
+  {
+   "id": "crossing",
+   "region": "riverside",
+   "kind": "landmark",
+   "x": 484,
+   "y": 25.4,
+   "z": 153.4,
+   "tx": 512,
+   "ty": 24.8,
+   "tz": 147
+  },
+  {
+   "id": "footbridge",
+   "region": "riverside",
+   "kind": "landmark",
+   "x": 688.6,
+   "y": 26,
+   "z": -132,
+   "tx": 708,
+   "ty": 25.2,
+   "tz": -152
+  },
+  {
+   "id": "river",
+   "region": "riverside",
+   "kind": "landmark",
+   "x": 690,
+   "y": 25.6,
+   "z": 70,
+   "tx": 703,
+   "ty": 23.6,
+   "tz": 0
+  },
+  {
+   "id": "torii",
+   "region": "ridge",
+   "kind": "landmark",
+   "x": 2130.77,
+   "y": 236.38,
+   "z": -550.39,
+   "tx": 2120.17,
+   "ty": 238.88,
+   "tz": -531.5
+  },
+  {
+   "id": "overlook",
+   "region": "ridge",
+   "kind": "landmark",
+   "x": 2075.9,
+   "y": 259.18,
+   "z": 245.53,
+   "tx": 2039.9,
+   "ty": 255.63,
+   "tz": 242.13
+  },
+  {
+   "id": "region-hillside",
+   "region": "hillside",
+   "kind": "region",
+   "x": 12.29,
+   "y": 62.53,
+   "z": 98.9,
+   "tx": 13.06,
+   "ty": 62.94,
+   "tz": 71.86
+  },
+  {
+   "id": "region-riverside",
+   "region": "riverside",
+   "kind": "region",
+   "x": 609.48,
+   "y": 27.96,
+   "z": -419.38,
+   "tx": 606.39,
+   "ty": 29.15,
+   "tz": -446.09
+  },
+  {
+   "id": "region-terraces",
+   "region": "terraces",
+   "kind": "region",
+   "x": 395.53,
+   "y": 59.99,
+   "z": -1956.85,
+   "tx": 414.89,
+   "ty": 59.06,
+   "tz": -1937.96
+  },
+  {
+   "id": "region-cedar",
+   "region": "cedar",
+   "kind": "region",
+   "x": -2990.6,
+   "y": 459.32,
+   "z": -2371.28,
+   "tx": -3011.76,
+   "ty": 458.1,
+   "tz": -2387.95
+  },
+  {
+   "id": "region-reservoir",
+   "region": "reservoir",
+   "kind": "region",
+   "x": 2256.2,
+   "y": 314.61,
+   "z": -3540.8,
+   "tx": 2278.91,
+   "ty": 316.88,
+   "tz": -3526.35
+  },
+  {
+   "id": "region-coast",
+   "region": "coast",
+   "kind": "region",
+   "x": 4326.92,
+   "y": 63.71,
+   "z": -531.5,
+   "tx": 4345.28,
+   "ty": 60.94,
+   "tz": -511.48
+  },
+  {
+   "id": "region-tea",
+   "region": "tea",
+   "kind": "region",
+   "x": 1404.89,
+   "y": 136.5,
+   "z": 3901.78,
+   "tx": 1405.73,
+   "ty": 134.71,
+   "tz": 3874.71
+  },
+  {
+   "id": "region-ridge",
+   "region": "ridge",
+   "kind": "region",
+   "x": 2181.95,
+   "y": 247.42,
+   "z": -295.76,
+   "tx": 2188.59,
+   "ty": 247.92,
+   "tz": -321.99
+  }
+ ],
+ "tour": {
+  "edges": 43,
+  "metres": 87926.79
+ },
+ "car": {
+  "x": 1.9,
+  "z": 6.15,
+  "y": 62.04,
+  "heading": 1.57
+ },
+ "straight": {
+  "edge": "straight",
+  "metres": 2446.3,
+  "from": 234.12,
+  "to": 2317.23,
+  "start": {
+   "x": 259.84,
+   "z": -155.25
+  }
+ }
+}

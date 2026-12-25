@@ -1,0 +1,413 @@
+{
+ "id": "T05",
+ "name": "Soft edges, stage gate",
+ "status": "pass",
+ "seconds": 47.9,
+ "checks": [
+  {
+   "name": "high roof-ridge: strips",
+   "ok": true,
+   "measured": 47,
+   "limit": ">=20"
+  },
+  {
+   "name": "high roof-ridge: intermediate luminances",
+   "ok": true,
+   "measured": 25,
+   "limit": ">=3"
+  },
+  {
+   "name": "high roof-ridge: transition width px",
+   "ok": true,
+   "measured": 2,
+   "limit": ">=2"
+  },
+  {
+   "name": "high roof-ridge: offset variance cut against Off",
+   "ok": true,
+   "measured": 0.726,
+   "limit": ">=0.6"
+  },
+  {
+   "name": "high power-cable: strips",
+   "ok": true,
+   "measured": 46,
+   "limit": ">=20"
+  },
+  {
+   "name": "high power-cable: intermediate luminances",
+   "ok": true,
+   "measured": 10,
+   "limit": ">=3"
+  },
+  {
+   "name": "high power-cable: transition width px",
+   "ok": true,
+   "measured": 3,
+   "limit": ">=2"
+  },
+  {
+   "name": "high power-cable: offset variance cut against Off",
+   "ok": true,
+   "measured": 0.741,
+   "limit": ">=0.6"
+  },
+  {
+   "name": "medium roof-ridge: strips",
+   "ok": true,
+   "measured": 47,
+   "limit": ">=20"
+  },
+  {
+   "name": "medium roof-ridge: intermediate luminances",
+   "ok": true,
+   "measured": 27,
+   "limit": ">=3"
+  },
+  {
+   "name": "medium roof-ridge: transition width px",
+   "ok": true,
+   "measured": 2,
+   "limit": ">=2"
+  },
+  {
+   "name": "medium roof-ridge: offset variance cut against Off",
+   "ok": true,
+   "measured": 0.705,
+   "limit": ">=0.6"
+  },
+  {
+   "name": "medium power-cable: strips",
+   "ok": true,
+   "measured": 46,
+   "limit": ">=20"
+  },
+  {
+   "name": "medium power-cable: intermediate luminances",
+   "ok": true,
+   "measured": 10,
+   "limit": ">=3"
+  },
+  {
+   "name": "medium power-cable: transition width px",
+   "ok": true,
+   "measured": 3,
+   "limit": ">=2"
+  },
+  {
+   "name": "medium power-cable: offset variance cut against Off",
+   "ok": true,
+   "measured": 0.734,
+   "limit": ">=0.6"
+  },
+  {
+   "name": "low roof-ridge: strips",
+   "ok": true,
+   "measured": 48,
+   "limit": ">=20"
+  },
+  {
+   "name": "low roof-ridge: intermediate luminances",
+   "ok": true,
+   "measured": 24,
+   "limit": ">=3"
+  },
+  {
+   "name": "low roof-ridge: transition width px",
+   "ok": true,
+   "measured": 2,
+   "limit": ">=2"
+  },
+  {
+   "name": "low roof-ridge: offset variance cut against Off",
+   "ok": true,
+   "measured": 0.765,
+   "limit": ">=0.6"
+  },
+  {
+   "name": "low power-cable: strips",
+   "ok": true,
+   "measured": 46,
+   "limit": ">=20"
+  },
+  {
+   "name": "low power-cable: intermediate luminances",
+   "ok": true,
+   "measured": 9,
+   "limit": ">=3"
+  },
+  {
+   "name": "low power-cable: transition width px",
+   "ok": true,
+   "measured": 3,
+   "limit": ">=2"
+  },
+  {
+   "name": "low power-cable: offset variance cut against Off",
+   "ok": true,
+   "measured": 0.874,
+   "limit": ">=0.6"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "hour": 16.2,
+  "limits": {
+   "samples": 20,
+   "levels": 3,
+   "width": 2,
+   "reduction": 0.6,
+   "low": 0.06,
+   "high": 0.94,
+   "levelStep": 0.015625
+  },
+  "presets": {
+   "high": {
+    "internal": "960x540",
+    "default": "MSAA 4x + SMAA",
+    "edges": {
+     "roof-ridge": {
+      "off": {
+       "samples": 48,
+       "contrast": 0.428,
+       "levels": 12,
+       "medianWidthPx": 1,
+       "medianIntermediates": 0,
+       "bias": 3.938,
+       "offsetVariance": 0.06558,
+       "offsetMax": 0.487
+      },
+      "smaa": {
+       "samples": 48,
+       "contrast": 0.424,
+       "levels": 23,
+       "medianWidthPx": 2,
+       "medianIntermediates": 1,
+       "bias": 3.936,
+       "offsetVariance": 0.01328,
+       "offsetMax": 0.355
+      },
+      "msaa": {
+       "samples": 47,
+       "contrast": 0.428,
+       "levels": 25,
+       "medianWidthPx": 2,
+       "medianIntermediates": 1,
+       "bias": 3.893,
+       "offsetVariance": 0.018,
+       "offsetMax": 0.285
+      },
+      "reduction": 0.7255,
+      "reductionSmaa": 0.7975
+     },
+     "power-cable": {
+      "off": {
+       "samples": 46,
+       "contrast": 0.118,
+       "levels": 7,
+       "medianWidthPx": 2,
+       "medianIntermediates": 1,
+       "bias": 0.138,
+       "offsetVariance": 0.02428,
+       "offsetMax": 0.337
+      },
+      "smaa": {
+       "samples": 46,
+       "contrast": 0.099,
+       "levels": 10,
+       "medianWidthPx": 3,
+       "medianIntermediates": 2,
+       "bias": 0.277,
+       "offsetVariance": 0.0063,
+       "offsetMax": 0.173
+      },
+      "msaa": {
+       "samples": 46,
+       "contrast": 0.099,
+       "levels": 10,
+       "medianWidthPx": 3,
+       "medianIntermediates": 2,
+       "bias": 0.277,
+       "offsetVariance": 0.00628,
+       "offsetMax": 0.172
+      },
+      "reduction": 0.7414,
+      "reductionSmaa": 0.7405
+     }
+    }
+   },
+   "medium": {
+    "internal": "960x540",
+    "default": "MSAA 2x + SMAA",
+    "edges": {
+     "roof-ridge": {
+      "off": {
+       "samples": 48,
+       "contrast": 0.43,
+       "levels": 12,
+       "medianWidthPx": 1,
+       "medianIntermediates": 0,
+       "bias": 3.931,
+       "offsetVariance": 0.06522,
+       "offsetMax": 0.539
+      },
+      "smaa": {
+       "samples": 48,
+       "contrast": 0.425,
+       "levels": 24,
+       "medianWidthPx": 2,
+       "medianIntermediates": 1,
+       "bias": 3.933,
+       "offsetVariance": 0.01539,
+       "offsetMax": 0.375
+      },
+      "msaa": {
+       "samples": 47,
+       "contrast": 0.429,
+       "levels": 27,
+       "medianWidthPx": 2,
+       "medianIntermediates": 1,
+       "bias": 3.889,
+       "offsetVariance": 0.01923,
+       "offsetMax": 0.295
+      },
+      "reduction": 0.7052,
+      "reductionSmaa": 0.764
+     },
+     "power-cable": {
+      "off": {
+       "samples": 46,
+       "contrast": 0.118,
+       "levels": 7,
+       "medianWidthPx": 2,
+       "medianIntermediates": 1,
+       "bias": 0.138,
+       "offsetVariance": 0.02433,
+       "offsetMax": 0.337
+      },
+      "smaa": {
+       "samples": 46,
+       "contrast": 0.099,
+       "levels": 10,
+       "medianWidthPx": 3,
+       "medianIntermediates": 2,
+       "bias": 0.276,
+       "offsetVariance": 0.00649,
+       "offsetMax": 0.175
+      },
+      "msaa": {
+       "samples": 46,
+       "contrast": 0.099,
+       "levels": 10,
+       "medianWidthPx": 3,
+       "medianIntermediates": 2,
+       "bias": 0.276,
+       "offsetVariance": 0.00647,
+       "offsetMax": 0.175
+      },
+      "reduction": 0.7341,
+      "reductionSmaa": 0.7333
+     }
+    }
+   },
+   "low": {
+    "internal": "720x405",
+    "default": "SMAA",
+    "edges": {
+     "roof-ridge": {
+      "off": {
+       "samples": 48,
+       "contrast": 0.427,
+       "levels": 12,
+       "medianWidthPx": 1,
+       "medianIntermediates": 0,
+       "bias": 2.897,
+       "offsetVariance": 0.07213,
+       "offsetMax": 0.635
+      },
+      "smaa": {
+       "samples": 48,
+       "contrast": 0.425,
+       "levels": 24,
+       "medianWidthPx": 2,
+       "medianIntermediates": 1,
+       "bias": 2.92,
+       "offsetVariance": 0.01692,
+       "offsetMax": 0.313
+      },
+      "reduction": 0.7654,
+      "reductionSmaa": 0.7654
+     },
+     "power-cable": {
+      "off": {
+       "samples": 46,
+       "contrast": 0.117,
+       "levels": 8,
+       "medianWidthPx": 1,
+       "medianIntermediates": 1,
+       "bias": 0.122,
+       "offsetVariance": 0.04067,
+       "offsetMax": 0.451
+      },
+      "smaa": {
+       "samples": 46,
+       "contrast": 0.086,
+       "levels": 9,
+       "medianWidthPx": 3,
+       "medianIntermediates": 2,
+       "bias": 0.217,
+       "offsetVariance": 0.00513,
+       "offsetMax": 0.142
+      },
+      "reduction": 0.8739,
+      "reductionSmaa": 0.8739
+     }
+    }
+   }
+  }
+ },
+ "files": [
+  "T05-high-roof-ridge-off.png",
+  "T05-full-roof-ridge-off.jpg",
+  "T05-high-roof-ridge-smaa.png",
+  "T05-full-roof-ridge-smaa.jpg",
+  "T05-high-roof-ridge-msaa.png",
+  "T05-full-roof-ridge-msaa.jpg",
+  "T05-high-power-cable-off.png",
+  "T05-full-power-cable-off.jpg",
+  "T05-high-power-cable-smaa.png",
+  "T05-full-power-cable-smaa.jpg",
+  "T05-high-power-cable-msaa.png",
+  "T05-full-power-cable-msaa.jpg",
+  "T05-strips-high.json",
+  "T05-medium-roof-ridge-off.png",
+  "T05-medium-roof-ridge-smaa.png",
+  "T05-medium-roof-ridge-msaa.png",
+  "T05-medium-power-cable-off.png",
+  "T05-medium-power-cable-smaa.png",
+  "T05-medium-power-cable-msaa.png",
+  "T05-strips-medium.json",
+  "T05-low-roof-ridge-off.png",
+  "T05-low-roof-ridge-smaa.png",
+  "T05-low-power-cable-off.png",
+  "T05-low-power-cable-smaa.png",
+  "T05-strips-low.json"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:01:34.524Z"
+}

@@ -1,0 +1,27 @@
+Quiet Village | The Long Way Home
+
+This folder is the finished game. It needs a small web server, because browsers
+do not load such games straight from the disk. Node.js or Python is enough.
+
+Windows:   double-click "Start on Windows.bat"
+Anywhere:  open a terminal in this folder and type one of these
+
+    node start.mjs
+    python start.py
+
+The game then opens at http://127.0.0.1:4173 in your browser. Chrome or Edge is
+what it was tested with. Keep the black window open while you play.
+
+Controls are listed in the game under Esc, Controls.
+
+HOW FAST DOES IT RUN ON YOUR COMPUTER?
+
+1. Close other programs and plug in the charger. Make the window full screen (F11).
+2. Start the game, press Esc, Settings, Picture. Choose Low, internal resolution
+   100 %, and close the menu.
+3. Press F12, open the tab "Console" and type:
+       await __game.benchmark(60)
+4. Leave it alone for a minute. averageFps is the average, onePercentLowFps shows
+   how bad the worst moments are. "gpu" should name your graphics chip and
+   "softwareGL" should be false.
+5. Do it once more with High.

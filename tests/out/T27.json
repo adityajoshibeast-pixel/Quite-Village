@@ -1,0 +1,558 @@
+{
+ "id": "T27",
+ "name": "Cockpit sync",
+ "status": "pass",
+ "seconds": 118.2,
+ "checks": [
+  {
+   "name": "left lock: column is 12.667 times the road wheels",
+   "ok": true,
+   "measured": {
+    "steer": 0.6199993241229875,
+    "column": 7.8535314386658825,
+    "front": [
+     0.6199993241229875,
+     0.6199993241229875
+    ]
+   }
+  },
+  {
+   "name": "left lock: planted hands within 2 cm of the grip",
+   "ok": true,
+   "measured": [
+    [
+     "planted",
+     0
+    ],
+    [
+     "regrip",
+     0.0378
+    ]
+   ]
+  },
+  {
+   "name": "centre: column is 12.667 times the road wheels",
+   "ok": true,
+   "measured": {
+    "steer": 2.194556567829712e-23,
+    "column": 2.779844804469896e-22,
+    "front": [
+     -5.551115123125783e-17,
+     -5.551115123125783e-17
+    ]
+   }
+  },
+  {
+   "name": "centre: planted hands within 2 cm of the grip",
+   "ok": true,
+   "measured": [
+    [
+     "planted",
+     0
+    ],
+    [
+     "planted",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "right lock: column is 12.667 times the road wheels",
+   "ok": true,
+   "measured": {
+    "steer": -0.6199994371896732,
+    "column": -7.85353287088159,
+    "front": [
+     -0.6199994371896732,
+     -0.6199994371896732
+    ]
+   }
+  },
+  {
+   "name": "right lock: planted hands within 2 cm of the grip",
+   "ok": true,
+   "measured": [
+    [
+     "planted",
+     0
+    ],
+    [
+     "regrip",
+     0.0405
+    ]
+   ]
+  },
+  {
+   "name": "quarter turn: column is 12.667 times the road wheels",
+   "ok": true,
+   "measured": {
+    "steer": 0.10861111110926015,
+    "column": 1.3757769444209984,
+    "front": [
+     0.10861111110926003,
+     0.10861111110926003
+    ]
+   }
+  },
+  {
+   "name": "quarter turn: planted hands within 2 cm of the grip",
+   "ok": true,
+   "measured": [
+    [
+     "regrip",
+     0.0448
+    ],
+    [
+     "planted",
+     0
+    ]
+   ]
+  },
+  {
+   "name": "locks reach about 450 degrees both ways",
+   "ok": true,
+   "measured": [
+    449.9742095328839,
+    -449.9742915928
+   ]
+  },
+  {
+   "name": "hands never both off the rim",
+   "ok": true,
+   "measured": {
+    "frames": 450,
+    "off": {
+     "left": 198,
+     "right": 202
+    },
+    "both": 0,
+    "worst": 1.1462664279023953e-13,
+    "longest": 42,
+    "regrips": 57
+   }
+  },
+  {
+   "name": "grip error over lock to lock to lock",
+   "ok": true,
+   "measured": 0,
+   "limit": "<=0.02 m"
+  },
+  {
+   "name": "hands re-grip",
+   "ok": true,
+   "measured": 57
+  },
+  {
+   "name": "needle at 0 km/h",
+   "ok": true,
+   "measured": {
+    "dial": 0,
+    "ground": 0
+   },
+   "limit": "within 1 km/h"
+  },
+  {
+   "name": "needle at 10 km/h",
+   "ok": true,
+   "measured": {
+    "dial": 10.01,
+    "ground": 9.99
+   },
+   "limit": "within 1 km/h"
+  },
+  {
+   "name": "needle at 25 km/h",
+   "ok": true,
+   "measured": {
+    "dial": 25.03,
+    "ground": 25.03
+   },
+   "limit": "within 1 km/h"
+  },
+  {
+   "name": "needle at 40 km/h",
+   "ok": true,
+   "measured": {
+    "dial": 39.11,
+    "ground": 39.11
+   },
+   "limit": "within 1 km/h"
+  },
+  {
+   "name": "needle at reverse",
+   "ok": true,
+   "measured": {
+    "dial": 7.75,
+    "ground": 7.64
+   },
+   "limit": "within 1 km/h"
+  },
+  {
+   "name": "40 km/h is the ceiling",
+   "ok": true,
+   "measured": 39.114365611398206
+  },
+  {
+   "name": "reverse under 8 km/h",
+   "ok": true,
+   "measured": 7.637681172193123
+  },
+  {
+   "name": "gear stays put while rolling",
+   "ok": true,
+   "measured": [
+    "D",
+    "D",
+    3.430452976878415
+   ]
+  },
+  {
+   "name": "reverse and brake lamps follow the controls",
+   "ok": true,
+   "measured": {
+    "r": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": true,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    },
+    "b": {
+     "head": false,
+     "tail": false,
+     "stop": true,
+     "reverse": true,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    }
+   }
+  },
+  {
+   "name": "C cycles four cameras without touching the car",
+   "ok": true,
+   "measured": [
+    {
+     "from": "eye",
+     "to": "dash",
+     "dh": 0,
+     "dv": 0.14411826492913615,
+     "jump": 0.05773509363727009
+    },
+    {
+     "from": "dash",
+     "to": "chase",
+     "dh": 0,
+     "dv": 0.14318921707254306,
+     "jump": 0.06013396724768596
+    },
+    {
+     "from": "chase",
+     "to": "bumper",
+     "dh": 0,
+     "dv": 0.14226071551445862,
+     "jump": 0.06251735841009992
+    },
+    {
+     "from": "bumper",
+     "to": "eye",
+     "dh": 0,
+     "dv": 0.14133286252643273,
+     "jump": 0.06488527657309742
+    }
+   ]
+  },
+  {
+   "name": "mirror shows a marker placed behind the car",
+   "ok": true,
+   "measured": {
+    "before": 0,
+    "with1": 0.1220703125,
+    "size": [
+     384,
+     128
+    ]
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "poses": {
+   "left-lock": {
+    "steer": 0.6199993241229875,
+    "column": 7.8535314386658825,
+    "columnDeg": 449.9742095328839,
+    "front": [
+     0.6199993241229875,
+     0.6199993241229875
+    ],
+    "hands": [
+     {
+      "side": "left",
+      "state": "planted",
+      "error": 1.1457157353758233e-13,
+      "rim": 2.53499831156883,
+      "wrist": 0.878976303612283
+     },
+     {
+      "side": "right",
+      "state": "regrip",
+      "error": 0.0378011665418245,
+      "rim": -0.279378541608852,
+      "wrist": 0.4398326190546676
+     }
+    ],
+    "regrips": 7,
+    "needle": 1.9108239788607995,
+    "needleKmh": 3.505950206293649,
+    "v": 0.9386145992281836
+   },
+   "centre": {
+    "steer": 2.194556567829712e-23,
+    "column": 2.779844804469896e-22,
+    "columnDeg": 1.5927337635105017e-20,
+    "front": [
+     -5.551115123125783e-17,
+     -5.551115123125783e-17
+    ],
+    "hands": [
+     {
+      "side": "left",
+      "state": "planted",
+      "error": 3.552713678800501e-15,
+      "rim": 2.8999996304794946,
+      "wrist": 0.7596374022420824
+     },
+     {
+      "side": "right",
+      "state": "planted",
+      "error": 1.1457157353758233e-13,
+      "rim": 0.16750510783294642,
+      "wrist": 0.7180658111441975
+     }
+    ],
+    "regrips": 13,
+    "needle": 2.0943951023931953,
+    "needleKmh": 0,
+    "v": 0
+   },
+   "right-lock": {
+    "steer": -0.6199994371896732,
+    "column": -7.85353287088159,
+    "columnDeg": -449.9742915928,
+    "front": [
+     -0.6199994371896732,
+     -0.6199994371896732
+    ],
+    "hands": [
+     {
+      "side": "left",
+      "state": "planted",
+      "error": 3.552713678800501e-15,
+      "rim": 3.321043169499065,
+      "wrist": 0.5534117903520541
+     },
+     {
+      "side": "right",
+      "state": "regrip",
+      "error": 0.040543599055615706,
+      "rim": 0.7252548556646202,
+      "wrist": 0.8733820705363922
+     }
+    ],
+    "regrips": 20,
+    "needle": 2.0943951023931953,
+    "needleKmh": 0,
+    "v": 0
+   },
+   "quarter": {
+    "steer": 0.10861111110926015,
+    "column": 1.3757769444209984,
+    "columnDeg": 78.82621313661775,
+    "front": [
+     0.10861111110926003,
+     0.10861111110926003
+    ],
+    "hands": [
+     {
+      "side": "left",
+      "state": "regrip",
+      "error": 0.044753485291561715,
+      "rim": 2.830195344946058,
+      "wrist": 0.7431465836037454
+     },
+     {
+      "side": "right",
+      "state": "planted",
+      "error": 1.1457157353758233e-13,
+      "rim": 1.6157773017095896,
+      "wrist": 0.4959940922101043
+     }
+    ],
+    "regrips": 33,
+    "needle": 2.0943951023931953,
+    "needleKmh": 0,
+    "v": 0
+   }
+  },
+  "regrips": {
+   "frames": 450,
+   "off": {
+    "left": 198,
+    "right": 202
+   },
+   "both": 0,
+   "worst": 1.1462664279023953e-13,
+   "longest": 42,
+   "regrips": 57,
+   "note": "off = fixed steps with that hand in the air while it moves to its next place on the rim"
+  },
+  "speeds": {
+   "0": {
+    "target": 0,
+    "measured": 0,
+    "angle": 2.0943951023931953,
+    "indicated": 0,
+    "v": 0,
+    "fromDrawnAngle": -3.3993266394342453e-7
+   },
+   "10": {
+    "target": 10,
+    "measured": 9.988716078744275,
+    "angle": 1.570048373760586,
+    "indicated": 10.014284850713333,
+    "v": 9.987737347628482,
+    "fromDrawnAngle": 10.014284595885234
+   },
+   "25": {
+    "target": 25,
+    "measured": 25.033207212209458,
+    "angle": 0.7838869387458987,
+    "indicated": 25.028862264809966,
+    "v": 25.02863416882026,
+    "fromDrawnAngle": 25.02886213758051
+   },
+   "40": {
+    "target": 40,
+    "measured": 39.114365611398206,
+    "angle": 0.04636916546881006,
+    "indicated": 39.11441417303114,
+    "v": 39.114414173103455,
+    "fromDrawnAngle": 39.11441416550515
+   },
+   "gearMoving": [
+    "D",
+    "D",
+    3.430452976878415
+   ],
+   "reverse": {
+    "measured": 7.637681172193123,
+    "angle": 1.6886157189958237,
+    "indicated": 7.749815360696766,
+    "v": -7.749815360702531,
+    "lamps": {
+     "head": false,
+     "tail": false,
+     "stop": false,
+     "reverse": true,
+     "indL": false,
+     "indR": false,
+     "t_left": false,
+     "t_right": false,
+     "t_brake": false,
+     "t_lights": false,
+     "t_door": false
+    },
+    "fromDrawnAngle": 7.749815086624484
+   },
+   "braking": {
+    "head": false,
+    "tail": false,
+    "stop": true,
+    "reverse": true,
+    "indL": false,
+    "indR": false,
+    "t_left": false,
+    "t_right": false,
+    "t_brake": false,
+    "t_lights": false,
+    "t_door": false
+   }
+  },
+  "cameras": {
+   "o": [
+    {
+     "from": "eye",
+     "to": "dash",
+     "dh": 0,
+     "dv": 0.14411826492913615,
+     "jump": 0.05773509363727009
+    },
+    {
+     "from": "dash",
+     "to": "chase",
+     "dh": 0,
+     "dv": 0.14318921707254306,
+     "jump": 0.06013396724768596
+    },
+    {
+     "from": "chase",
+     "to": "bumper",
+     "dh": 0,
+     "dv": 0.14226071551445862,
+     "jump": 0.06251735841009992
+    },
+    {
+     "from": "bumper",
+     "to": "eye",
+     "dh": 0,
+     "dv": 0.14133286252643273,
+     "jump": 0.06488527657309742
+    }
+   ],
+   "saved": "eye"
+  },
+  "mirror": {
+   "before": 0,
+   "with1": 0.1220703125,
+   "size": [
+    384,
+    128
+   ]
+  }
+ },
+ "files": [
+  "T27-left-lock.jpg",
+  "T27-centre.jpg",
+  "T27-right-lock.jpg",
+  "T27-quarter.jpg",
+  "T27-mirrors.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:18:38.204Z"
+}

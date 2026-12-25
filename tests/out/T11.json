@@ -1,0 +1,554 @@
+{
+ "id": "T11",
+ "name": "Five quiet tasks",
+ "status": "pass",
+ "seconds": 38.1,
+ "checks": [
+  {
+   "name": "stamped parcel in hand",
+   "ok": true,
+   "measured": {
+    "where": "hand",
+    "stamped": true,
+    "car": "mini",
+    "receipt": false,
+    "meshes": 1
+   }
+  },
+  {
+   "name": "parcel on the cafe shelf with receipt",
+   "ok": true,
+   "measured": {
+    "prompt": {
+     "current": "site:cafe:cafe.shelf",
+     "label": {
+      "jp": "小包を置く",
+      "en": "Leave the parcel"
+     },
+     "progress": 0,
+     "holding": false
+    },
+    "parcel": {
+     "where": "cafe",
+     "stamped": true,
+     "car": "mini",
+     "receipt": true,
+     "meshes": 1
+    }
+   }
+  },
+  {
+   "name": "hand-poured coffee is good enough",
+   "ok": true,
+   "measured": 98,
+   "limit": ">=40"
+  },
+  {
+   "name": "cup carried and set down by the window",
+   "ok": true,
+   "measured": {
+    "d": {
+     "held": "cup",
+     "prompt": {
+      "current": "site:cafe:cafe.windowSeat",
+      "label": {
+       "jp": "カップを置く",
+       "en": "Place the cup"
+      },
+      "progress": 0,
+      "holding": false
+     }
+    },
+    "e": {
+     "task": {
+      "state": "done",
+      "progress": 1,
+      "score": 98,
+      "tier": "best"
+     },
+     "cup": 1,
+     "held": null
+    }
+   }
+  },
+  {
+   "name": "four lanterns lit one by one",
+   "ok": true,
+   "measured": {
+    "out": [
+     [
+      "site:shrineHall:shrine.lantern0",
+      1
+     ],
+     [
+      "site:shrineHall:shrine.lantern2",
+      2
+     ],
+     [
+      "site:shrineHall:shrine.lantern3",
+      3
+     ],
+     [
+      "site:shrineHall:shrine.lantern1",
+      4
+     ]
+    ],
+    "s": {
+     "count": 4,
+     "lit": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "level": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "name": "bell rung with the rope",
+   "ok": true,
+   "measured": {
+    "r": {
+     "used": true,
+     "problems": []
+    },
+    "bell": {
+     "active": false,
+     "pull": -1.2080579683880613e-18,
+     "swing": 0.016482923989260562,
+     "rung": 1
+    },
+    "task": {
+     "state": "done",
+     "progress": 1,
+     "pull": 0.92
+    }
+   }
+  },
+  {
+   "name": "eight piles swept away",
+   "ok": true,
+   "measured": {
+    "held": "broom",
+    "log": [
+     [
+      5,
+      2.6,
+      0
+     ],
+     [
+      4,
+      2.6,
+      0
+     ],
+     [
+      0,
+      2.6,
+      0
+     ],
+     [
+      1,
+      2.6,
+      0
+     ],
+     [
+      2,
+      2.6,
+      0
+     ],
+     [
+      3,
+      2.6,
+      0
+     ],
+     [
+      7,
+      2.6,
+      0
+     ],
+     [
+      6,
+      2.6,
+      0
+     ]
+    ],
+    "leaves": {
+     "piles": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "remaining": 0,
+     "airborne": 104,
+     "displaced": 832,
+     "broom": true
+    }
+   }
+  },
+  {
+   "name": "all five done",
+   "ok": true,
+   "measured": {
+    "cafePourOver": "done",
+    "lightLanterns": "done",
+    "ringBell": "done",
+    "sweepLeaves": "done",
+    "deliverParcel": "done"
+   }
+  },
+  {
+   "name": "overlook offered as destination",
+   "ok": true,
+   "measured": {
+    "e": {
+     "state": "invited",
+     "reason": "tasks",
+     "pending": false,
+     "t": 0,
+     "fade": 0,
+     "path": 0.310550914130922
+    },
+    "pin": {
+     "x": 2085.3,
+     "z": 243.63,
+     "id": "lookout",
+     "auto": true
+    }
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "pickup": {
+   "r": {
+    "id": "postOffice",
+    "problems": [],
+    "prompt": "Pick up parcel",
+    "prompt2": "Stamp the tag",
+    "used": true,
+    "marks": {
+     "inside": {
+      "zone": "postOffice",
+      "room": "wood",
+      "local": [
+       0,
+       2.53
+      ],
+      "y": 0.12,
+      "pose": {
+       "x": 4363.327309164292,
+       "y": 4.62,
+       "z": 602.6091490796322,
+       "yaw": 1.675237832596173,
+       "pitch": 0,
+       "grounded": true
+      }
+     },
+     "room": {
+      "zone": "postOffice",
+      "room": "wood",
+      "local": [
+       2.07,
+       2.16
+      ],
+      "y": 0.12,
+      "pose": {
+       "x": 4362.739902614261,
+       "y": 4.62,
+       "z": 600.591607587745,
+       "yaw": 0.758234108468939,
+       "pitch": -0.5218945259449984,
+       "grounded": true
+      }
+     }
+    },
+    "outside": true,
+    "returned": 0.14
+   },
+   "parcel": {
+    "where": "hand",
+    "stamped": true,
+    "car": "mini",
+    "receipt": false,
+    "meshes": 1
+   },
+   "held": "parcel"
+  },
+  "deliver": {
+   "prompt": {
+    "current": "site:cafe:cafe.shelf",
+    "label": {
+     "jp": "小包を置く",
+     "en": "Leave the parcel"
+    },
+    "progress": 0,
+    "holding": false
+   },
+   "parcel": {
+    "where": "cafe",
+    "stamped": true,
+    "car": "mini",
+    "receipt": true,
+    "meshes": 1
+   }
+  },
+  "coffee": {
+   "on": "pouring",
+   "score": 98,
+   "tier": "best",
+   "seconds": 37.86666666666667,
+   "mode": {
+    "mode": "walk",
+    "prev": "walk",
+    "activity": null,
+    "held": null,
+    "sequence": null
+   },
+   "prompt": {
+    "current": "site:cafe:cafe.kettle",
+    "label": {
+     "jp": "カップを取る",
+     "en": "Take the cup"
+    },
+    "progress": 0,
+    "holding": false
+   }
+  },
+  "cup": {
+   "d": {
+    "held": "cup",
+    "prompt": {
+     "current": "site:cafe:cafe.windowSeat",
+     "label": {
+      "jp": "カップを置く",
+      "en": "Place the cup"
+     },
+     "progress": 0,
+     "holding": false
+    }
+   },
+   "e": {
+    "task": {
+     "state": "done",
+     "progress": 1,
+     "score": 98,
+     "tier": "best"
+    },
+    "cup": 1,
+    "held": null
+   }
+  },
+  "lanterns": {
+   "out": [
+    [
+     "site:shrineHall:shrine.lantern0",
+     1
+    ],
+    [
+     "site:shrineHall:shrine.lantern2",
+     2
+    ],
+    [
+     "site:shrineHall:shrine.lantern3",
+     3
+    ],
+    [
+     "site:shrineHall:shrine.lantern1",
+     4
+    ]
+   ],
+   "s": {
+    "count": 4,
+    "lit": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "level": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "bell": {
+   "r": {
+    "used": true,
+    "problems": []
+   },
+   "bell": {
+    "active": false,
+    "pull": -1.2080579683880613e-18,
+    "swing": 0.016482923989260562,
+    "rung": 1
+   },
+   "task": {
+    "state": "done",
+    "progress": 1,
+    "pull": 0.92
+   }
+  },
+  "leaves": {
+   "held": "broom",
+   "log": [
+    [
+     5,
+     2.6,
+     0
+    ],
+    [
+     4,
+     2.6,
+     0
+    ],
+    [
+     0,
+     2.6,
+     0
+    ],
+    [
+     1,
+     2.6,
+     0
+    ],
+    [
+     2,
+     2.6,
+     0
+    ],
+    [
+     3,
+     2.6,
+     0
+    ],
+    [
+     7,
+     2.6,
+     0
+    ],
+    [
+     6,
+     2.6,
+     0
+    ]
+   ],
+   "leaves": {
+    "piles": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 0,
+    "airborne": 104,
+    "displaced": 832,
+    "broom": true
+   }
+  },
+  "final": {
+   "tasks": {
+    "cafePourOver": {
+     "state": "done",
+     "progress": 1,
+     "score": 98,
+     "tier": "best"
+    },
+    "lightLanterns": {
+     "state": "done",
+     "progress": 1,
+     "lit": [
+      true,
+      true,
+      true,
+      true
+     ]
+    },
+    "ringBell": {
+     "state": "done",
+     "progress": 1,
+     "pull": 0.92
+    },
+    "sweepLeaves": {
+     "state": "done",
+     "progress": 1,
+     "vol": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "deliverParcel": {
+     "state": "done",
+     "progress": 1,
+     "where": "cafe"
+    }
+   },
+   "all": true,
+   "ending": {
+    "state": "invited",
+    "reason": "tasks",
+    "pending": false,
+    "t": 0,
+    "fade": 0,
+    "path": 0.310550914130922
+   },
+   "pin": {
+    "x": 2085.3,
+    "z": 243.63,
+    "id": "lookout",
+    "auto": true
+   }
+  }
+ },
+ "files": [
+  "T11-parcel-carried.jpg",
+  "T11-parcel-on-shelf.jpg",
+  "T11-coffee-ready.jpg",
+  "T11-cup-carried.jpg",
+  "T11-cup-at-window.jpg",
+  "T11-lanterns-before.jpg",
+  "T11-lanterns-after.jpg",
+  "T11-garden-before.jpg",
+  "T11-garden-after.jpg",
+  "T11-invitation.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:20:32.811Z"
+}

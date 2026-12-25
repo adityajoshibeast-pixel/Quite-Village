@@ -1,0 +1,177 @@
+{
+ "id": "T23",
+ "name": "Resize and context loss",
+ "status": "pass",
+ "seconds": 63.6,
+ "checks": [
+  {
+   "name": "1280x720",
+   "ok": true,
+   "measured": {
+    "canvas": [
+     1280,
+     720
+    ],
+    "css": [
+     1280,
+     720
+    ],
+    "aspect": 1.7777777777777777,
+    "colours": 1600,
+    "buttons": 7,
+    "off": 0,
+    "mode": "menu"
+   }
+  },
+  {
+   "name": "800x600",
+   "ok": true,
+   "measured": {
+    "canvas": [
+     800,
+     600
+    ],
+    "css": [
+     800,
+     600
+    ],
+    "aspect": 1.3333333333333333,
+    "colours": 1361,
+    "buttons": 7,
+    "off": 0,
+    "mode": "menu"
+   }
+  },
+  {
+   "name": "480x854",
+   "ok": true,
+   "measured": {
+    "canvas": [
+     480,
+     854
+    ],
+    "css": [
+     480,
+     854
+    ],
+    "aspect": 0.5620608899297423,
+    "colours": 1214,
+    "buttons": 7,
+    "off": 0,
+    "mode": "menu"
+   }
+  },
+  {
+   "name": "context lost and restored",
+   "ok": true,
+   "measured": {
+    "lost": 1,
+    "restored": 1,
+    "diff": 0.0070219656726538664,
+    "colours": 2379,
+    "mean": 0.34482839692556344,
+    "mirror": true
+   }
+  },
+  {
+   "name": "same picture afterwards",
+   "ok": true,
+   "measured": 0.0070219656726538664,
+   "limit": "mean luminance difference <0.05"
+  },
+  {
+   "name": "mirrors drawn again",
+   "ok": true
+  },
+  {
+   "name": "input still drives the car",
+   "ok": true,
+   "measured": {
+    "v": 3.39826978761256,
+    "errors": []
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "sizes": {
+   "wide": {
+    "canvas": [
+     1280,
+     720
+    ],
+    "css": [
+     1280,
+     720
+    ],
+    "aspect": 1.7777777777777777,
+    "colours": 1600,
+    "buttons": 7,
+    "off": 0,
+    "mode": "menu"
+   },
+   "small": {
+    "canvas": [
+     800,
+     600
+    ],
+    "css": [
+     800,
+     600
+    ],
+    "aspect": 1.3333333333333333,
+    "colours": 1361,
+    "buttons": 7,
+    "off": 0,
+    "mode": "menu"
+   },
+   "portrait": {
+    "canvas": [
+     480,
+     854
+    ],
+    "css": [
+     480,
+     854
+    ],
+    "aspect": 0.5620608899297423,
+    "colours": 1214,
+    "buttons": 7,
+    "off": 0,
+    "mode": "menu"
+   }
+  },
+  "context": {
+   "lost": 1,
+   "restored": 1,
+   "diff": 0.0070219656726538664,
+   "colours": 2379,
+   "mean": 0.34482839692556344,
+   "mirror": true
+  },
+  "consoleAfterLoss": []
+ },
+ "files": [
+  "T23-menu-wide.jpg",
+  "T23-menu-small.jpg",
+  "T23-menu-portrait.jpg",
+  "T23-after-restore.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:19:42.343Z"
+}

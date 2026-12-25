@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiet Village ki galtiyan</title>
+<meta name="claude:search" content="Photo comparison page for the browser game Quiet Village. Every screenshot taken while the game was built, grouped by place, from the first wrong version to the finished one. Drag a handle to compare before and after, swipe through each group, tap a photo to enlarge it. Captions in Hinglish. Before and after gallery, screenshot history, making of.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
+<style>
+/* car paint mint for the ground, torii vermilion for mistakes, deep green for corrections */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1716);--ink:light-dark(#1b2625,#ecf3f1);--soft:light-dark(#50605c,#a7b7b2);--hero:light-dark(#a6d3c8,#17443c);--line:light-dark(#d5e0dc,#2a3a37);--bad:light-dark(#c02f1a,#ff8c74);--good:light-dark(#14695a,#7ed8c3);--mid:light-dark(#855700,#f0be4d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 "Zen Maru Gothic","Hiragino Maru Gothic ProN",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:900;line-height:1.08;margin:0;text-wrap:balance}img{display:block;max-width:100%;height:auto}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--bad);outline-offset:3px}
+.cmp{position:relative;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize;--p:50%;background:var(--line)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}.cmp .top{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.cmp i{position:absolute;inset-block:0;left:var(--p);width:4px;margin-left:-2px;background:#fff;pointer-events:none}.cmp i::after{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46'%3E%3Cpath d='M18 15l-8 8 8 8M28 15l8 8-8 8' fill='none' stroke='%231b2625' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");box-shadow:0 2px 10px #0006}
+.cmp b{position:absolute;top:10px;left:10px;padding:3px 11px;border-radius:15px;background:#c02f1a;color:#fff;font-size:14px;pointer-events:none}.cmp b+b{left:auto;right:10px;background:#14695a}
+.cmp input{position:absolute;inset:auto 0 0;width:100%;height:44px;margin:0;opacity:0;pointer-events:none}.cmp:focus-within{outline:3px solid var(--bad);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--hero)}header>div{max-width:1240px;margin:auto;display:grid;align-items:center}header .txt{padding:30px max(5vw,16px) 24px}
+h1{font-size:clamp(36px,6vw,52px)}header p{margin:12px 0 0;max-width:34em}
+@media(min-width:860px){header>div{grid-template-columns:minmax(0,5fr) minmax(0,8fr)}header .txt{padding-block:40px}}
+</style>
+<header><div>
+<div class="txt"><h1>Quiet Village ki galtiyan</h1>
+<p>Kaam ke waqt li gayi saari {{COUNT}} photos, {{PLACES}} jagah me baanti hui, purani se nayi. {{FIXED}} baar kuch galat mila aur maine badla. Garage wali do galtiyan tumhare sawaal se pakdi gayi.</p>
+<p>Safed gola khiskao: baayein pehle ka haal, daayein sudhaar ke baad.</p></div>
+{{HERO}}
+</div></header>
+<style>
+nav{display:flex;gap:8px;overflow-x:auto;padding:16px max(5vw,16px);max-width:1240px;margin:auto}nav a,.pick button{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:6px 17px;border:2px solid var(--line);border-radius:23px;background:none;color:inherit;text-decoration:none;font-weight:700}
+.pick{display:flex;flex-wrap:wrap;gap:8px;padding:0 max(5vw,16px) 8px;max-width:1240px;margin:auto}.pick [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+section{max-width:1240px;margin:auto;padding:34px 0 10px}h2{font-size:clamp(28px,4.4vw,40px);padding:0 max(5vw,16px) 6px}
+article{padding-top:26px;content-visibility:auto;contain-intrinsic-size:auto 640px}h3{font-size:22px;padding:0 max(5vw,16px) 12px}h3 small{font-size:14px;font-weight:500;color:var(--soft)}
+article>.cmp{margin:0 max(5vw,16px) 14px}@media(min-width:860px){article>.cmp{max-width:820px}}
+.row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(5vw,16px);padding:0 max(5vw,16px) 14px}
+figure{flex:0 0 min(84vw,430px);margin:0;scroll-snap-align:start}figure button{display:block;width:100%;padding:0;border:0;background:var(--line);cursor:zoom-in}figure img{width:100%;aspect-ratio:16/9;object-fit:contain}
+figcaption{padding-top:9px;font-size:15px;line-height:1.5}figcaption>b{display:inline-block;margin-right:5px;padding:0 9px;border-radius:11px;font-size:13.5px;border:2px solid currentColor}figcaption span{display:block;margin-top:3px}figcaption span b{color:var(--good)}
+.bad figcaption>b{background:var(--bad);border-color:var(--bad);color:var(--bg)}.mid figcaption>b{color:var(--mid)}.good figcaption>b{color:var(--good)}.fin figcaption>b{background:var(--good);border-color:var(--good);color:var(--bg)}.raw figcaption>b{color:var(--soft)}
+.only article:not(.had){display:none}
+</style>
+<nav aria-label="Hisse">{{NAV}}</nav>
+<div class="pick"><button type="button" id="all" aria-pressed="true">Sab dikhao</button><button type="button" id="only" aria-pressed="false">Sirf jahan galti thi</button></div>
+<main id="main">{{BODY}}</main>
+<style>
+footer{margin-top:40px;background:var(--hero);padding:30px max(5vw,16px) 40px}footer div{max-width:60em;margin:auto}footer h2{padding:0 0 10px;font-size:26px}footer p{margin:8px 0}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0b1110;color:#eef4f2}dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+.stage{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.stage>div{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-rows:minmax(0,1fr) auto;height:100%}.stage .pan{overflow:auto;display:grid;grid-template-rows:minmax(0,1fr);align-items:center;cursor:zoom-in}.stage img{width:100%;height:100%;object-fit:contain;margin:auto}.zoom .pan{cursor:zoom-out;justify-items:start}.zoom img{width:auto;max-width:none;height:100%;max-height:none}.stage p{margin:0;padding:10px 16px;font-size:15px;max-width:60em}.stage p span{display:block}.stage p b{color:#8fdcc9}
+.bar{display:flex;justify-content:space-between;gap:10px;padding:8px 16px calc(10px + env(safe-area-inset-bottom,0px))}.bar button{min-width:54px;min-height:46px;padding:6px 18px;border:2px solid #4c5f5a;border-radius:23px;background:none;font-weight:700}
+</style>
+<footer><div><h2>Dhyan dein</h2>
+<p>"Galti" wali photo me jo galat tha woh neeche likha hai, aur "Sudhara" me maine kya badla. "Final" photos taiyaar game ki jaanch ke waqt li gayi hain.</p>
+<p>Teen cheezein saaf bata doon: kuch buildings ki "pehle" wali photo purane code se dobara banayi gayi, kyunki us waqt photo save nahi hui thi. Naksha ke do shuruaati draft mit gaye. Aur saari photos computer ke software renderer se hain, isliye rang aur roshni game jaise hi hain, par speed ka andaza inse nahi lagta.</p></div></footer>
+<dialog id="big" aria-label="Badi photo"><div class="stage"></div><div class="bar"><button type="button" id="prev" aria-label="Pichhli photo">Pichhli</button><button type="button" id="shut">Band karo</button><button type="button" id="next" aria-label="Agli photo">Agli</button></div></dialog>
+<script>
+{
+  const all = (s, r = document) => [...r.querySelectorAll(s)], byId = i => document.getElementById(i);
+  for (const c of all('.cmp')) {
+    const r = c.querySelector('input'); let on = false;
+    const set = v => { c.style.setProperty('--p', v + '%'); r.value = v; }, at = e => { const b = c.getBoundingClientRect(); set(Math.max(0, Math.min(100, (e.clientX - b.left) / b.width * 100))); };
+    c.addEventListener('pointerdown', e => { on = true; try { c.setPointerCapture(e.pointerId); } catch { /* pointer already gone */ } at(e); });
+    c.addEventListener('pointermove', e => { if (on) at(e); }); for (const n of ['pointerup', 'pointercancel']) c.addEventListener(n, () => { on = false; }); r.addEventListener('input', () => set(r.value));
+  }
+  const pick = only => { document.body.classList.toggle('only', only); byId('all').setAttribute('aria-pressed', String(!only)); byId('only').setAttribute('aria-pressed', String(only)); };
+  byId('all').addEventListener('click', () => pick(false)); byId('only').addEventListener('click', () => pick(true));
+  const slide = (box, d) => box.scrollBy({ left: d * box.clientWidth * 0.9, behavior: 'smooth' });
+  for (const row of all('.row')) row.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); slide(row, e.key === 'ArrowRight' ? 1 : -1); } });
+  const big = byId('big'), stage = big.querySelector('.stage'); let back = null;
+  byId('main').addEventListener('click', e => {
+    const b = e.target.closest('figure button'); if (!b) return; back = b; const figs = all('figure', b.closest('.row')); stage.textContent = '';
+    for (const f of figs) { const d = document.createElement('div'), pan = document.createElement('div'), i = f.querySelector('img').cloneNode(), p = document.createElement('p'); pan.className = 'pan'; i.loading = 'lazy'; if (i.dataset.p) self.unpack(i); pan.append(i); p.append(...f.querySelector('figcaption').cloneNode(true).childNodes); pan.addEventListener('click', () => d.classList.toggle('zoom')); d.append(pan, p); stage.append(d); }
+    big.showModal(); stage.scrollLeft = figs.indexOf(b.closest('figure')) * stage.clientWidth;
+  });
+  const step = d => stage.scrollTo({ left: (Math.round(stage.scrollLeft / stage.clientWidth) + d) * stage.clientWidth, behavior: 'smooth' });
+  byId('prev').addEventListener('click', () => step(-1)); byId('next').addEventListener('click', () => step(1)); byId('shut').addEventListener('click', () => big.close()); big.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); }); big.addEventListener('close', () => { stage.textContent = ''; back?.focus({ preventScroll: true }); });
+}
+</script>
+</body>
+</html>

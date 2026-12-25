@@ -1,0 +1,287 @@
+{
+ "id": "T07",
+ "name": "Shadows",
+ "status": "pass",
+ "seconds": 161.6,
+ "checks": [
+  {
+   "name": "high: penumbra px",
+   "ok": true,
+   "measured": 59.55,
+   "limit": ">=2"
+  },
+  {
+   "name": "high: acne, dark share",
+   "ok": true,
+   "measured": 0.0065,
+   "limit": "<0.01"
+  },
+  {
+   "name": "high: acne, high-frequency rms",
+   "ok": true,
+   "measured": 0.0058,
+   "limit": "<0.02"
+  },
+  {
+   "name": "high: shadows follow the player",
+   "ok": true,
+   "measured": [
+    [
+     "plaza",
+     0.1666
+    ],
+    [
+     "cafe",
+     0.1418
+    ],
+    [
+     "shrineHall",
+     0.476
+    ]
+   ],
+   "limit": ">1 % of the frame in shadow at each place"
+  },
+  {
+   "name": "medium: penumbra px",
+   "ok": true,
+   "measured": 71.38,
+   "limit": ">=2"
+  },
+  {
+   "name": "medium: acne, dark share",
+   "ok": true,
+   "measured": 0.0088,
+   "limit": "<0.01"
+  },
+  {
+   "name": "medium: acne, high-frequency rms",
+   "ok": true,
+   "measured": 0.0036,
+   "limit": "<0.02"
+  },
+  {
+   "name": "medium: shadows follow the player",
+   "ok": true,
+   "measured": [
+    [
+     "plaza",
+     0.1662
+    ],
+    [
+     "cafe",
+     0.142
+    ],
+    [
+     "shrineHall",
+     0.4745
+    ]
+   ],
+   "limit": ">1 % of the frame in shadow at each place"
+  },
+  {
+   "name": "low: penumbra px",
+   "ok": true,
+   "measured": 49.1,
+   "limit": ">=2"
+  },
+  {
+   "name": "low: acne, dark share",
+   "ok": true,
+   "measured": 0.0034,
+   "limit": "<0.01"
+  },
+  {
+   "name": "low: acne, high-frequency rms",
+   "ok": true,
+   "measured": 0.0041,
+   "limit": "<0.02"
+  },
+  {
+   "name": "low: shadows follow the player",
+   "ok": true,
+   "measured": [
+    [
+     "plaza",
+     0.1578
+    ],
+    [
+     "cafe",
+     0.1268
+    ],
+    [
+     "shrineHall",
+     0.4353
+    ]
+   ],
+   "limit": ">1 % of the frame in shadow at each place"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "presets": {
+   "high": {
+    "penumbra": 59.54557510506596,
+    "tree": [
+     74.31,
+     -71.98
+    ],
+    "contrast": [
+     0.1300021857023239,
+     1
+    ],
+    "acne": {
+     "pixels": 140144,
+     "darkShare": 0.00647464991718471,
+     "rms": 0.005846015937620245,
+     "places": {
+      "workshop": {
+       "pixels": 46489,
+       "darkShare": 0.00647464991718471,
+       "rms": 0.005846015937620245
+      },
+      "river": {
+       "pixels": 47400,
+       "darkShare": 0.00002109704641350211,
+       "rms": 0.0008373715596206564
+      },
+      "dam": {
+       "pixels": 46255,
+       "darkShare": 0.0006269592476489029,
+       "rms": 0.001648739148628944
+      }
+     }
+    },
+    "box": [
+     [
+      "plaza",
+      0.1666
+     ],
+     [
+      "cafe",
+      0.1418
+     ],
+     [
+      "shrineHall",
+      0.476
+     ]
+    ]
+   },
+   "medium": {
+    "penumbra": 71.37972102756171,
+    "tree": [
+     74.31,
+     -71.98
+    ],
+    "contrast": [
+     0.13285472989082336,
+     1
+    ],
+    "acne": {
+     "pixels": 140053,
+     "darkShare": 0.008809528937902513,
+     "rms": 0.003588576898490629,
+     "places": {
+      "workshop": {
+       "pixels": 46427,
+       "darkShare": 0.008809528937902513,
+       "rms": 0.003588576898490629
+      },
+      "river": {
+       "pixels": 47400,
+       "darkShare": 0.00004219409282700422,
+       "rms": 0.0014273850987340487
+      },
+      "dam": {
+       "pixels": 46226,
+       "darkShare": 0.002033487647644183,
+       "rms": 0.0019249694631636334
+      }
+     }
+    },
+    "box": [
+     [
+      "plaza",
+      0.1662
+     ],
+     [
+      "cafe",
+      0.142
+     ],
+     [
+      "shrineHall",
+      0.4745
+     ]
+    ]
+   },
+   "low": {
+    "penumbra": 49.098620371186605,
+    "tree": [
+     74.31,
+     -71.98
+    ],
+    "contrast": [
+     0.168867290019989,
+     1
+    ],
+    "acne": {
+     "pixels": 77574,
+     "darkShare": 0.003361149745016226,
+     "rms": 0.004115644045985906,
+     "places": {
+      "workshop": {
+       "pixels": 25884,
+       "darkShare": 0.003361149745016226,
+       "rms": 0.004115644045985906
+      },
+      "river": {
+       "pixels": 26196,
+       "darkShare": 0,
+       "rms": 0.0007855978216986477
+      },
+      "dam": {
+       "pixels": 25494,
+       "darkShare": 0.002863418843649486,
+       "rms": 0.001550576806682082
+      }
+     }
+    },
+    "box": [
+     [
+      "plaza",
+      0.1578
+     ],
+     [
+      "cafe",
+      0.1268
+     ],
+     [
+      "shrineHall",
+      0.4353
+     ]
+    ]
+   }
+  }
+ },
+ "files": [
+  "T07-high-tree.jpg",
+  "T07-medium-tree.jpg",
+  "T07-low-tree.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T08:53:25.494Z"
+}

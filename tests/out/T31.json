@@ -1,0 +1,307 @@
+{
+ "id": "T31",
+ "name": "Touch screen (extra)",
+ "status": "pass",
+ "seconds": 125.6,
+ "checks": [
+  {
+   "name": "portrait: on-screen controls from the start",
+   "ok": true,
+   "measured": {
+    "controls": true,
+    "pixels": 799200,
+    "preset": "low"
+   }
+  },
+  {
+   "name": "portrait: sharp enough for the screen",
+   "ok": true,
+   "measured": 799200,
+   "limit": "0.5 to 1.5 million pixels"
+  },
+  {
+   "name": "portrait: Start by tap",
+   "ok": true,
+   "measured": "walk"
+  },
+  {
+   "name": "portrait: drag on the right turns the head",
+   "ok": true,
+   "measured": 0.333,
+   "limit": ">0.15 rad"
+  },
+  {
+   "name": "portrait: stick on the left walks",
+   "ok": true,
+   "measured": 0.92,
+   "limit": ">0.5 m in 0.67 s without touching it again"
+  },
+  {
+   "name": "portrait: finger up, standing still",
+   "ok": true,
+   "measured": 0
+  },
+  {
+   "name": "portrait: seated in the closed garage",
+   "ok": true,
+   "measured": "drive"
+  },
+  {
+   "name": "portrait: the lit buttons alone lead out of the garage and forward",
+   "ok": true,
+   "measured": {
+    "x": 12,
+    "gear": "D",
+    "v": 1.69,
+    "steps": [
+     "ignition",
+     "garage",
+     "reverse",
+     "handbrake",
+     "throttle",
+     "drive",
+     "throttle"
+    ]
+   }
+  },
+  {
+   "name": "portrait: every step lights one button and names it",
+   "ok": true,
+   "measured": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "portrait: no key stays down after getting in",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "portrait: out of the car at the first touch",
+   "ok": true,
+   "measured": "walk"
+  },
+  {
+   "name": "portrait: engine, gear and handbrake by button",
+   "ok": true,
+   "measured": [
+    "on",
+    "D",
+    false
+   ]
+  },
+  {
+   "name": "portrait: two fingers, gas and steering together",
+   "ok": true,
+   "measured": {
+    "metres": 3.44,
+    "turnedLeft": 0.196
+   }
+  },
+  {
+   "name": "portrait: brake stops the car",
+   "ok": true,
+   "measured": 0
+  },
+  {
+   "name": "portrait: map by button",
+   "ok": true,
+   "measured": "map"
+  },
+  {
+   "name": "portrait: cursor never captured",
+   "ok": true,
+   "measured": 0,
+   "limit": 0
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "landscape: on-screen controls from the start",
+   "ok": true,
+   "measured": {
+    "controls": true,
+    "pixels": 799200,
+    "preset": "low"
+   }
+  },
+  {
+   "name": "landscape: sharp enough for the screen",
+   "ok": true,
+   "measured": 799200,
+   "limit": "0.5 to 1.5 million pixels"
+  },
+  {
+   "name": "landscape: Start by tap",
+   "ok": true,
+   "measured": "walk"
+  },
+  {
+   "name": "landscape: drag on the right turns the head",
+   "ok": true,
+   "measured": 0.333,
+   "limit": ">0.15 rad"
+  },
+  {
+   "name": "landscape: stick on the left walks",
+   "ok": true,
+   "measured": 0.92,
+   "limit": ">0.5 m in 0.67 s without touching it again"
+  },
+  {
+   "name": "landscape: finger up, standing still",
+   "ok": true,
+   "measured": 0
+  },
+  {
+   "name": "landscape: seated in the closed garage",
+   "ok": true,
+   "measured": "drive"
+  },
+  {
+   "name": "landscape: the lit buttons alone lead out of the garage and forward",
+   "ok": true,
+   "measured": {
+    "x": 12,
+    "gear": "D",
+    "v": 1.69,
+    "steps": [
+     "ignition",
+     "garage",
+     "reverse",
+     "handbrake",
+     "throttle",
+     "drive",
+     "throttle"
+    ]
+   }
+  },
+  {
+   "name": "landscape: every step lights one button and names it",
+   "ok": true,
+   "measured": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "landscape: no key stays down after getting in",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "landscape: out of the car at the first touch",
+   "ok": true,
+   "measured": "walk"
+  },
+  {
+   "name": "landscape: engine, gear and handbrake by button",
+   "ok": true,
+   "measured": [
+    "on",
+    "D",
+    false
+   ]
+  },
+  {
+   "name": "landscape: two fingers, gas and steering together",
+   "ok": true,
+   "measured": {
+    "metres": 3.44,
+    "turnedLeft": 0.196
+   }
+  },
+  {
+   "name": "landscape: brake stops the car",
+   "ok": true,
+   "measured": 0
+  },
+  {
+   "name": "landscape: map by button",
+   "ok": true,
+   "measured": "map"
+  },
+  {
+   "name": "landscape: cursor never captured",
+   "ok": true,
+   "measured": 0,
+   "limit": 0
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "portrait": {
+   "touches": 40,
+   "steps": [
+    "ignition",
+    "garage",
+    "reverse",
+    "handbrake",
+    "throttle",
+    "drive",
+    "throttle"
+   ]
+  },
+  "landscape": {
+   "touches": 40,
+   "steps": [
+    "ignition",
+    "garage",
+    "reverse",
+    "handbrake",
+    "throttle",
+    "drive",
+    "throttle"
+   ]
+  }
+ },
+ "files": [
+  "T31-portrait-walking.jpg",
+  "T31-portrait-first-step.jpg",
+  "T31-portrait-driving.jpg",
+  "T31-landscape-walking.jpg",
+  "T31-landscape-first-step.jpg",
+  "T31-landscape-driving.jpg"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:15:18.907Z"
+}

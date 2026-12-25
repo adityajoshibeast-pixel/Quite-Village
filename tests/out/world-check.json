@@ -1,0 +1,197 @@
+{
+ "at": "2026-12-25T06:53:43.411Z",
+ "rows": [
+  {
+   "name": "houses standing on a road or path",
+   "checked": 248,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "poles closer than 0.25 m to the edge of a road",
+   "checked": 1510,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "single trees closer than 0.9 m to the edge of a road",
+   "checked": 794,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "roadside objects closer than 0.4 m to the edge of a road",
+   "checked": 79,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "bend mirrors closer than 0.2 m to the edge of a road",
+   "checked": 36,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "signs closer than 0.2 m to the edge of a road",
+   "checked": 47,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "guard rail points closer than 0.05 m to the edge of a road",
+   "checked": 2495,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "two roads crossing without junction or bridge",
+   "checked": 58,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "footpath crossing a road or path with a step above 0.35 m",
+   "checked": 96,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "ground above the road surface by more than 5 cm",
+   "checked": 733933,
+   "found": 4,
+   "allowed": 12,
+   "ok": true,
+   "examples": [
+    [
+     0.11,
+     "east-bank-road-00",
+     1156.5,
+     233.6
+    ],
+    [
+     0.1,
+     "river-valley-00",
+     1931.9,
+     2063.5
+    ],
+    [
+     0.1,
+     "river-valley-00",
+     1927.9,
+     2061.6
+    ],
+    [
+     0.09,
+     "river-valley-00",
+     1923.8,
+     2059.6
+    ],
+    [
+     0.05,
+     "river-valley-00",
+     1919.8,
+     2057.6
+    ],
+    [
+     0.05,
+     "east-bank-road-00",
+     1156.7,
+     232.1
+    ]
+   ]
+  },
+  {
+   "name": "road points under the reservoir",
+   "checked": 733933,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "ground above the footpath surface by more than 5 cm",
+   "checked": 31350,
+   "found": 9,
+   "allowed": 40,
+   "ok": true,
+   "examples": [
+    [
+     0.16,
+     "coast-trail-00",
+     2159.2,
+     250.5
+    ],
+    [
+     0.1,
+     "ridge-trail-00",
+     1468.3,
+     -96.8
+    ],
+    [
+     0.1,
+     "shrine-trail-00",
+     2107.3,
+     -507.4
+    ],
+    [
+     0.08,
+     "shrine-trail-00",
+     2106.6,
+     -510.3
+    ],
+    [
+     0.07,
+     "shrine-trail-00",
+     2107,
+     -508.8
+    ],
+    [
+     0.07,
+     "home-hill-00",
+     -313.1,
+     430.9
+    ]
+   ]
+  },
+  {
+   "name": "footpath points under the reservoir",
+   "checked": 31350,
+   "found": 0,
+   "allowed": 0,
+   "ok": true,
+   "examples": []
+  },
+  {
+   "name": "river bed filled with ground",
+   "checked": 7995,
+   "found": 1,
+   "allowed": 4,
+   "ok": true,
+   "examples": [
+    [
+     0.51,
+     728.1,
+     -2467.7
+    ]
+   ]
+  }
+ ]
+}

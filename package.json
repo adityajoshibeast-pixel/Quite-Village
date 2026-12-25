@@ -1,0 +1,39 @@
+{
+  "name": "quiet-village",
+  "version": "1.0.0",
+  "description": "Quiet Village — The Long Way Home",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "lint": "eslint .",
+    "test": "node tests/run-all.mjs",
+    "world": "node tools/world/build_world.mjs && node tools/world/straight.mjs",
+    "assets:textures": "python3 -I tools/assets/make_textures.py",
+    "assets:audio": "python3 -I tools/assets/make_audio.py",
+    "bake:export": "node tools/bake/export_sites.mjs",
+    "bake:cycles": "python tools/bake/bake_lightmaps.py --quality LOW",
+    "bake:js": "node tools/bake/fake_bake.js --install",
+    "assets:signs": "python3 -I tools/assets/make_signs.py",
+    "assets:foliage": "python3 -I tools/assets/make_foliage.py",
+    "assets:noise": "python3 -I tools/assets/make_noise.py",
+    "assets:hand": "python3 -I tools/assets/make_hand.py"
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "playwright": "^1.63.0",
+    "vite": "^8.4.6"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

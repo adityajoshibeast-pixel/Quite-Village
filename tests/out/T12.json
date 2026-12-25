@@ -1,0 +1,151 @@
+{
+ "id": "T12",
+ "name": "Coffee",
+ "status": "pass",
+ "seconds": 11.5,
+ "checks": [
+  {
+   "name": "perfect circle",
+   "ok": true,
+   "measured": 98,
+   "limit": ">=85"
+  },
+  {
+   "name": "liquid rises while pouring",
+   "ok": true,
+   "measured": {
+    "risingSamples": 212,
+    "risingBreaks": 0,
+    "fallingSamples": 124,
+    "fallingBreaks": 0
+   }
+  },
+  {
+   "name": "liquid draws down while waiting",
+   "ok": true,
+   "measured": {
+    "risingSamples": 212,
+    "risingBreaks": 0,
+    "fallingSamples": 124,
+    "fallingBreaks": 0
+   }
+  },
+  {
+   "name": "server only fills",
+   "ok": true,
+   "measured": 378
+  },
+  {
+   "name": "careless pour",
+   "ok": true,
+   "measured": 0,
+   "limit": "<=40"
+  },
+  {
+   "name": "a poor pour can be tried again",
+   "ok": true,
+   "measured": {
+    "prompt": {
+     "current": "site:cafe:cafe.kettle",
+     "label": {
+      "jp": "もう一度淹れる",
+      "en": "Try again"
+     },
+     "progress": 0,
+     "holding": false
+    },
+    "mode": {
+     "mode": "walk",
+     "prev": "walk",
+     "activity": null,
+     "held": null,
+     "sequence": null
+    },
+    "api": true
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "perfect": {
+   "score": 98,
+   "tier": "best",
+   "metrics": {
+    "coverage": 1,
+    "radiusMean": 0.02526624004261465,
+    "radiusStd": 0.00007059924227097887,
+    "consistency": 0.9972057875587382,
+    "drift": 0.0006200696307694307,
+    "turns": 22.603116902050292,
+    "flow": 0.9591186922530206,
+    "flowStd": 0.15713270383654798,
+    "breaks": 0,
+    "overflow": 0,
+    "splash": 0,
+    "flood": 3.483333333333332
+   },
+   "seconds": 37.86666666666667
+  },
+  "level": {
+   "risingSamples": 212,
+   "risingBreaks": 0,
+   "fallingSamples": 124,
+   "fallingBreaks": 0
+  },
+  "bad": {
+   "score": 0,
+   "tier": null,
+   "metrics": {
+    "coverage": 0,
+    "radiusMean": 0.05036660296306279,
+    "radiusStd": 0.0018676901504722427,
+    "consistency": 0.9629180837976715,
+    "drift": 0.050273191033457426,
+    "turns": 0.10639344507381027,
+    "flow": 0.7991557420031461,
+    "flowStd": 0.2985383674365013,
+    "breaks": 3,
+    "overflow": 0,
+    "splash": 85.10680555555513,
+    "flood": 124.05416666666608
+   }
+  },
+  "retry": {
+   "prompt": {
+    "current": "site:cafe:cafe.kettle",
+    "label": {
+     "jp": "もう一度淹れる",
+     "en": "Try again"
+    },
+    "progress": 0,
+    "holding": false
+   },
+   "mode": {
+    "mode": "walk",
+    "prev": "walk",
+    "activity": null,
+    "held": null,
+    "sequence": null
+   },
+   "api": true
+  }
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:19:54.262Z"
+}

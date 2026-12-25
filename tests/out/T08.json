@@ -1,0 +1,329 @@
+{
+ "id": "T08",
+ "name": "Movement and collision",
+ "status": "pass",
+ "seconds": 34.1,
+ "checks": [
+  {
+   "name": "walk distance",
+   "ok": true,
+   "measured": [
+    4.42,
+    4.41
+   ],
+   "limit": "within 10 %"
+  },
+  {
+   "name": "run distance",
+   "ok": true,
+   "measured": [
+    9.2,
+    9.17
+   ],
+   "limit": "within 10 %"
+  },
+  {
+   "name": "strafeLeft distance",
+   "ok": true,
+   "measured": [
+    4.42,
+    4.41
+   ],
+   "limit": "within 10 %"
+  },
+  {
+   "name": "strafeRight distance",
+   "ok": true,
+   "measured": [
+    4.42,
+    4.41
+   ],
+   "limit": "within 10 %"
+  },
+  {
+   "name": "back distance",
+   "ok": true,
+   "measured": [
+    4.42,
+    4.41
+   ],
+   "limit": "within 10 %"
+  },
+  {
+   "name": "twenty walls tried",
+   "ok": true,
+   "measured": 20,
+   "limit": 20
+  },
+  {
+   "name": "deepest penetration",
+   "ok": true,
+   "measured": 0.0002,
+   "limit": "<5 mm and never through"
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "the game takes the real pointer lock",
+   "ok": true,
+   "measured": true
+  },
+  {
+   "name": "mouse right turns right while locked",
+   "ok": true,
+   "measured": -0.198
+  },
+  {
+   "name": "losing the lock opens the menu",
+   "ok": true,
+   "measured": {
+    "free": true,
+    "mode": "menu"
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "distance": {
+   "walk": {
+    "metres": 4.418333333334303,
+    "predicted": 4.40625
+   },
+   "run": {
+    "metres": 9.199999999999022,
+    "predicted": 9.173333333333336
+   },
+   "strafeLeft": {
+    "metres": 4.418333333333088,
+    "predicted": 4.40625
+   },
+   "strafeRight": {
+    "metres": 4.418333333333088,
+    "predicted": 4.40625
+   },
+   "back": {
+    "metres": 4.418333333333614,
+    "predicted": 4.40625
+   }
+  },
+  "walls": [
+   {
+    "at": [
+     570.9,
+     -118
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 249
+   },
+   {
+    "at": [
+     503.9,
+     73
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 121
+   },
+   {
+    "at": [
+     4357.5,
+     602.2
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 257
+   },
+   {
+    "at": [
+     592,
+     94.6
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 248
+   },
+   {
+    "at": [
+     747.5,
+     -147
+    ],
+    "deep": 0.0002,
+    "inside": false,
+    "touched": 247
+   },
+   {
+    "at": [
+     4361.7,
+     606.9
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 232
+   },
+   {
+    "at": [
+     1265.9,
+     -1821.3
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 271
+   },
+   {
+    "at": [
+     47,
+     -66.5
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 249
+   },
+   {
+    "at": [
+     4357.5,
+     602.2
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 257
+   },
+   {
+    "at": [
+     1264.5,
+     -1814.9
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 275
+   },
+   {
+    "at": [
+     26,
+     -94.5
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 248
+   },
+   {
+    "at": [
+     745.6,
+     -145
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 287
+   },
+   {
+    "at": [
+     1261.2,
+     -1814.6
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 243
+   },
+   {
+    "at": [
+     570.9,
+     -106
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 248
+   },
+   {
+    "at": [
+     744,
+     -154.6
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 242
+   },
+   {
+    "at": [
+     1265.9,
+     -1821.3
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 135
+   },
+   {
+    "at": [
+     47,
+     -66.5
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 94
+   },
+   {
+    "at": [
+     592.4,
+     54
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 242
+   },
+   {
+    "at": [
+     4361.7,
+     606.9
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 255
+   },
+   {
+    "at": [
+     1266.4,
+     -1819.5
+    ],
+    "deep": 0,
+    "inside": false,
+    "touched": 239
+   }
+  ],
+  "lock": {
+   "locked": true,
+   "turn": -0.19799999999999995,
+   "free": true,
+   "mode": "menu"
+  }
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:16:48.167Z"
+}

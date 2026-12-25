@@ -1,0 +1,536 @@
+{
+ "id": "T15",
+ "name": "Photo mode",
+ "status": "pass",
+ "seconds": 91,
+ "checks": [
+  {
+   "name": "P opens photo mode and hides the HUD",
+   "ok": true,
+   "measured": {
+    "mode": "photo",
+    "photo": {
+     "active": true,
+     "mm": 28,
+     "ev": 0,
+     "f": 4,
+     "filter": 0,
+     "grid": false,
+     "frozen": true,
+     "focusLock": false,
+     "count": 0,
+     "pose": {
+      "x": 57,
+      "y": 60.57,
+      "z": -66,
+      "yaw": 0,
+      "pitch": 0
+     },
+     "fov": 46.39718102729638,
+     "tiles": null
+    },
+    "hudHidden": true
+   }
+  },
+  {
+   "name": "PNG 1920x1080",
+   "ok": true,
+   "measured": {
+    "sig": true,
+    "w": 1920,
+    "h": 1080,
+    "tiles": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "name": "PNG 3840x2160",
+   "ok": true,
+   "measured": {
+    "sig": true,
+    "w": 3840,
+    "h": 2160,
+    "tiles": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "name": "Space saves a named file",
+   "ok": true,
+   "measured": "quietvillage_20261225_144844.png"
+  },
+  {
+   "name": "saved file is a 1080p PNG",
+   "ok": true,
+   "measured": {
+    "sig": true,
+    "w": 1920,
+    "h": 1080
+   }
+  },
+  {
+   "name": "filters shift colour",
+   "ok": true,
+   "measured": {
+    "warm": {
+     "r": 173.90718171296297,
+     "g": 159.8469675925926,
+     "b": 132.81232445987655,
+     "mean": 0.6309186975716392
+    },
+    "natural": {
+     "r": 154.74170331790123,
+     "g": 157.84929591049382,
+     "b": 155.2396199845679,
+     "mean": 0.615687071071293
+    },
+    "mono": {
+     "r": 169.63884452160494,
+     "g": 169.63884452160494,
+     "b": 169.63884452160494,
+     "mean": 0.665250370673051
+    }
+   }
+  },
+  {
+   "name": "EV brightens and darkens",
+   "ok": true,
+   "measured": [
+    0.2698413963053768,
+    0.615687071071293,
+    0.8655618928935084
+   ]
+  },
+  {
+   "name": "zoom 18 to 200 mm",
+   "ok": true,
+   "measured": [
+    67.38013505195957,
+    6.867260724901045
+   ]
+  },
+  {
+   "name": "focus lock",
+   "ok": true,
+   "measured": {
+    "natural": {
+     "r": 154.74170331790123,
+     "g": 157.84929591049382,
+     "b": 155.2396199845679,
+     "mean": 0.615687071071293
+    },
+    "warm": {
+     "r": 173.90718171296297,
+     "g": 159.8469675925926,
+     "b": 132.81232445987655,
+     "mean": 0.6309186975716392
+    },
+    "faded": {
+     "r": 154.49403356481483,
+     "g": 154.91974344135804,
+     "b": 156.5103125,
+     "mean": 0.6076238298333277
+    },
+    "mono": {
+     "r": 169.63884452160494,
+     "g": 169.63884452160494,
+     "b": 169.63884452160494,
+     "mean": 0.665250370673051
+    },
+    "evUp": 0.8655618928935084,
+    "evDown": 0.2698413963053768,
+    "fov18": 67.38013505195957,
+    "fov200": 6.867260724901045,
+    "lock": true,
+    "heldFocus": true,
+    "unlocked": true,
+    "roam": 3.0000000000000013,
+    "grid": true
+   }
+  },
+  {
+   "name": "camera roams within 3 m",
+   "ok": true,
+   "measured": 3
+  },
+  {
+   "name": "thirds grid",
+   "ok": true
+  },
+  {
+   "name": "walking camera, clock and grade restored",
+   "ok": true,
+   "measured": {
+    "c0": {
+     "x": 57,
+     "y": 60.57,
+     "z": -66,
+     "yaw": 0,
+     "pitch": 0,
+     "roll": 0,
+     "fov": 75,
+     "dir": {
+      "x": 0,
+      "y": 0,
+      "z": -1
+     },
+     "gliding": false,
+     "shake": 0,
+     "vehicle": {
+      "mode": "eye",
+      "lookYaw": 0,
+      "lookPitch": 0,
+      "glance": 0,
+      "pose": {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "yaw": 0,
+       "pitch": 0,
+       "roll": 0,
+       "fov": 66
+      }
+     }
+    },
+    "c1": {
+     "x": 57,
+     "y": 60.57,
+     "z": -66,
+     "yaw": 0,
+     "pitch": 0,
+     "roll": 0,
+     "fov": 75,
+     "dir": {
+      "x": 0,
+      "y": 0,
+      "z": -1
+     },
+     "gliding": false,
+     "shake": 0,
+     "vehicle": {
+      "mode": "eye",
+      "lookYaw": 0,
+      "lookPitch": 0,
+      "glance": 0,
+      "pose": {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "yaw": 0,
+       "pitch": 0,
+       "roll": 0,
+       "fov": 66
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "cockpit view, speed and mirrors return",
+   "ok": true,
+   "measured": {
+    "a": {
+     "v": 2.4714408297392816,
+     "cam": {
+      "x": 601.3349889293796,
+      "y": 24.857988247294855,
+      "z": 94.43361885006196,
+      "yaw": 0,
+      "pitch": -0.16278754999693587,
+      "roll": 0.000004152017771391984,
+      "fov": 66,
+      "dir": {
+       "x": 0,
+       "y": -0.16206952947554484,
+       "z": -0.9867793408941917
+      },
+      "gliding": false,
+      "shake": 0,
+      "vehicle": {
+       "mode": "eye",
+       "lookYaw": 0,
+       "lookPitch": 0,
+       "glance": 0,
+       "pose": {
+        "x": 601.3349889293796,
+        "y": 24.857988247294855,
+        "z": 94.43361885006196,
+        "yaw": 0,
+        "pitch": -0.16278754999693587,
+        "roll": 0.000004152017771391984,
+        "fov": 66
+       }
+      }
+     },
+     "mirror": true,
+     "st": 0,
+     "gear": "D"
+    },
+    "b": {
+     "v": 2.521758595514744,
+     "cam": {
+      "x": 601.3349885455154,
+      "y": 24.858271361506905,
+      "z": 94.34995217493176,
+      "yaw": 0,
+      "pitch": -0.16278754223554365,
+      "roll": 0.0000042958368735443015,
+      "fov": 66,
+      "dir": {
+       "x": 0,
+       "y": -0.16206952181676335,
+       "z": -0.986779342152077
+      },
+      "gliding": false,
+      "shake": 0,
+      "vehicle": {
+       "mode": "eye",
+       "lookYaw": 0,
+       "lookPitch": 0,
+       "glance": 0,
+       "pose": {
+        "x": 601.3349885455154,
+        "y": 24.858271361506905,
+        "z": 94.34995217493176,
+        "yaw": 0,
+        "pitch": -0.16278754223554365,
+        "roll": 0.0000042958368735443015,
+        "fov": 66
+       }
+      }
+     },
+     "mode": "drive",
+     "gear": "D",
+     "hands": true
+    },
+    "still": 0,
+    "mir": true
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "png1920": {
+   "sig": true,
+   "w": 1920,
+   "h": 1080,
+   "bytes": 4290300,
+   "tiles": [
+    1,
+    1
+   ]
+  },
+  "png3840": {
+   "sig": true,
+   "w": 3840,
+   "h": 2160,
+   "bytes": 16638429,
+   "tiles": [
+    2,
+    2
+   ]
+  },
+  "controls": {
+   "natural": {
+    "r": 154.74170331790123,
+    "g": 157.84929591049382,
+    "b": 155.2396199845679,
+    "mean": 0.615687071071293
+   },
+   "warm": {
+    "r": 173.90718171296297,
+    "g": 159.8469675925926,
+    "b": 132.81232445987655,
+    "mean": 0.6309186975716392
+   },
+   "faded": {
+    "r": 154.49403356481483,
+    "g": 154.91974344135804,
+    "b": 156.5103125,
+    "mean": 0.6076238298333277
+   },
+   "mono": {
+    "r": 169.63884452160494,
+    "g": 169.63884452160494,
+    "b": 169.63884452160494,
+    "mean": 0.665250370673051
+   },
+   "evUp": 0.8655618928935084,
+   "evDown": 0.2698413963053768,
+   "fov18": 67.38013505195957,
+   "fov200": 6.867260724901045,
+   "lock": true,
+   "heldFocus": true,
+   "unlocked": true,
+   "roam": 3.0000000000000013,
+   "grid": true
+  },
+  "restore": {
+   "c0": {
+    "x": 57,
+    "y": 60.57,
+    "z": -66,
+    "yaw": 0,
+    "pitch": 0,
+    "roll": 0,
+    "fov": 75,
+    "dir": {
+     "x": 0,
+     "y": 0,
+     "z": -1
+    },
+    "gliding": false,
+    "shake": 0,
+    "vehicle": {
+     "mode": "eye",
+     "lookYaw": 0,
+     "lookPitch": 0,
+     "glance": 0,
+     "pose": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "yaw": 0,
+      "pitch": 0,
+      "roll": 0,
+      "fov": 66
+     }
+    }
+   },
+   "c1": {
+    "x": 57,
+    "y": 60.57,
+    "z": -66,
+    "yaw": 0,
+    "pitch": 0,
+    "roll": 0,
+    "fov": 75,
+    "dir": {
+     "x": 0,
+     "y": 0,
+     "z": -1
+    },
+    "gliding": false,
+    "shake": 0,
+    "vehicle": {
+     "mode": "eye",
+     "lookYaw": 0,
+     "lookPitch": 0,
+     "glance": 0,
+     "pose": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "yaw": 0,
+      "pitch": 0,
+      "roll": 0,
+      "fov": 66
+     }
+    }
+   }
+  },
+  "cockpit": {
+   "a": {
+    "v": 2.4714408297392816,
+    "cam": {
+     "x": 601.3349889293796,
+     "y": 24.857988247294855,
+     "z": 94.43361885006196,
+     "yaw": 0,
+     "pitch": -0.16278754999693587,
+     "roll": 0.000004152017771391984,
+     "fov": 66,
+     "dir": {
+      "x": 0,
+      "y": -0.16206952947554484,
+      "z": -0.9867793408941917
+     },
+     "gliding": false,
+     "shake": 0,
+     "vehicle": {
+      "mode": "eye",
+      "lookYaw": 0,
+      "lookPitch": 0,
+      "glance": 0,
+      "pose": {
+       "x": 601.3349889293796,
+       "y": 24.857988247294855,
+       "z": 94.43361885006196,
+       "yaw": 0,
+       "pitch": -0.16278754999693587,
+       "roll": 0.000004152017771391984,
+       "fov": 66
+      }
+     }
+    },
+    "mirror": true,
+    "st": 0,
+    "gear": "D"
+   },
+   "b": {
+    "v": 2.521758595514744,
+    "cam": {
+     "x": 601.3349885455154,
+     "y": 24.858271361506905,
+     "z": 94.34995217493176,
+     "yaw": 0,
+     "pitch": -0.16278754223554365,
+     "roll": 0.0000042958368735443015,
+     "fov": 66,
+     "dir": {
+      "x": 0,
+      "y": -0.16206952181676335,
+      "z": -0.986779342152077
+     },
+     "gliding": false,
+     "shake": 0,
+     "vehicle": {
+      "mode": "eye",
+      "lookYaw": 0,
+      "lookPitch": 0,
+      "glance": 0,
+      "pose": {
+       "x": 601.3349885455154,
+       "y": 24.858271361506905,
+       "z": 94.34995217493176,
+       "yaw": 0,
+       "pitch": -0.16278754223554365,
+       "roll": 0.0000042958368735443015,
+       "fov": 66
+      }
+     }
+    },
+    "mode": "drive",
+    "gear": "D",
+    "hands": true
+   },
+   "still": 0,
+   "mir": true
+  }
+ },
+ "files": [
+  "T15-photo-ui.jpg",
+  "T15-download.png"
+ ],
+ "error": null,
+ "at": "2026-12-25T09:19:33.095Z"
+}

@@ -1,0 +1,624 @@
+{
+ "id": "T21",
+ "name": "Audio",
+ "status": "pass",
+ "seconds": 307.3,
+ "checks": [
+  {
+   "name": "silent before a gesture",
+   "ok": true,
+   "measured": "none"
+  },
+  {
+   "name": "click unlocks audio",
+   "ok": true,
+   "measured": "running"
+  },
+  {
+   "name": "every sound decoded",
+   "ok": true,
+   "measured": {
+    "ids": 94,
+    "missing": []
+   }
+  },
+  {
+   "name": "each buffer has sound and starts a source",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "river near and far",
+   "ok": true,
+   "measured": [
+    0.87,
+    0.004
+   ]
+  },
+  {
+   "name": "surf at the coast only",
+   "ok": true,
+   "measured": [
+    0.688,
+    0
+   ]
+  },
+  {
+   "name": "crickets at dusk, cicadas on a hot afternoon, birds in the morning",
+   "ok": true,
+   "measured": {
+    "dusk": {
+     "wind": 0.2,
+     "leaves": 0.001,
+     "cedar": 0,
+     "river": 0,
+     "stream": 0.105,
+     "surf": 0.003,
+     "birds": 0.001,
+     "cicada": 0,
+     "cricket": 0.215,
+     "room": 0
+    },
+    "noon": {
+     "wind": 0.402,
+     "leaves": 0,
+     "cedar": 0,
+     "river": 0,
+     "stream": 0.105,
+     "surf": 0,
+     "birds": 0.04,
+     "cicada": 0,
+     "cricket": 0.001,
+     "room": 0
+    },
+    "morning": {
+     "wind": 0.377,
+     "leaves": 0,
+     "cedar": 0,
+     "river": 0,
+     "stream": 0.105,
+     "surf": 0,
+     "birds": 0.127,
+     "cicada": 0,
+     "cricket": 0,
+     "room": 0
+    },
+    "noonWood": {
+     "wind": 0.439,
+     "leaves": 0.102,
+     "cedar": 0.417,
+     "river": 0,
+     "stream": 0,
+     "surf": 0,
+     "birds": 0.105,
+     "cicada": 0.282,
+     "cricket": 0,
+     "room": 0
+    },
+    "morningWood": {
+     "wind": 0.315,
+     "leaves": 0.056,
+     "cedar": 0.243,
+     "river": 0,
+     "stream": 0,
+     "surf": 0,
+     "birds": 0.406,
+     "cicada": 0.001,
+     "cricket": 0,
+     "room": 0
+    }
+   }
+  },
+  {
+   "name": "room filters the outside",
+   "ok": true,
+   "measured": {
+    "cutoff": 1100.12109375,
+    "enclosure": 1,
+    "room": 1
+   }
+  },
+  {
+   "name": "an open door lets more in",
+   "ok": true,
+   "measured": {
+    "cutoff": 8377.0009765625,
+    "enclosure": 0.30000000000000004
+   }
+  },
+  {
+   "name": "engine silent, then idling",
+   "ok": true,
+   "measured": [
+    0,
+    {
+     "key": "engine:in",
+     "id": "engine",
+     "level": 0.13,
+     "rate": 0.544
+    }
+   ]
+  },
+  {
+   "name": "engine pitch follows speed",
+   "ok": true,
+   "measured": [
+    0.544,
+    2.035
+   ]
+  },
+  {
+   "name": "load and tyre sound while driving",
+   "ok": true,
+   "measured": {
+    "engine": {
+     "key": "engine:in",
+     "id": "engine",
+     "level": 0.203,
+     "rate": 2.035
+    },
+    "load": {
+     "key": "load:in",
+     "id": "engine_load",
+     "level": 0.216,
+     "rate": 2.035
+    },
+    "tyre": {
+     "key": "tyre:in",
+     "id": "tyre",
+     "level": 0.306,
+     "rate": 1.028
+    },
+    "v": 7.3255160965136765
+   }
+  },
+  {
+   "name": "cabin muffles the outside",
+   "ok": true,
+   "measured": 720.060546875
+  },
+  {
+   "name": "indicator, ignition, selector and handbrake heard",
+   "ok": true,
+   "measured": {
+    "wind": 1,
+    "leaves": 1,
+    "cedar": 1,
+    "river": 1,
+    "stream": 1,
+    "surf": 1,
+    "bird_warbler": 4,
+    "bird_tit": 4,
+    "bird_sparrow": 7,
+    "bird_cuckoo": 2,
+    "bird_lark": 1,
+    "bird_kite": 1,
+    "birds": 1,
+    "cicada": 1,
+    "cricket": 1,
+    "room": 1,
+    "engine": 1,
+    "engine_load": 1,
+    "tyre": 1,
+    "tyre_gravel": 1,
+    "brake": 1,
+    "ignition": 2,
+    "engine_off": 1,
+    "cardoor_open": 1,
+    "cardoor_close": 1,
+    "selector": 4,
+    "handbrake_on": 1,
+    "handbrake_off": 2,
+    "switch": 1,
+    "ind_on": 9,
+    "ind_off": 8,
+    "bump": 1,
+    "blocked": 1,
+    "foot_stone1": 1,
+    "foot_gravel1": 1,
+    "foot_dirt1": 1,
+    "foot_wood1": 1,
+    "foot_grass1": 1,
+    "foot_tatami1": 1,
+    "foot_sand1": 1,
+    "foot_stone2": 1,
+    "foot_gravel2": 1,
+    "foot_dirt2": 1,
+    "foot_wood2": 1,
+    "foot_grass2": 1,
+    "foot_tatami2": 1,
+    "foot_sand2": 1,
+    "foot_stone3": 1,
+    "foot_gravel3": 1,
+    "foot_dirt3": 1,
+    "foot_wood3": 1,
+    "foot_grass3": 1,
+    "foot_tatami3": 1,
+    "foot_sand3": 1,
+    "super_low": 1,
+    "super_high": 1,
+    "super_load": 1,
+    "super_start": 1,
+    "super_off": 1,
+    "cog_up": 1,
+    "cog_down": 1,
+    "rush": 1,
+    "slide": 1,
+    "door_open": 1,
+    "door_close": 1,
+    "garage": 1,
+    "button": 1,
+    "kettle_lift": 1,
+    "kettle_down": 1,
+    "cup_down": 1,
+    "drip": 1,
+    "parcel_up": 1,
+    "parcel_down": 1,
+    "stamp": 1,
+    "coin": 1,
+    "valve": 1,
+    "wheel": 1,
+    "rope": 1,
+    "shrine_bell": 1,
+    "match": 1,
+    "broom1": 1,
+    "broom2": 1,
+    "broom3": 1,
+    "shutter": 1,
+    "paper": 1,
+    "chime_done": 1,
+    "chime1": 1,
+    "chime2": 1,
+    "chime3": 1,
+    "chime4": 1,
+    "crossing_bell": 38,
+    "train": 1,
+    "tap": 1,
+    "pour": 1
+   }
+  },
+  {
+   "name": "master bus",
+   "ok": true,
+   "measured": [
+    0.016549426050135502,
+    0
+   ]
+  },
+  {
+   "name": "ambience bus",
+   "ok": true,
+   "measured": 0
+  },
+  {
+   "name": "pause silences everything",
+   "ok": true,
+   "measured": {
+    "state": "suspended",
+    "level": 0.00045895251231627837,
+    "loops": 13
+   }
+  },
+  {
+   "name": "resume restores the mix once",
+   "ok": true,
+   "measured": {
+    "state": "running",
+    "loops": 13,
+    "loops0": 13,
+    "dup": false
+   }
+  },
+  {
+   "name": "music slots: silent when empty, day then ending when filled",
+   "ok": true,
+   "measured": {
+    "empty": false,
+    "day": "music_day",
+    "ending": "music_ending",
+    "after": [
+     "music_ending"
+    ],
+    "end": []
+   }
+  },
+  {
+   "name": "no uncaught exceptions",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no unexplained console warnings or errors",
+   "ok": true,
+   "measured": []
+  },
+  {
+   "name": "no failed requests",
+   "ok": true,
+   "measured": []
+  }
+ ],
+ "fails": [],
+ "data": {
+  "start": {
+   "state": "running",
+   "ids": 94,
+   "buffers": 94
+  },
+  "badBuffers": [],
+  "zones": {
+   "river": {
+    "wind": 0.229,
+    "leaves": 0,
+    "cedar": 0,
+    "river": 0.87,
+    "stream": 0,
+    "surf": 0,
+    "birds": 0.103,
+    "cicada": 0,
+    "cricket": 0,
+    "room": 0
+   },
+   "lodge": {
+    "wind": 0.445,
+    "leaves": 0.193,
+    "cedar": 0.331,
+    "river": 0.004,
+    "stream": 0,
+    "surf": 0,
+    "birds": 0.245,
+    "cicada": 0.042,
+    "cricket": 0,
+    "room": 0
+   },
+   "sea": {
+    "wind": 0.202,
+    "leaves": 0.136,
+    "cedar": 0.001,
+    "river": 0,
+    "stream": 0,
+    "surf": 0.688,
+    "birds": 0.294,
+    "cicada": 0.054,
+    "cricket": 0,
+    "room": 0
+   },
+   "dusk": {
+    "wind": 0.2,
+    "leaves": 0.001,
+    "cedar": 0,
+    "river": 0,
+    "stream": 0.105,
+    "surf": 0.003,
+    "birds": 0.001,
+    "cicada": 0,
+    "cricket": 0.215,
+    "room": 0
+   },
+   "noon": {
+    "wind": 0.402,
+    "leaves": 0,
+    "cedar": 0,
+    "river": 0,
+    "stream": 0.105,
+    "surf": 0,
+    "birds": 0.04,
+    "cicada": 0,
+    "cricket": 0.001,
+    "room": 0
+   },
+   "morning": {
+    "wind": 0.377,
+    "leaves": 0,
+    "cedar": 0,
+    "river": 0,
+    "stream": 0.105,
+    "surf": 0,
+    "birds": 0.127,
+    "cicada": 0,
+    "cricket": 0,
+    "room": 0
+   },
+   "noonWood": {
+    "wind": 0.439,
+    "leaves": 0.102,
+    "cedar": 0.417,
+    "river": 0,
+    "stream": 0,
+    "surf": 0,
+    "birds": 0.105,
+    "cicada": 0.282,
+    "cricket": 0,
+    "room": 0
+   },
+   "morningWood": {
+    "wind": 0.315,
+    "leaves": 0.056,
+    "cedar": 0.243,
+    "river": 0,
+    "stream": 0,
+    "surf": 0,
+    "birds": 0.406,
+    "cicada": 0.001,
+    "cricket": 0,
+    "room": 0
+   },
+   "cafeIn": {
+    "cutoff": 1100.12109375,
+    "enclosure": 1,
+    "room": 1
+   },
+   "cafeDoor": {
+    "cutoff": 8377.0009765625,
+    "enclosure": 0.30000000000000004
+   },
+   "open": {
+    "cutoff": 19998.0625,
+    "enclosure": 0
+   }
+  },
+  "car": {
+   "off": 0,
+   "enclosure": 1,
+   "cutoff": 720.060546875,
+   "idle": {
+    "key": "engine:in",
+    "id": "engine",
+    "level": 0.13,
+    "rate": 0.544
+   },
+   "drive": {
+    "engine": {
+     "key": "engine:in",
+     "id": "engine",
+     "level": 0.203,
+     "rate": 2.035
+    },
+    "load": {
+     "key": "load:in",
+     "id": "engine_load",
+     "level": 0.216,
+     "rate": 2.035
+    },
+    "tyre": {
+     "key": "tyre:in",
+     "id": "tyre",
+     "level": 0.306,
+     "rate": 1.028
+    },
+    "v": 7.3255160965136765
+   },
+   "ind": 3,
+   "stopped": {
+    "tyre": 0
+   },
+   "played": {
+    "wind": 1,
+    "leaves": 1,
+    "cedar": 1,
+    "river": 1,
+    "stream": 1,
+    "surf": 1,
+    "bird_warbler": 4,
+    "bird_tit": 4,
+    "bird_sparrow": 7,
+    "bird_cuckoo": 2,
+    "bird_lark": 1,
+    "bird_kite": 1,
+    "birds": 1,
+    "cicada": 1,
+    "cricket": 1,
+    "room": 1,
+    "engine": 1,
+    "engine_load": 1,
+    "tyre": 1,
+    "tyre_gravel": 1,
+    "brake": 1,
+    "ignition": 2,
+    "engine_off": 1,
+    "cardoor_open": 1,
+    "cardoor_close": 1,
+    "selector": 4,
+    "handbrake_on": 1,
+    "handbrake_off": 2,
+    "switch": 1,
+    "ind_on": 9,
+    "ind_off": 8,
+    "bump": 1,
+    "blocked": 1,
+    "foot_stone1": 1,
+    "foot_gravel1": 1,
+    "foot_dirt1": 1,
+    "foot_wood1": 1,
+    "foot_grass1": 1,
+    "foot_tatami1": 1,
+    "foot_sand1": 1,
+    "foot_stone2": 1,
+    "foot_gravel2": 1,
+    "foot_dirt2": 1,
+    "foot_wood2": 1,
+    "foot_grass2": 1,
+    "foot_tatami2": 1,
+    "foot_sand2": 1,
+    "foot_stone3": 1,
+    "foot_gravel3": 1,
+    "foot_dirt3": 1,
+    "foot_wood3": 1,
+    "foot_grass3": 1,
+    "foot_tatami3": 1,
+    "foot_sand3": 1,
+    "super_low": 1,
+    "super_high": 1,
+    "super_load": 1,
+    "super_start": 1,
+    "super_off": 1,
+    "cog_up": 1,
+    "cog_down": 1,
+    "rush": 1,
+    "slide": 1,
+    "door_open": 1,
+    "door_close": 1,
+    "garage": 1,
+    "button": 1,
+    "kettle_lift": 1,
+    "kettle_down": 1,
+    "cup_down": 1,
+    "drip": 1,
+    "parcel_up": 1,
+    "parcel_down": 1,
+    "stamp": 1,
+    "coin": 1,
+    "valve": 1,
+    "wheel": 1,
+    "rope": 1,
+    "shrine_bell": 1,
+    "match": 1,
+    "broom1": 1,
+    "broom2": 1,
+    "broom3": 1,
+    "shutter": 1,
+    "paper": 1,
+    "chime_done": 1,
+    "chime1": 1,
+    "chime2": 1,
+    "chime3": 1,
+    "chime4": 1,
+    "crossing_bell": 38,
+    "train": 1,
+    "tap": 1,
+    "pour": 1
+   }
+  },
+  "mix": {
+   "full": 0.016549426050135502,
+   "muted": 0,
+   "noAmbience": 0,
+   "menu": {
+    "state": "suspended",
+    "level": 0.00045895251231627837,
+    "loops": 13
+   },
+   "clockStopped": 0,
+   "back": {
+    "state": "running",
+    "loops": 13,
+    "loops0": 13,
+    "dup": false
+   },
+   "level": 0.016771486540743927
+  },
+  "music": "No licensed recording was available; music_day and music_ending are absent and documented in CREDITS.md. The slots are tested with a sine tone made here.",
+  "musicSlots": {
+   "empty": false,
+   "day": "music_day",
+   "ending": "music_ending",
+   "after": [
+    "music_ending"
+   ],
+   "end": []
+  }
+ },
+ "files": [],
+ "error": null,
+ "at": "2026-12-25T09:27:17.113Z"
+}
